@@ -23,7 +23,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: minicom 2.9-rc1\n"
 "Report-Msgid-Bugs-To: minicom-devel@lists.alioth.debian.org\n"
-"POT-Creation-Date: 2023-05-18 10:45+0200\n"
+"POT-Creation-Date: 2023-09-22 23:10+0200\n"
 "PO-Revision-Date: 2023-05-22 12:13+0200\n"
 "Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
 "Language-Team: Romanian <translation-team-ro@lists.sourceforge.net>\n"
@@ -31,7 +31,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < 20)) ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
+"20)) ? 1 : 2);\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
 "X-Generator: Poedit 3.2.2\n"
 
@@ -286,7 +287,9 @@ msgstr "Configurare modem și parametri de apelare"
 # „.. valorile implicite.”, la sugestia făcută de DȘ.
 #: src/config.c:763
 msgid "    Return or Esc to exit. Edit A+B to get defaults."
-msgstr "      Return sau Esc pentru a ieși. Editați A+B pentru a obține valorile implicite."
+msgstr ""
+"      Return sau Esc pentru a ieși. Editați A+B pentru a obține valorile "
+"implicite."
 
 #: src/config.c:909
 msgid " C - Status line is         :"
@@ -522,7 +525,9 @@ msgstr "Configurație salvată"
 
 #: src/config.c:1455
 msgid "ERROR: Macros have changed but no filename is set!"
-msgstr "EROARE: Macrocomenzile s-au schimbat, dar nu a fost stabilit niciun nume de fișier!"
+msgstr ""
+"EROARE: Macrocomenzile s-au schimbat, dar nu a fost stabilit niciun nume de "
+"fișier!"
 
 #: src/config.c:1459
 #, c-format
@@ -678,19 +683,27 @@ msgstr "Macrocomenzi, de la F1 la F12"
 
 #: src/config.c:1773
 msgid " (LEGEND: ^M = C-M, ^L = C-L, ^G = C-G, ^R = C-R, ^~ = pause 1 second,"
-msgstr " (LEGENDA: ^M = C-M, ^L = C-L, ^G = C-G, ^R = C-R, ^~ = pauză 1 secundă,"
+msgstr ""
+" (LEGENDA: ^M = C-M, ^L = C-L, ^G = C-G, ^R = C-R, ^~ = pauză 1 secundă,"
 
 #: src/config.c:1775
 msgid "  \\u = username, \\p = password, \\\\ = \\, \\e = toggle echo, "
-msgstr "  \\u = nume utilizator, \\p = parolă, \\\\ = \\, \\e = inversare echo, "
+msgstr ""
+"  \\u = nume utilizator, \\p = parolă, \\\\ = \\, \\e = inversare echo, "
 
 #: src/config.c:1777
-msgid "  \\l = toggle LF, \\bX1..Xn<sp> = change baud rate. Example: \"\\beq \""
-msgstr "  \\l = comută LF, \\bX1..Xn<sp> = modifică viteza de transmisie(baud). Exemplu: \"\\beq \""
+msgid ""
+"  \\l = toggle LF, \\bX1..Xn<sp> = change baud rate. Example: \"\\beq \""
+msgstr ""
+"  \\l = comută LF, \\bX1..Xn<sp> = modifică viteza de transmisie(baud). "
+"Exemplu: \"\\beq \""
 
 #: src/config.c:1779
-msgid "  = 115200 8N1. (See the \"Comm Parameters\" menu for valid values of X.))"
-msgstr "  = 115200 8N1. (Consultați meniul „Parametrii de comunicație” pentru valorile valide ale lui X.))"
+msgid ""
+"  = 115200 8N1. (See the \"Comm Parameters\" menu for valid values of X.))"
+msgstr ""
+"  = 115200 8N1. (Consultați meniul „Parametrii de comunicație” pentru "
+"valorile valide ale lui X.))"
 
 #: src/config.c:1794
 msgid "CHANGED"
@@ -702,7 +715,8 @@ msgstr "Conversie caracter"
 
 #: src/config.c:1898
 msgid " char    in out    char    in out    char    in out    char    in out\n"
-msgstr " char    in out    char    in out    char    in out    char    in out\n"
+msgstr ""
+" char    in out    char    in out    char    in out    char    in out\n"
 
 #: src/config.c:1920
 msgid ""
@@ -926,7 +940,8 @@ msgstr "Nu s-a putut citi lista telefonică\n"
 #: src/dial.c:1046
 #, c-format
 msgid "Converted dialdir to new format, old saved as %s.v%hd"
-msgstr "Dialdir a fost convertit la formatul nou, cel vechi a fost salvat ca %s.v%hd"
+msgstr ""
+"Dialdir a fost convertit la formatul nou, cel vechi a fost salvat ca %s.v%hd"
 
 #: src/dial.c:1081
 msgid "Cannot open ~/.dialdir for writing!"
@@ -1072,7 +1087,8 @@ msgstr "Director de Apelare"
 
 #: src/dial.c:1599
 msgid "     Name            Number            Last on      Times Script\n"
-msgstr "     Nume            Număr            Ultima dată pe      De câte ori\n"
+msgstr ""
+"     Nume            Număr            Ultima dată pe      De câte ori\n"
 
 #: src/dial.c:1773
 msgid "Find an entry"
@@ -1153,7 +1169,8 @@ msgstr "Nu se poate face copia de rezervă!"
 
 #: src/file.c:554 src/file.c:567
 msgid "Too many files tagged - buffer would overflow"
-msgstr "Prea multe fișiere selectate - capacitatea memoriei tampon va fi depășită"
+msgstr ""
+"Prea multe fișiere selectate - capacitatea memoriei tampon va fi depășită"
 
 #: src/file.c:671 src/file.c:798
 msgid "Can select only one!"
@@ -1240,15 +1257,18 @@ msgstr "Salt la shell....J\n"
 
 #: src/help.c:63
 msgid " Capture on/off.....L  Hangup.............H | eXit and reset.....X\n"
-msgstr " Captură act/dez..L  Deconectare..........H | Ieșire cu reinițiere....X\n"
+msgstr ""
+" Captură act/dez..L  Deconectare..........H | Ieșire cu reinițiere....X\n"
 
 #: src/help.c:64
 msgid " send break.........F  initialize Modem...M | Quit with no reset.Q\n"
-msgstr " trimitere break....F  inițializare Modem...M | Ieșire fără reinițiere Q\n"
+msgstr ""
+" trimitere break....F  inițializare Modem...M | Ieșire fără reinițiere Q\n"
 
 #: src/help.c:65
 msgid " Terminal settings..T  run Kermit.........K | Cursor key mode....I\n"
-msgstr " Configurări terminal..T  rulare Kermit.........K | mod tastă cursor..I\n"
+msgstr ""
+" Configurări terminal..T  rulare Kermit.........K | mod tastă cursor..I\n"
 
 #: src/help.c:66
 msgid " lineWrap on/off....W"
@@ -1260,7 +1280,8 @@ msgstr "  Echo local act/dez..E | Ecran ajutor......Z\n"
 
 #: src/help.c:68
 msgid " Paste file.........Y  Timestamp toggle...N | scroll Back........B\n"
-msgstr " Lipește filier.........Y  Comutare MarcareTimp...N | scroll Back........B\n"
+msgstr ""
+" Lipește filier.........Y  Comutare MarcareTimp...N | scroll Back........B\n"
 
 #: src/help.c:69
 msgid " Add Carriage Ret...U"
@@ -1415,8 +1436,11 @@ msgid "Search Wrapping Around to Start!"
 msgstr "Căutarea se află lângă Start!"
 
 #: src/minicom.c:484
-msgid "HISTORY: U=Up D=Down F=PgDn B=PgUp s=Srch S=CaseLess N=Next C=Cite ESC=Exit "
-msgstr "ISTORIC: U=Sus D=Jos F=PgJos B=PgSus s=Caut S=FărăCaz N=Următ. C=Citat ESC=Ieșire "
+msgid ""
+"HISTORY: U=Up D=Down F=PgDn B=PgUp s=Srch S=CaseLess N=Next C=Cite ESC=Exit "
+msgstr ""
+"ISTORIC: U=Sus D=Jos F=PgJos B=PgSus s=Caut S=FărăCaz N=Următ. C=Citat "
+"ESC=Ieșire "
 
 #: src/minicom.c:524
 msgid "History buffer Disabled!"
@@ -1441,12 +1465,16 @@ msgstr ""
 "  Tastați mai întâi, „s” sau „S”!"
 
 #: src/minicom.c:748 src/minicom.c:791
-msgid "  CITATION: ENTER=select start line ESC=exit                               "
-msgstr "  CITARE: ENTER=selecție linie start ESC=ieșire                            "
+msgid ""
+"  CITATION: ENTER=select start line ESC=exit                               "
+msgstr ""
+"  CITARE: ENTER=selecție linie start ESC=ieșire                            "
 
 #: src/minicom.c:765
-msgid "  CITATION: ENTER=select end line ESC=exit                                 "
-msgstr "  CITARE: ENTER=selecție linie sfârșit ESC=ieșire                          "
+msgid ""
+"  CITATION: ENTER=select end line ESC=exit                                 "
+msgstr ""
+"  CITARE: ENTER=selecție linie sfârșit ESC=ieșire                          "
 
 #: src/minicom.c:825
 #, c-format
@@ -1470,7 +1498,8 @@ msgid ""
 "  -o, --noinit           : do not initialize modem & lockfiles at startup\n"
 "  -m, --metakey          : use meta or alt key for commands\n"
 "  -M, --metakey8         : use 8bit meta key for commands\n"
-"  -l, --ansi             : literal; assume screen uses non IBM-PC character set\n"
+"  -l, --ansi             : literal; assume screen uses non IBM-PC character "
+"set\n"
 "  -L, --iso              : don't assume screen uses ISO8859\n"
 "  -w, --wrap             : Linewrap on\n"
 "  -H, --displayhex       : display output in hex\n"
@@ -1496,27 +1525,38 @@ msgstr ""
 "Utilizare: %s [OPȚIUNE]... [configurare]\n"
 "Un program de terminal pentru Linux și alte sisteme asemănătoare Unix.\n"
 "\n"
-"  -b, --baudrate         : stabilește viteza de transmisie(baud) (ignoră valoarea din configurare)\n"
-"  -D, --device           : stabilește numele dispozitivului (ignoră valoarea din configurare)\n"
+"  -b, --baudrate         : stabilește viteza de transmisie(baud) (ignoră "
+"valoarea din configurare)\n"
+"  -D, --device           : stabilește numele dispozitivului (ignoră valoarea "
+"din configurare)\n"
 "  -s, --setup            : se intră în modul de configurare\n"
-"  -o, --noinit           : nu se inițializează modemul și fișierele de blocare la pornire\n"
-"  -m, --metakey          : se utilizează tasta «meta» sau «alt» pentru comenzi\n"
-"  -M, --metakey8         : se utilizează tasta meta pe 8 biți pentru comenzi\n"
-"  -l, --ansi             : literal; se deduce că ecranul utilizează un set de caractere non IBM-PC\n"
+"  -o, --noinit           : nu se inițializează modemul și fișierele de "
+"blocare la pornire\n"
+"  -m, --metakey          : se utilizează tasta «meta» sau «alt» pentru "
+"comenzi\n"
+"  -M, --metakey8         : se utilizează tasta meta pe 8 biți pentru "
+"comenzi\n"
+"  -l, --ansi             : literal; se deduce că ecranul utilizează un set "
+"de caractere non IBM-PC\n"
 "  -L, --iso              : nu se va deduce că ecranul utilizează ISO8859\n"
 "  -w, --wrap             : se activează încadrarea liniei\n"
 "  -H, --displayhex       : afișează ieșirea în hex\n"
-"  -z, --statline         : se încearcă să se utilizeze linia de stare a terminalului\n"
+"  -z, --statline         : se încearcă să se utilizeze linia de stare a "
+"terminalului\n"
 "  -7, --7bit             : forțează modul de 7biți\n"
 "  -8, --8bit             : forțează modul de 8biți\n"
-"  -c, --color=on/off     : activează sau dezactivează utilizarea culorilor în stil ANSI\n"
-"  -a, --attrib=on/off    : activează sau dezactivează atributele inversate sau evidențiate\n"
+"  -c, --color=on/off     : activează sau dezactivează utilizarea culorilor "
+"în stil ANSI\n"
+"  -a, --attrib=on/off    : activează sau dezactivează atributele inversate "
+"sau evidențiate\n"
 "  -t, --term=TERM        : suprascrie variabila de mediu TERM\n"
 "  -S, --script=SCRIPT    : rulează SCRIPTUL la pornire\n"
-"  -d, --dial=ENTRY       : apelează ENTRY(intrarea) din directorul de apelare\n"
+"  -d, --dial=ENTRY       : apelează ENTRY(intrarea) din directorul de "
+"apelare\n"
 "  -p, --ptty=TTYP        : se conectează la pseudo terminal\n"
 "  -C, --capturefile=FILE : începe captura în FILE(fișier)\n"
-"  --capturefile-buffer-mode=MOD  : stabilește modul de încărcare al memoriei tampon,\n"
+"  --capturefile-buffer-mode=MOD  : stabilește modul de încărcare al memoriei "
+"tampon,\n"
 "                                    a fișierului de captură\n"
 "  -F, --statlinefmt      : formatul liniei de stare\n"
 "  -R, --remotecharset    : setul de caractere al partenerului de comunicare\n"
@@ -1524,7 +1564,8 @@ msgstr ""
 "  -h, --help             : afișează ajutorul\n"
 "  configuration          : fișierul de configurare ce va fi utilizat\n"
 "\n"
-"Aceste opțiuni pot fi specificate, de asemenea, în variabila de mediu MINICOM.\n"
+"Aceste opțiuni pot fi specificate, de asemenea, în variabila de mediu "
+"MINICOM.\n"
 
 #: src/minicom.c:867
 #, c-format
@@ -1742,12 +1783,17 @@ msgstr "Nu"
 #: src/rwconf.c:229
 #, c-format
 msgid "# Machine-generated file - use \"minicom -s\" to change parameters.\n"
-msgstr "# Fișier generat de mașină - folosiți «minicom -s» pentru a schimba parametrii.\n"
+msgstr ""
+"# Fișier generat de mașină - folosiți «minicom -s» pentru a schimba "
+"parametrii.\n"
 
 #: src/rwconf.c:231
 #, c-format
-msgid "# Machine-generated file - use setup menu in minicom to change parameters.\n"
-msgstr "# Fișier generat de mașină - folosiți meniul de configurări pentru a schimba parametrii.\n"
+msgid ""
+"# Machine-generated file - use setup menu in minicom to change parameters.\n"
+msgstr ""
+"# Fișier generat de mașină - folosiți meniul de configurări pentru a schimba "
+"parametrii.\n"
 
 #: src/rwconf.c:256
 #, c-format
@@ -1789,7 +1835,8 @@ msgstr "runscript: nu s-a putut deschide %s%s\n"
 #: src/script.c:363
 #, c-format
 msgid "Input line %u too long, aborting (and fix me!)!\n"
-msgstr "Linia de intrare %u, este prea lungă, se anulează (și remediază-mă!)!\n"
+msgstr ""
+"Linia de intrare %u, este prea lungă, se anulează (și remediază-mă!)!\n"
 
 #: src/script.c:372 src/script.c:486
 #, c-format
@@ -1918,7 +1965,9 @@ msgstr "Introduceți numele de fișiere"
 
 #: src/updown.c:290
 msgid "Out of memory: could allocate buffer for command line"
-msgstr "Memorie insuficientă: nu s-a putut aloca memorie tampon pentru linia de comandă"
+msgstr ""
+"Memorie insuficientă: nu s-a putut aloca memorie tampon pentru linia de "
+"comandă"
 
 #: src/updown.c:302
 #, c-format
@@ -1989,7 +2038,8 @@ msgstr " C -   Nume script     :"
 
 #: src/updown.c:651
 msgid "Change which setting?     (Return to run, ESC to stop)"
-msgstr "Ce configurație să modific?     (Return pentru rulare, ESC pentru oprire)"
+msgstr ""
+"Ce configurație să modific?     (Return pentru rulare, ESC pentru oprire)"
 
 #: src/updown.c:656
 msgid "Run a script"

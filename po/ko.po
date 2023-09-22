@@ -7,15 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: minicom 2.9-rc1\n"
 "Report-Msgid-Bugs-To: minicom-devel@lists.alioth.debian.org\n"
-"POT-Creation-Date: 2023-05-18 10:45+0200\n"
+"POT-Creation-Date: 2023-09-22 23:10+0200\n"
 "PO-Revision-Date: 2023-05-23 04:17+0900\n"
 "Last-Translator: Seong-ho Cho <darkcircle.0426@gmail.com>\n"
 "Language-Team: Korean <translation-team-ko@googlegroups.com>\n"
 "Language: ko\n"
-"X-Bugs: Report translation errors to the Language-Team address.\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Bugs: Report translation errors to the Language-Team address.\n"
 "X-Generator: Poedit 2.3.1\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
@@ -261,7 +261,9 @@ msgstr "모뎀 및 전화걸기 매개변수 설정"
 
 #: src/config.c:763
 msgid "    Return or Esc to exit. Edit A+B to get defaults."
-msgstr "    빠져 나가려면 리턴 또는 Esc 키를 누르십시오. 기본 설정 값을 가져오려면 A+B를 편집하십시오."
+msgstr ""
+"    빠져 나가려면 리턴 또는 Esc 키를 누르십시오. 기본 설정 값을 가져오려면 "
+"A+B를 편집하십시오."
 
 #: src/config.c:909
 msgid " C - Status line is         :"
@@ -635,12 +637,15 @@ msgid "  \\u = username, \\p = password, \\\\ = \\, \\e = toggle echo, "
 msgstr "  \\u = 사용자명, \\p = 암호입력, \\\\ = \\, \\e = 반향 전환, "
 
 #: src/config.c:1777
-msgid "  \\l = toggle LF, \\bX1..Xn<sp> = change baud rate. Example: \"\\beq \""
+msgid ""
+"  \\l = toggle LF, \\bX1..Xn<sp> = change baud rate. Example: \"\\beq \""
 msgstr "  \\l = LF 전환, \\bX1..Xn<sp> = 보 전송율 전환. 에: \"\\beq \""
 
 #: src/config.c:1779
-msgid "  = 115200 8N1. (See the \"Comm Parameters\" menu for valid values of X.))"
-msgstr "  = 115200 8N1. (올바른 X 값은 \"통신 매개변수\" 메뉴를 참고하십시오.))"
+msgid ""
+"  = 115200 8N1. (See the \"Comm Parameters\" menu for valid values of X.))"
+msgstr ""
+"  = 115200 8N1. (올바른 X 값은 \"통신 매개변수\" 메뉴를 참고하십시오.))"
 
 #: src/config.c:1794
 msgid "CHANGED"
@@ -857,7 +862,9 @@ msgstr "전화번호 목록 읽기 실패\n"
 #: src/dial.c:1046
 #, c-format
 msgid "Converted dialdir to new format, old saved as %s.v%hd"
-msgstr "새 형식으로 전화걸기 디렉터리를 변환했습니다, 이전 내용은 %s.v%hd(으)로 저장했습니다"
+msgstr ""
+"새 형식으로 전화걸기 디렉터리를 변환했습니다, 이전 내용은 %s.v%hd(으)로 저장"
+"했습니다"
 
 #: src/dial.c:1081
 msgid "Cannot open ~/.dialdir for writing!"
@@ -1342,8 +1349,11 @@ msgid "Search Wrapping Around to Start!"
 msgstr "처음부터 다시 검색을 시작합니다!"
 
 #: src/minicom.c:484
-msgid "HISTORY: U=Up D=Down F=PgDn B=PgUp s=Srch S=CaseLess N=Next C=Cite ESC=Exit "
-msgstr "기록: U=상 D=하 F=페이지아래 B=페이지위 s=검색 S=대소문자_무관 N=다음 C=인용 ESC=나감 "
+msgid ""
+"HISTORY: U=Up D=Down F=PgDn B=PgUp s=Srch S=CaseLess N=Next C=Cite ESC=Exit "
+msgstr ""
+"기록: U=상 D=하 F=페이지아래 B=페이지위 s=검색 S=대소문자_무관 N=다음 C=인용 "
+"ESC=나감 "
 
 #: src/minicom.c:524
 msgid "History buffer Disabled!"
@@ -1362,12 +1372,16 @@ msgstr ""
 "  's' 또는 'S'를 먼저 누르십시오!"
 
 #: src/minicom.c:748 src/minicom.c:791
-msgid "  CITATION: ENTER=select start line ESC=exit                               "
-msgstr "  인용: ENTER=시작 행 선택 ESC=나감                                        "
+msgid ""
+"  CITATION: ENTER=select start line ESC=exit                               "
+msgstr ""
+"  인용: ENTER=시작 행 선택 ESC=나감                                        "
 
 #: src/minicom.c:765
-msgid "  CITATION: ENTER=select end line ESC=exit                                 "
-msgstr "  인용: ENTER=마침 행 선택 ESC=나감                                        "
+msgid ""
+"  CITATION: ENTER=select end line ESC=exit                                 "
+msgstr ""
+"  인용: ENTER=마침 행 선택 ESC=나감                                        "
 
 #: src/minicom.c:825
 #, c-format
@@ -1391,7 +1405,8 @@ msgid ""
 "  -o, --noinit           : do not initialize modem & lockfiles at startup\n"
 "  -m, --metakey          : use meta or alt key for commands\n"
 "  -M, --metakey8         : use 8bit meta key for commands\n"
-"  -l, --ansi             : literal; assume screen uses non IBM-PC character set\n"
+"  -l, --ansi             : literal; assume screen uses non IBM-PC character "
+"set\n"
 "  -L, --iso              : don't assume screen uses ISO8859\n"
 "  -w, --wrap             : Linewrap on\n"
 "  -H, --displayhex       : display output in hex\n"
@@ -1654,12 +1669,15 @@ msgstr "아니요"
 #: src/rwconf.c:229
 #, c-format
 msgid "# Machine-generated file - use \"minicom -s\" to change parameters.\n"
-msgstr "# 기계-생성 파일 - 매개변수를 바꾸려면 \"minicom -s\" 명령을 활용하십시오.\n"
+msgstr ""
+"# 기계-생성 파일 - 매개변수를 바꾸려면 \"minicom -s\" 명령을 활용하십시오.\n"
 
 #: src/rwconf.c:231
 #, c-format
-msgid "# Machine-generated file - use setup menu in minicom to change parameters.\n"
-msgstr "# 기계-생성 파일 - 미니컴에서 설정 메뉴를 활용하여 매개변수를 바꾸십시오.\n"
+msgid ""
+"# Machine-generated file - use setup menu in minicom to change parameters.\n"
+msgstr ""
+"# 기계-생성 파일 - 미니컴에서 설정 메뉴를 활용하여 매개변수를 바꾸십시오.\n"
 
 #: src/rwconf.c:256
 #, c-format

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: minicom 2.9-rc1\n"
 "Report-Msgid-Bugs-To: minicom-devel@lists.alioth.debian.org\n"
-"POT-Creation-Date: 2023-05-18 10:45+0200\n"
+"POT-Creation-Date: 2023-09-22 23:10+0200\n"
 "PO-Revision-Date: 2023-05-22 20:03+0200\n"
 "Last-Translator: Jochen Hein <jochen@jochen.org>\n"
 "Language-Team: German <translation-team-de@lists.sourceforge.net>\n"
@@ -331,7 +331,8 @@ msgstr "Die Vorder- und Hintergrundfarbe im Menü sind identisch. Bitte ändern!
 
 #: src/config.c:973
 msgid "Terminal foreground == background color, change!"
-msgstr "Die Vorder- und Hintergrundfarbe im Terminal sind identisch. Bitte ändern!"
+msgstr ""
+"Die Vorder- und Hintergrundfarbe im Terminal sind identisch. Bitte ändern!"
 
 #: src/config.c:985 src/config.c:1375
 msgid "disabled"
@@ -484,7 +485,8 @@ msgstr "Die Konfiguration wurde gespeichert"
 
 #: src/config.c:1455
 msgid "ERROR: Macros have changed but no filename is set!"
-msgstr "Fehler: Makros wurden verändert, aber kein Dateiname zum Speichern angegeben"
+msgstr ""
+"Fehler: Makros wurden verändert, aber kein Dateiname zum Speichern angegeben"
 
 #: src/config.c:1459
 #, c-format
@@ -631,19 +633,27 @@ msgstr "F1 bis F12 Makros"
 
 #: src/config.c:1773
 msgid " (LEGEND: ^M = C-M, ^L = C-L, ^G = C-G, ^R = C-R, ^~ = pause 1 second,"
-msgstr " (Legende: ^M = Strg-M, ^L = Strg-L, ^G = Strg-G, ^R = Strg-R, ^~ = eine Sekunde Pause,"
+msgstr ""
+" (Legende: ^M = Strg-M, ^L = Strg-L, ^G = Strg-G, ^R = Strg-R, ^~ = eine "
+"Sekunde Pause,"
 
 #: src/config.c:1775
 msgid "  \\u = username, \\p = password, \\\\ = \\, \\e = toggle echo, "
 msgstr "  \\u = Benutzername, \\p = Passwort, \\\\ = \\, \\e = Echo an/aus, "
 
 #: src/config.c:1777
-msgid "  \\l = toggle LF, \\bX1..Xn<sp> = change baud rate. Example: \"\\beq \""
-msgstr "  \\l = Zeilenvorschub an/aus, \\bX1..Xn<sp> = Baud Rate ändern. Beispiel: \"\\beq \""
+msgid ""
+"  \\l = toggle LF, \\bX1..Xn<sp> = change baud rate. Example: \"\\beq \""
+msgstr ""
+"  \\l = Zeilenvorschub an/aus, \\bX1..Xn<sp> = Baud Rate ändern. Beispiel: "
+"\"\\beq \""
 
 #: src/config.c:1779
-msgid "  = 115200 8N1. (See the \"Comm Parameters\" menu for valid values of X.))"
-msgstr "  = 115200 8N1. (Siehe das Menü »Kommunikationsparameter« für gültige Werte für X.))"
+msgid ""
+"  = 115200 8N1. (See the \"Comm Parameters\" menu for valid values of X.))"
+msgstr ""
+"  = 115200 8N1. (Siehe das Menü »Kommunikationsparameter« für gültige Werte "
+"für X.))"
 
 #: src/config.c:1794
 msgid "CHANGED"
@@ -655,7 +665,8 @@ msgstr "Zeichensatz-Konvertierung"
 
 #: src/config.c:1898
 msgid " char    in out    char    in out    char    in out    char    in out\n"
-msgstr " Zeichen in out    Zeichen in out    Zeichen in out    Zeichen in out\n"
+msgstr ""
+" Zeichen in out    Zeichen in out    Zeichen in out    Zeichen in out\n"
 
 #: src/config.c:1920
 msgid ""
@@ -1329,11 +1340,14 @@ msgstr "Die Umgebungsvariable SHELL ist nicht gesetzt"
 
 #: src/minicom.c:152 src/updown.c:314 src/updown.c:530 src/updown.c:732
 msgid "Out of memory: could not fork()"
-msgstr "Kein Hauptspeicher mehr verfügbar: Das Erzeugen eines neuen Prozesses ist nicht möglich"
+msgstr ""
+"Kein Hauptspeicher mehr verfügbar: Das Erzeugen eines neuen Prozesses ist "
+"nicht möglich"
 
 #: src/minicom.c:162
 msgid "Shelled out. Type \"exit\" to return.\n"
-msgstr "Shell aufgerufen. Geben Sie »exit« ein, um zu minicom zurückzukehren.\n"
+msgstr ""
+"Shell aufgerufen. Geben Sie »exit« ein, um zu minicom zurückzukehren.\n"
 
 #: src/minicom.c:283
 msgid "SEARCH FOR (ESC=Exit)"
@@ -1344,8 +1358,11 @@ msgid "Search Wrapping Around to Start!"
 msgstr "Suche wird am Anfang fortgesetzt"
 
 #: src/minicom.c:484
-msgid "HISTORY: U=Up D=Down F=PgDn B=PgUp s=Srch S=CaseLess N=Next C=Cite ESC=Exit "
-msgstr "History: U=Hoch D=Runter F=BildHoch B=BildRunter s=Suche S=Grkl N=Nächste C=Cite ESC=Verlassen "
+msgid ""
+"HISTORY: U=Up D=Down F=PgDn B=PgUp s=Srch S=CaseLess N=Next C=Cite ESC=Exit "
+msgstr ""
+"History: U=Hoch D=Runter F=BildHoch B=BildRunter s=Suche S=Grkl N=Nächste "
+"C=Cite ESC=Verlassen "
 
 #: src/minicom.c:524
 msgid "History buffer Disabled!"
@@ -1364,12 +1381,17 @@ msgstr ""
 "  Bitte verwenden Sie zunächst »s« oder »S«!"
 
 #: src/minicom.c:748 src/minicom.c:791
-msgid "  CITATION: ENTER=select start line ESC=exit                               "
-msgstr "  Selektion: ENTER=Startzeile auswählen  ESC=Verlassen                          "
+msgid ""
+"  CITATION: ENTER=select start line ESC=exit                               "
+msgstr ""
+"  Selektion: ENTER=Startzeile auswählen  "
+"ESC=Verlassen                          "
 
 #: src/minicom.c:765
-msgid "  CITATION: ENTER=select end line ESC=exit                                 "
-msgstr "  Selektion: ENTER=Endezeile auswählen   ESC=Verlassen                      "
+msgid ""
+"  CITATION: ENTER=select end line ESC=exit                                 "
+msgstr ""
+"  Selektion: ENTER=Endezeile auswählen   ESC=Verlassen                      "
 
 #: src/minicom.c:825
 #, c-format
@@ -1393,7 +1415,8 @@ msgid ""
 "  -o, --noinit           : do not initialize modem & lockfiles at startup\n"
 "  -m, --metakey          : use meta or alt key for commands\n"
 "  -M, --metakey8         : use 8bit meta key for commands\n"
-"  -l, --ansi             : literal; assume screen uses non IBM-PC character set\n"
+"  -l, --ansi             : literal; assume screen uses non IBM-PC character "
+"set\n"
 "  -L, --iso              : don't assume screen uses ISO8859\n"
 "  -w, --wrap             : Linewrap on\n"
 "  -H, --displayhex       : display output in hex\n"
@@ -1419,18 +1442,23 @@ msgstr ""
 "Syntax: %s [Option]... [Konfiguration]\n"
 "Ein Terminalprogramm für Linux und andere Unix-artige Systeme.\n"
 "\n"
-"  -b, --baudrate         : Setze Baudrate (ignoriere den Wert aus der Konfiguration)\n"
-"  -D, --device           : Setze den Gerätename (ignoriere den Wert aus der Konfiguration)\n"
+"  -b, --baudrate         : Setze Baudrate (ignoriere den Wert aus der "
+"Konfiguration)\n"
+"  -D, --device           : Setze den Gerätename (ignoriere den Wert aus der "
+"Konfiguration)\n"
 "  -s, --setup            : Konfigurationsmodus starten\n"
-"  -o, --noinit           : Modem und Lockdatei beim Start nicht initialisieren\n"
+"  -o, --noinit           : Modem und Lockdatei beim Start nicht "
+"initialisieren\n"
 "  -m, --metakey          : Verwende Meta oder Alt als Kommando-Taste\n"
 "  -M, --metakey8         : Verwende 8bit-Meta als Kommando-Taste\n"
-"  -l, --ansi             : literal; Das Terminal verwendet nicht den IBM-PC \n"
+"  -l, --ansi             : literal; Das Terminal verwendet nicht den IBM-"
+"PC \n"
 "                           Zeichensatz\n"
 "  -L, --iso              : Terminal verwendet nicht den ISO8859 Zeichensatz\n"
 "  -w, --wrap             : Automatischer Zeilenumbruch an\n"
 "  -H, --displayhex       : display output in hex\n"
-"  -z, --statline         : Versuche die Statuszeile des Terminals zu verwenden\n"
+"  -z, --statline         : Versuche die Statuszeile des Terminals zu "
+"verwenden\n"
 "  -7, --7bit             : 7bit Modus verwenden\n"
 "  -8, --8bit             : 8bit Modus verwenden\n"
 "  -c, --color=on/off     : ANSI Farben verwenden an/aus\n"
@@ -1446,7 +1474,8 @@ msgstr ""
 "  -v, --version          : Gebe die Versionsinformationen aus und beende\n"
 "  configuration          : Name der Konfigurationsdatei\n"
 "\n"
-"Diese Optionen können außerdem in der Umgebungsvariablen MINICOM angegeben werden.\n"
+"Diese Optionen können außerdem in der Umgebungsvariablen MINICOM angegeben "
+"werden.\n"
 
 #: src/minicom.c:867
 #, c-format
@@ -1469,7 +1498,8 @@ msgstr ""
 "Das Verzeichnis mit der Konfiguration und der Zugriffskontrolle\n"
 "ist »%s«.\n"
 "\n"
-"Melden Sie Fehler (auf Englisch, mit LC_ALL=C) an »minicom-devel@lists.alioth.debian.org«.\n"
+"Melden Sie Fehler (auf Englisch, mit LC_ALL=C) an »minicom-devel@lists."
+"alioth.debian.org«.\n"
 
 #: src/minicom.c:987
 #, c-format
@@ -1547,7 +1577,9 @@ msgstr "Ungültiger Puffermode »%s«\n"
 
 #: src/minicom.c:1501
 msgid "You don't exist. Go away.\n"
-msgstr "Ihre Benutzerkennung ist nicht in der Benutzerdatenbank (/etc/passwd) enthalten. Gehen Sie weg!\n"
+msgstr ""
+"Ihre Benutzerkennung ist nicht in der Benutzerdatenbank (/etc/passwd) "
+"enthalten. Gehen Sie weg!\n"
 
 #: src/minicom.c:1585
 msgid "Sorry. Your screen is too small.\n"
@@ -1662,7 +1694,8 @@ msgstr "# Machinell erzeugte Datei - Verwenden Sie \"minicom -s\" zum Ändern\n"
 
 #: src/rwconf.c:231
 #, c-format
-msgid "# Machine-generated file - use setup menu in minicom to change parameters.\n"
+msgid ""
+"# Machine-generated file - use setup menu in minicom to change parameters.\n"
 msgstr ""
 "# Diese Datei ist maschinell erzeugt. Bitte verwenden Sie das\n"
 "# Einstellungs-Menü im minicom-Programm, um die Einstellungen\n"
@@ -1863,7 +1896,8 @@ msgid ""
 " Failure executing protocol. Press any key to continue..."
 msgstr ""
 "\n"
-" Fehler beim Ausführen des Übertragungsprotokolls. Drücken Sie eine beliebige Taste zum Fortfahren ..."
+" Fehler beim Ausführen des Übertragungsprotokolls. Drücken Sie eine "
+"beliebige Taste zum Fortfahren ..."
 
 #: src/updown.c:437
 msgid ""
@@ -1934,7 +1968,9 @@ msgstr "Es ist keine termcap-Datenbank vorhanden\n"
 #: src/window.c:1911
 #, c-format
 msgid "No cursor motion capability (cm)\n"
-msgstr "In der Terminal-Beschreibung ist die Fähigkeit den Cursor zu bewegen (cm) nicht enthalten\n"
+msgstr ""
+"In der Terminal-Beschreibung ist die Fähigkeit den Cursor zu bewegen (cm) "
+"nicht enthalten\n"
 
 #: src/window.c:1920
 #, c-format

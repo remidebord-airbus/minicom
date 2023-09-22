@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: minicom 2.9-rc1\n"
 "Report-Msgid-Bugs-To: minicom-devel@lists.alioth.debian.org\n"
-"POT-Creation-Date: 2023-05-18 10:45+0200\n"
+"POT-Creation-Date: 2023-09-22 23:10+0200\n"
 "PO-Revision-Date: 2023-05-23 00:04+0200\n"
 "Last-Translator: Sebastian Rasmussen <sebras@gmail.com>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
@@ -629,19 +629,24 @@ msgstr "F1 till F12 makron"
 
 #: src/config.c:1773
 msgid " (LEGEND: ^M = C-M, ^L = C-L, ^G = C-G, ^R = C-R, ^~ = pause 1 second,"
-msgstr " (FÖRKLAR: ^M = C-M, ^L = C-L, ^G = C-G, ^R = C-R, ^~ = paus i 1 sekund,"
+msgstr ""
+" (FÖRKLAR: ^M = C-M, ^L = C-L, ^G = C-G, ^R = C-R, ^~ = paus i 1 sekund,"
 
 #: src/config.c:1775
 msgid "  \\u = username, \\p = password, \\\\ = \\, \\e = toggle echo, "
 msgstr "  \\u = användarnamn, \\p = lösenord, \\\\ = \\, \\e = växla eko, "
 
 #: src/config.c:1777
-msgid "  \\l = toggle LF, \\bX1..Xn<sp> = change baud rate. Example: \"\\beq \""
-msgstr "  \\l = växla LF, \\bX1..Xn<sp> = ändra baudhastighet. Exempel: \"\\beq \""
+msgid ""
+"  \\l = toggle LF, \\bX1..Xn<sp> = change baud rate. Example: \"\\beq \""
+msgstr ""
+"  \\l = växla LF, \\bX1..Xn<sp> = ändra baudhastighet. Exempel: \"\\beq \""
 
 #: src/config.c:1779
-msgid "  = 115200 8N1. (See the \"Comm Parameters\" menu for valid values of X.))"
-msgstr "  = 115200 8N1. (Se menyn \"Kommunikationsparametrar\" för värden för X.))"
+msgid ""
+"  = 115200 8N1. (See the \"Comm Parameters\" menu for valid values of X.))"
+msgstr ""
+"  = 115200 8N1. (Se menyn \"Kommunikationsparametrar\" för värden för X.))"
 
 #: src/config.c:1794
 msgid "CHANGED"
@@ -653,7 +658,8 @@ msgstr "Teckenkonvertering"
 
 #: src/config.c:1898
 msgid " char    in out    char    in out    char    in out    char    in out\n"
-msgstr " tecken  in  ut    tecken  in  ut    tecken  in  ut    tecken  in  ut\n"
+msgstr ""
+" tecken  in  ut    tecken  in  ut    tecken  in  ut    tecken  in  ut\n"
 
 #: src/config.c:1920
 msgid ""
@@ -1339,8 +1345,11 @@ msgid "Search Wrapping Around to Start!"
 msgstr "Sökning återgick till start!"
 
 #: src/minicom.c:484
-msgid "HISTORY: U=Up D=Down F=PgDn B=PgUp s=Srch S=CaseLess N=Next C=Cite ESC=Exit "
-msgstr "HISTORIK: U=Upp D=Ned F=PgDn B=PgUp s=Sök S=utanSkif N=Näst C=Citat ESC=Avslut"
+msgid ""
+"HISTORY: U=Up D=Down F=PgDn B=PgUp s=Srch S=CaseLess N=Next C=Cite ESC=Exit "
+msgstr ""
+"HISTORIK: U=Upp D=Ned F=PgDn B=PgUp s=Sök S=utanSkif N=Näst C=Citat "
+"ESC=Avslut"
 
 #: src/minicom.c:524
 msgid "History buffer Disabled!"
@@ -1360,13 +1369,17 @@ msgstr ""
 
 # Hittar inte ord för CITATION
 #: src/minicom.c:748 src/minicom.c:791
-msgid "  CITATION: ENTER=select start line ESC=exit                               "
-msgstr "  CITAT: RETUR=välj startrad ESC=avsluta                                   "
+msgid ""
+"  CITATION: ENTER=select start line ESC=exit                               "
+msgstr ""
+"  CITAT: RETUR=välj startrad ESC=avsluta                                   "
 
 # Hittar inte ord för CITATION
 #: src/minicom.c:765
-msgid "  CITATION: ENTER=select end line ESC=exit                                 "
-msgstr "  CITAT: RETUR=välj slutrad ESC=avslut                                     "
+msgid ""
+"  CITATION: ENTER=select end line ESC=exit                                 "
+msgstr ""
+"  CITAT: RETUR=välj slutrad ESC=avslut                                     "
 
 #: src/minicom.c:825
 #, c-format
@@ -1390,7 +1403,8 @@ msgid ""
 "  -o, --noinit           : do not initialize modem & lockfiles at startup\n"
 "  -m, --metakey          : use meta or alt key for commands\n"
 "  -M, --metakey8         : use 8bit meta key for commands\n"
-"  -l, --ansi             : literal; assume screen uses non IBM-PC character set\n"
+"  -l, --ansi             : literal; assume screen uses non IBM-PC character "
+"set\n"
 "  -L, --iso              : don't assume screen uses ISO8859\n"
 "  -w, --wrap             : Linewrap on\n"
 "  -H, --displayhex       : display output in hex\n"
@@ -1416,13 +1430,16 @@ msgstr ""
 "Användning: %s [FLAGGA]… [konfiguration]\n"
 "Ett terminalprogram för Linux och andra unix-lika system.\n"
 "\n"
-"  -b, --baudrate         : ställ in baudhastighet (ignorera värde från konfiguration)\n"
-"  -D, --device           : ställ in enhetsnamn (ignorera värde från konfig.)\n"
+"  -b, --baudrate         : ställ in baudhastighet (ignorera värde från "
+"konfiguration)\n"
+"  -D, --device           : ställ in enhetsnamn (ignorera värde från "
+"konfig.)\n"
 "  -s, --setup            : gå in i inställningsläge\n"
 "  -o, --noinit           : initiera inte modem & låsfiler vid uppstart\n"
 "  -m, --metakey          : använd meta- eller alt-tangent för kommandon\n"
 "  -M, --metakey8         : använd 8bit metatangent för kommandon\n"
-"  -l, --ansi             : förutsätt att skärm inte använder IBM-PC teckenupp.\n"
+"  -l, --ansi             : förutsätt att skärm inte använder IBM-PC "
+"teckenupp.\n"
 "  -L, --iso              : förutsätt inte att skärm använder ISO8859\n"
 "  -w, --wrap             : Radbrytning på\n"
 "  -H, --displayhex       : visa utdata i hex\n"
@@ -1430,7 +1447,8 @@ msgstr ""
 "  -7, --7bit             : tvinga 7bitarsläge\n"
 "  -8, --8bit             : tvinga 8bitarsläge\n"
 "  -c, --color=on/off     : använd ANSI-stilfärg på eller av\n"
-"  -a, --attrib=on/off    : använd omvänt- eller markeringsattribut på eller av\n"
+"  -a, --attrib=on/off    : använd omvänt- eller markeringsattribut på eller "
+"av\n"
 "  -t, --term=TERM        : åsidosätt miljövariabeln TERM\n"
 "  -S, --script=SKRIPT    : kör SKRIPT vid uppstart\n"
 "  -d, --dial=POST        : ring POST från telefonkatalog\n"
@@ -1656,12 +1674,16 @@ msgstr "Nej"
 #: src/rwconf.c:229
 #, c-format
 msgid "# Machine-generated file - use \"minicom -s\" to change parameters.\n"
-msgstr "# Maskingenererad fil - använd \"minicom -s\" för att ändra parametrar.\n"
+msgstr ""
+"# Maskingenererad fil - använd \"minicom -s\" för att ändra parametrar.\n"
 
 #: src/rwconf.c:231
 #, c-format
-msgid "# Machine-generated file - use setup menu in minicom to change parameters.\n"
-msgstr "# Maskingenererad fil - använd inställningsmenyn i minicom för att ändra parametrar.\n"
+msgid ""
+"# Machine-generated file - use setup menu in minicom to change parameters.\n"
+msgstr ""
+"# Maskingenererad fil - använd inställningsmenyn i minicom för att ändra "
+"parametrar.\n"
 
 #: src/rwconf.c:256
 #, c-format
@@ -1860,7 +1882,8 @@ msgid ""
 " Failure executing protocol. Press any key to continue..."
 msgstr ""
 "\n"
-" Misslyckades med att köra protokoll. Tryck på en tangent för att fortsätta..."
+" Misslyckades med att köra protokoll. Tryck på en tangent för att "
+"fortsätta..."
 
 #: src/updown.c:437
 msgid ""
@@ -1955,7 +1978,9 @@ msgstr "Inte tillräckligt minne\n"
 #~ msgstr "Du kan inte ändra färger i svart-vitt-läge"
 
 #~ msgid "minicom: WARNING: configuration file not found, using defaults\n"
-#~ msgstr "minicom: VARNING: konfigurationsfil hittades inte, använder förvalda värden\n"
+#~ msgstr ""
+#~ "minicom: VARNING: konfigurationsfil hittades inte, använder förvalda "
+#~ "värden\n"
 
 #~ msgid "minicom: there is no global configuration file %s\n"
 #~ msgstr "minicom: det finns ingen global konfigurationsfil %s\n"
@@ -2073,7 +2098,8 @@ msgstr "Inte tillräckligt minne\n"
 #~ msgstr "| Skrolla bakåt.......B"
 
 #~ msgid "sigack: unexpected ACK signal &^%%$!! (pardon my French)%c\n"
-#~ msgstr "sigack: oväntad ACK-signal &^%%$!! (ursäkta mitt ovårdade språk)%c\n"
+#~ msgstr ""
+#~ "sigack: oväntad ACK-signal &^%%$!! (ursäkta mitt ovårdade språk)%c\n"
 
 #~ msgid "minicom: out of file descriptors\n"
 #~ msgstr "minicom: slut på filbeskrivare\n"
@@ -2088,8 +2114,12 @@ msgstr "Inte tillräckligt minne\n"
 #~ msgstr "Ändring av skärmstorlek stöds inte, skärm kan bli felaktig!"
 
 # Hittar inte ord för Cite
-#~ msgid "  SCROLL MODE    U=up D=down F=page-forward B=page-backward C=Cite ESC=exit "
-#~ msgstr "  SKROLL-LÄGE     U=upp D=ned F=sida-framåt B=sida-bakåt C=Cite ESC=avslut "
+#~ msgid ""
+#~ "  SCROLL MODE    U=up D=down F=page-forward B=page-backward C=Cite "
+#~ "ESC=exit "
+#~ msgstr ""
+#~ "  SKROLL-LÄGE     U=upp D=ned F=sida-framåt B=sida-bakåt C=Cite "
+#~ "ESC=avslut "
 
 #~ msgid "Usage: %s [OPTION]... [configuration]\n"
 #~ msgstr "Användning: %s [FLAGGA]... [konfiguration]\n"
@@ -2102,22 +2132,33 @@ msgstr "Inte tillräckligt minne\n"
 #~ "\n"
 
 #~ msgid "  -s, --setup            : enter setup mode (only as root)\n"
-#~ msgstr "  -s, --setup            : gå in i inställningsläge (endast som root)\n"
+#~ msgstr ""
+#~ "  -s, --setup            : gå in i inställningsläge (endast som root)\n"
 
-#~ msgid "  -o, --noinit           : do not initialize modem & lockfiles at startup\n"
-#~ msgstr "  -o, --noinit           : initiera inte modem & låsfiler vid uppstart\n"
+#~ msgid ""
+#~ "  -o, --noinit           : do not initialize modem & lockfiles at "
+#~ "startup\n"
+#~ msgstr ""
+#~ "  -o, --noinit           : initiera inte modem & låsfiler vid uppstart\n"
 
 #~ msgid "  -m, --metakey          : use meta or alt key for commands\n"
-#~ msgstr "  -m, --metakey          : använd meta eller alt-tangent för kommandon\n"
+#~ msgstr ""
+#~ "  -m, --metakey          : använd meta eller alt-tangent för kommandon\n"
 
 #~ msgid "  -M, --metakey8         : use 8bit meta key for commands\n"
-#~ msgstr "  -M, --metakey8         : använd 8-bit meta-tangent för kommandon\n"
+#~ msgstr ""
+#~ "  -M, --metakey8         : använd 8-bit meta-tangent för kommandon\n"
 
-#~ msgid "  -l, --ansi             : literal; assume screen uses the IBM-PC character set\n"
-#~ msgstr "  -l, --ansi             : litterär; anta skärm använder IBM-PC-teckenuppsätt.\n"
+#~ msgid ""
+#~ "  -l, --ansi             : literal; assume screen uses the IBM-PC "
+#~ "character set\n"
+#~ msgstr ""
+#~ "  -l, --ansi             : litterär; anta skärm använder IBM-PC-"
+#~ "teckenuppsätt.\n"
 
 #~ msgid "  -L, --iso              : Ditto, but assume screen uses ISO8859\n"
-#~ msgstr "  -L, --iso              : Ditto men anta att skärm använder ISO8859\n"
+#~ msgstr ""
+#~ "  -L, --iso              : Ditto men anta att skärm använder ISO8859\n"
 
 #~ msgid "  -w, --wrap             : Linewrap on\n"
 #~ msgstr "  -w, --wrap             : Radbrytning på\n"
@@ -2131,8 +2172,11 @@ msgstr "Inte tillräckligt minne\n"
 #~ msgid "  -c, --color=on/off     : ANSI style color usage on or off\n"
 #~ msgstr "  -c, --color=on/off     : Använd ANSI-färger på eller av\n"
 
-#~ msgid "  -a, --attrib=on/off    : use reverse or highlight attributes on or off\n"
-#~ msgstr "  -a, --attrib=on/off    : använd omvänd eller framhäv attribut på eller av\n"
+#~ msgid ""
+#~ "  -a, --attrib=on/off    : use reverse or highlight attributes on or off\n"
+#~ msgstr ""
+#~ "  -a, --attrib=on/off    : använd omvänd eller framhäv attribut på eller "
+#~ "av\n"
 
 #~ msgid "  -t, --term=TERM        : override TERM environment variable\n"
 #~ msgstr "  -t, --term=TERM        : överskrid miljövariabel TERM\n"
@@ -2153,7 +2197,8 @@ msgstr "Inte tillräckligt minne\n"
 #~ msgstr "  -T, --disabletime      : stäng av visning av tid online\n"
 
 #~ msgid "  -v, --version          : output version information and exit\n"
-#~ msgstr "  -v, --version          : skriv ut versionsinformation och avsluta\n"
+#~ msgstr ""
+#~ "  -v, --version          : skriv ut versionsinformation och avsluta\n"
 
 #~ msgid ""
 #~ "  configuration          : configuration file to use\n"
@@ -2162,7 +2207,8 @@ msgstr "Inte tillräckligt minne\n"
 #~ "  konfiguration          : konfigurationsfil att använda\n"
 #~ "\n"
 
-#~ msgid "These options can also be specified in the MINICOM environment variable.\n"
+#~ msgid ""
+#~ "These options can also be specified in the MINICOM environment variable.\n"
 #~ msgstr "Dessa inställningar kan också anges i miljövariabeln MINICOM.\n"
 
 #~ msgid "set to "
