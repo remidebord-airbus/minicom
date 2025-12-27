@@ -1566,7 +1566,7 @@ void get_bbp(char *ba, char *bi, char *pa, char *stopb, int curr_ok)
   WIN *w;
   int x, y;
 
-  w = mc_wopen(23, 4, 58, 18, BDOUBLE, stdattr, mfcolor, mbcolor, 0, 0, 1);
+  w = mc_wopen(20, 4, 62, 18, BDOUBLE, stdattr, mfcolor, mbcolor, 0, 0, 1);
   mc_wtitle(w, TMID, _("Comm Parameters"));
 
   dirflush = 0;
