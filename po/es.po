@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: minicom 2.6.1.90\n"
 "Report-Msgid-Bugs-To: minicom-devel@alioth-lists.debian.net\n"
-"POT-Creation-Date: 2025-12-16 08:09+0100\n"
+"POT-Creation-Date: 2025-12-27 11:31+0100\n"
 "PO-Revision-Date: 2018-03-06 13:36+0100\n"
 "Last-Translator: Javier Polo Cózar <jpcozar@yahoo.es>\n"
 "Language-Team: Spanish <es@tp.org.es>\n"
@@ -577,27 +577,27 @@ msgstr "Parámetros de Comunicación"
 
 #: src/config.c:1575
 msgid " Speed            Parity      Data\n"
-msgstr " Velocidad     Paridad        Datos\n"
+msgstr " Velocidad        Paridad     Datos\n"
 
 #: src/config.c:1576
 msgid " A: <next>        L: None     S: 5\n"
-msgstr " A: <siguiente>           L: Ninguna      S: 5\n"
+msgstr " A: <siguiente>   L: Ninguna  S: 5\n"
 
 #: src/config.c:1577
 msgid " B: <prev>        M: Even     T: 6\n"
-msgstr " B: <prev>          M: Par          T: 6\n"
+msgstr " B: <prev>        M: Par      T: 6\n"
 
 #: src/config.c:1578
 msgid " C:   9600        N: Odd      U: 7\n"
-msgstr " C:   9600          N: Impar        U: 7\n"
+msgstr " C:   9600        N: Impar    U: 7\n"
 
 #: src/config.c:1579
 msgid " D:  38400        O: Mark     V: 8\n"
-msgstr " D: 38400          O: Marca        V: 8\n"
+msgstr " D:  38400        O: Marca    V: 8\n"
 
 #: src/config.c:1580
 msgid " E: 115200        P: Space\n"
-msgstr " E: 115200          P: Espacio\n"
+msgstr " E: 115200        P: Espacio\n"
 
 #: src/config.c:1582
 msgid " Stopbits\n"
@@ -609,7 +609,7 @@ msgstr " W: 1             Q: 8-N-1\n"
 
 #: src/config.c:1584
 msgid " X: 2             R: 7-E-1\n"
-msgstr "  X: 2             R: 7-E-1\n"
+msgstr " X: 2             R: 7-E-1\n"
 
 #: src/config.c:1586
 msgid " K: Current\n"
