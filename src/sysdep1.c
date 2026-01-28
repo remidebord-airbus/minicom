@@ -448,6 +448,7 @@ void m_setparms(int fd, char *baudr, char *par, char *bits, char *stopb,
 {
   int spd = -1;
   int newbaud;
+  unsigned c_cflag_cbaud = 0;
   int bit = bits[0];
 
 #ifdef POSIX_TERMIOS
@@ -551,6 +552,11 @@ void m_setparms(int fd, char *baudr, char *par, char *bits, char *stopb,
 #ifdef B4000000
     case 40000: spd = B4000000; break;
 #endif
+    default:
+		if (newbaud != -1) {
+		  spd = newbaud * 100;
+		  c_cflag_cbaud = BOTHER;
+		}
   }
 
 #if defined (_BSD43) && !defined(POSIX_TERMIOS)
@@ -592,6 +598,8 @@ void m_setparms(int fd, char *baudr, char *par, char *bits, char *stopb,
     cfsetospeed(&tty, (speed_t)spd);
     cfsetispeed(&tty, (speed_t)spd);
   }
+
+  tty.c_cflag = (tty.c_cflag & ~CBAUD) | c_cflag_cbaud;
 
   switch (bit) {
     case '5':
