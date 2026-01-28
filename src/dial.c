@@ -140,7 +140,7 @@ static int dendd = 0;
  * change the line speed accordingly.  Terminate when a space or other
  * unrecognised character is found.
  */
-const char* change_baud(const char *s)
+static const char* change_baud(const char *s)
 {
   while (s && *s
          && update_bbp_from_char(*s, P_BAUDRATE, P_BITS, P_PARITY, P_STOPB, 0))
