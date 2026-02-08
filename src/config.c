@@ -1548,13 +1548,10 @@ static const unsigned int speeds[] =
    };
 #define NR_SPEEDS (sizeof(speeds) / sizeof(speeds[0]))
 
-int speed_valid(unsigned int speed)
+static void bbp_baud_rate_prompt(WIN *w)
 {
-  unsigned i;
-  for (i = 0; i < NR_SPEEDS; ++i)
-    if (speed == speeds[i])
-      return 1;
-  return 0;
+  mc_wlocate(w, 4, 8);
+  mc_wputs(w, _("Enter Baud rate"));
 }
 
 /*
@@ -1566,7 +1563,7 @@ void get_bbp(char *ba, char *bi, char *pa, char *stopb, int curr_ok)
   WIN *w;
   int x, y;
 
-  w = mc_wopen(20, 4, 62, 18, BDOUBLE, stdattr, mfcolor, mbcolor, 0, 0, 1);
+  w = mc_wopen(20, 4, 62, 19, BDOUBLE, stdattr, mfcolor, mbcolor, 0, 0, 1);
   mc_wtitle(w, TMID, _("Comm Parameters"));
 
   dirflush = 0;
@@ -1578,6 +1575,7 @@ void get_bbp(char *ba, char *bi, char *pa, char *stopb, int curr_ok)
   mc_wputs(w, _(" C:   9600        N: Odd      U: 7\n"));
   mc_wputs(w, _(" D:  38400        O: Mark     V: 8\n"));
   mc_wputs(w, _(" E: 115200        P: Space\n"));
+  mc_wputs(w,   " Z: \n");
   mc_wputs(w, "\n");
   mc_wputs(w, _(" Stopbits\n"));
   mc_wputs(w, _(" W: 1             Q: 8-N-1\n"));
@@ -1589,6 +1587,8 @@ void get_bbp(char *ba, char *bi, char *pa, char *stopb, int curr_ok)
   mc_wputs(w, _("\n Choice, or <Enter> to exit? "));
   x = w->curx;
   y = w->cury;
+
+  bbp_baud_rate_prompt(w);
 
   mc_wredraw(w, 1);
 
@@ -1605,8 +1605,28 @@ void get_bbp(char *ba, char *bi, char *pa, char *stopb, int curr_ok)
         dirflush = 1;
         mc_wclose(w, 1);
         return;
+      case 'Z':
+      case 'z':
+        {
+          struct pars buf;
+          buf.value[0] = '\0';
+
+          mc_wlocate(w, 4, 8);
+          mc_wputs(w, "                    ");
+
+          pgets(w, 4, 8, buf.value, 64, 64, 0);
+          unsigned baudvalue;
+          if (convert_baudstring_to_uint(buf.value, &baudvalue) == 0)
+            set_P_BAUDRATE(baudvalue);
+          else
+            werror(_("Invalid baud rate given"));
+          bbp_baud_rate_prompt(w);
+
+          break;
+        }
+      /* FALLTHRU */
       default:
-	update_bbp_from_char(c, ba, bi, pa, stopb, curr_ok);
+        update_bbp_from_char(c, ba, bi, pa, stopb, curr_ok);
         break;
     }
   }
@@ -1709,7 +1729,7 @@ int update_bbp_from_char(char c, char *ba, char *bi, char *pa, char *stopb,
     case 'X':
       stopb[0] = '2';
       break;
-   default:
+    default:
       characterRecognised = 0;
       break;
   }

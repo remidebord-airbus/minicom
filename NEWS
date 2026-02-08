@@ -3,8 +3,10 @@ This file lists the most important changes to
 the previous released version. For a full list of changes
 please refer to the ChangeLog file.
 
-New for version 2.10+:
+New for version 2.11-rc1:
  - fix baudrate setting on Linux when compiled against glibc >= 2.42
+ - Add 1843200 to the baud rate list
+ - Allow any baud rate to be set
 
 New for version 2.10:
  - Add third locking method if file-based lock does not work.

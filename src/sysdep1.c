@@ -443,11 +443,10 @@ unsigned m_getmaxspd(void)
 /*
  * Set baudrate, parity and number of bits.
  */
-void m_setparms(int fd, char *baudr, char *par, char *bits, char *stopb,
+bool m_setparms(int fd, int newbaud, char *par, char *bits, char *stopb,
                 int hwf, int swf, int rs485en)
 {
   int spd = -1;
-  int newbaud;
   unsigned c_cflag_cbaud = 0;
   int bit = bits[0];
 
@@ -458,7 +457,7 @@ void m_setparms(int fd, char *baudr, char *par, char *bits, char *stopb,
 #endif /* POSIX_TERMIOS */
 
   if (portfd_is_socket)
-    return;
+    return true;
 
 #ifdef POSIX_TERMIOS
   tcgetattr(fd, &tty);
@@ -471,10 +470,6 @@ void m_setparms(int fd, char *baudr, char *par, char *bits, char *stopb,
   if (bit == '7' && (par[0] == 'M' || par[0] == 'S'))
     bit = '8';
 
-  /* Check if 'baudr' is really a number */
-  if ((newbaud = (atol(baudr) / 100)) == 0 && baudr[0] != '0')
-    newbaud = -1;
-
   switch (newbaud) {
     case 0:
 #ifdef B0
@@ -483,78 +478,78 @@ void m_setparms(int fd, char *baudr, char *par, char *bits, char *stopb,
       spd = 0;
 #endif
       break;
-    case 3:	spd = B300;	break;
-    case 6:	spd = B600;	break;
-    case 12:	spd = B1200;	break;
-    case 24:	spd = B2400;	break;
-    case 48:	spd = B4800;	break;
-    case 96:	spd = B9600;	break;
+    case 300:	spd = B300;	break;
+    case 600:	spd = B600;	break;
+    case 1200:	spd = B1200;	break;
+    case 2400:	spd = B2400;	break;
+    case 4800:	spd = B4800;	break;
+    case 9600:	spd = B9600;	break;
 #ifdef B19200
-    case 192:	spd = B19200;	break;
+    case 19200:	spd = B19200;	break;
 #else /* B19200 */
 #  ifdef EXTA
-    case 192:	spd = EXTA;	break;
+    case 19200:	spd = EXTA;	break;
 #   else /* EXTA */
-    case 192:	spd = B9600;	break;
+    case 19200:	spd = B9600;	break;
 #   endif /* EXTA */
 #endif	 /* B19200 */
 #ifdef B38400
-    case 384:	spd = B38400;	break;
+    case 38400:	spd = B38400;	break;
 #else /* B38400 */
 #  ifdef EXTB
-    case 384:	spd = EXTB;	break;
+    case 38400:	spd = EXTB;	break;
 #   else /* EXTB */
-    case 384:	spd = B9600;	break;
+    case 38400:	spd = B9600;	break;
 #   endif /* EXTB */
 #endif	 /* B38400 */
 #ifdef B57600
-    case 576:	spd = B57600;	break;
+    case 57600:	spd = B57600;	break;
 #endif
 #ifdef B115200
-    case 1152:	spd = B115200;	break;
+    case 115200:	spd = B115200;	break;
 #endif
 #ifdef B230400
-    case 2304:	spd = B230400;	break;
+    case 230400:	spd = B230400;	break;
 #endif
 #ifdef B460800
-    case 4608: spd = B460800; break;
+    case 460800: spd = B460800; break;
 #endif
 #ifdef B500000
-    case 5000: spd = B500000; break;
+    case 500000: spd = B500000; break;
 #endif
 #ifdef B576000
-    case 5760: spd = B576000; break;
+    case 576000: spd = B576000; break;
 #endif
 #ifdef B921600
-    case 9216: spd = B921600; break;
+    case 921600: spd = B921600; break;
 #endif
 #ifdef B1000000
-    case 10000: spd = B1000000; break;
+    case 1000000: spd = B1000000; break;
 #endif
 #ifdef B1152000
-    case 11520: spd = B1152000; break;
+    case 1152000: spd = B1152000; break;
 #endif
 #ifdef B1500000
-    case 15000: spd = B1500000; break;
+    case 1500000: spd = B1500000; break;
 #endif
 #ifdef B2000000
-    case 20000: spd = B2000000; break;
+    case 2000000: spd = B2000000; break;
 #endif
 #ifdef B2500000
-    case 25000: spd = B2500000; break;
+    case 2500000: spd = B2500000; break;
 #endif
 #ifdef B3000000
-    case 30000: spd = B3000000; break;
+    case 3000000: spd = B3000000; break;
 #endif
 #ifdef B3500000
-    case 35000: spd = B3500000; break;
+    case 3500000: spd = B3500000; break;
 #endif
 #ifdef B4000000
-    case 40000: spd = B4000000; break;
+    case 4000000: spd = B4000000; break;
 #endif
     default:
 		if (newbaud != -1) {
-		  spd = newbaud * 100;
+		  spd = newbaud;
 		  c_cflag_cbaud = BOTHER;
 		}
   }
@@ -646,6 +641,17 @@ void m_setparms(int fd, char *baudr, char *par, char *bits, char *stopb,
   tcsetattr(fd, TCSANOW, &tty);
   set_speed_apple(fd, &tty);
 
+  // Check if the baud rate could be set
+  {
+    struct termios tty_check;
+    if (tcgetattr(fd, &tty_check))
+      return false;
+    if (cfgetospeed(&tty_check) != (speed_t)spd)
+      return false;
+    if (cfgetispeed(&tty_check) != (speed_t)spd)
+      return false;
+  }
+
   if (!rs485en)
     m_setrts(fd);
 #endif /* POSIX_TERMIOS */
@@ -653,6 +659,8 @@ void m_setparms(int fd, char *baudr, char *par, char *bits, char *stopb,
 #ifndef _DCDFLOW
   m_sethwf(fd, hwf);
 #endif
+
+  return true;
 }
 
 void m_set485parms(int fd, int en, int rts_on_snd, int rts_aft_snd,

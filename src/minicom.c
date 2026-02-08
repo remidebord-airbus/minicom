@@ -69,14 +69,62 @@ static const char *c2[] = { N_("  Close "), N_(" Pause  "), N_("  Exit  "), NULL
 static const char *c3[] = { N_("  Close "), N_(" Unpause"), N_("  Exit  "), NULL };
 static const char *c7[] = { N_("   Yes  "), N_("   No   "), NULL };
 
+int convert_baudstring_to_uint(const char *s, unsigned *baudrate)
+{
+  errno = 0;
+  char *end;
+  unsigned b = strtol(s, &end, 0);
+  if (errno != 0 || s == end)
+    return -1;
+
+  // some limit -- just to avoid negative numbers
+  if (b == 0 || b > 100000000)
+    return -1;
+
+  if (baudrate) // we can also just check if the string is fine
+    *baudrate = b;
+  return 0;
+}
+
+void set_P_BAUDRATE(unsigned baudrate)
+{
+  snprintf(P_BAUDRATE, sizeof(P_BAUDRATE), "%u", baudrate);
+  P_BAUDRATE[sizeof(P_BAUDRATE) - 1] = 0;
+}
+
+static void error_msg_and_bye_if_no_stdwin(const char *msg)
+{
+  if (stdwin)
+    werror(msg);
+  else {
+    fprintf(stderr, "%s\n", msg);
+    lockfile_remove();
+    exit(1);
+  }
+}
+
 /* Initialize modem port. */
 void port_init(void)
 {
   if (portfd_is_socket)
     return;
 
-  m_setparms(portfd, P_BAUDRATE, P_PARITY, P_BITS, P_STOPB,
-             P_HASRTS[0] == 'Y', P_HASXON[0] == 'Y', P_RS485_EN[0] == 'Y');
+  unsigned baud;
+  if (convert_baudstring_to_uint(P_BAUDRATE, &baud)) {
+    error_msg_and_bye_if_no_stdwin(_("Invalid baud rate given"));
+    return;
+  }
+
+  bool ok = m_setparms(portfd, baud, P_PARITY, P_BITS, P_STOPB,
+                       P_HASRTS[0] == 'Y', P_HASXON[0] == 'Y',
+                       P_RS485_EN[0] == 'Y');
+  if (!ok) {
+    error_msg_and_bye_if_no_stdwin(_("Failed to set Baud rate"));
+    return;
+  }
+
+  set_P_BAUDRATE(baud);
+
   m_set485parms(portfd, P_RS485_EN[0] == 'Y',
                 P_RS485_RTS_ON_SEND[0] == 'Y',
                 P_RS485_RTS_AFTER_SEND[0] == 'Y',
@@ -1537,11 +1585,8 @@ int main(int argc, char **argv)
   /* After reading in the config via read_parms we can possibly overwrite
    * the baudrate with a value given at the cmdline */
   if (cmdline_baudrate) {
-    unsigned int b = strtol(cmdline_baudrate, (char **)NULL, 0);
-    if (speed_valid(b)) {
-      snprintf(P_BAUDRATE, sizeof(P_BAUDRATE), "%d", b);
-      P_BAUDRATE[sizeof(P_BAUDRATE) - 1] = 0;
-    }
+    strncpy(P_BAUDRATE, cmdline_baudrate, sizeof(P_BAUDRATE));
+    P_BAUDRATE[sizeof(P_BAUDRATE) - 1] = 0;
   }
 
   /* Now we can also overwrite the device name, if one was given */

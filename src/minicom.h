@@ -175,7 +175,6 @@ void vdodflsave(void);	/* fmg - need it */
 int  domacsave(void);	/* fmg - need it */
 int  loadconv(char *);	/* jl */
 int  saveconv(char *);	/* jl */
-int  speed_valid(unsigned int);
 
 /* Prototypes from file: common.c */
 char *pfix_home( char *s);
@@ -234,6 +233,8 @@ void status_set_display(const char *text, int duration_s);
 
 /* Prototypes from file: minicom.c */
 void port_init(void);
+int convert_baudstring_to_uint(const char *s, unsigned *baudrate);
+void set_P_BAUDRATE(unsigned baudrate);
 void toggle_addlf(void);
 void toggle_local_echo(void);
 void set_local_echo(int val);
@@ -270,7 +271,7 @@ void m_hupcl(int fd, int on);
 void m_flush(int fd);
 void m_flush_script( int fd);
 unsigned m_getmaxspd(void);
-void m_setparms(int fd, char *baudr, char *par, char *bits, char *stopb,
+bool m_setparms(int fd, int baudrate, char *par, char *bits, char *stopb,
                 int hwf, int swf, int rs485en);
 void m_set485parms(int fd, int en, int rts_on_snd, int rts_aft_snd,
                    int rx_dur_tx, int term_bus, char *del_rts_bef_snd,
