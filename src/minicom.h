@@ -185,7 +185,6 @@ size_t one_wctomb (char *s, wchar_t wchar);
 size_t mbswidth(const char *s);
 
 /* Prototypes from file: dial.c */
-void mputs(const char *s , int how);
 void modeminit(void);
 void modemreset(void);
 void hangup(void);

@@ -163,7 +163,7 @@ static const char* change_baud(const char *s)
  * If how == 0, '~'  sleeps 1 second.
  * If how == 1, "^~" sleeps 1 second.
  */
-void mputs(const char *s, int how)
+static void mputs(const char *s, int how)
 {
   char c;
 
