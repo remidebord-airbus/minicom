@@ -594,12 +594,12 @@ void m_setparms(int fd, char *baudr, char *par, char *bits, char *stopb,
 
 #ifdef POSIX_TERMIOS
 
+  tty.c_cflag = (tty.c_cflag & ~CBAUD) | c_cflag_cbaud;
+
   if (spd != -1) {
     cfsetospeed(&tty, (speed_t)spd);
     cfsetispeed(&tty, (speed_t)spd);
   }
-
-  tty.c_cflag = (tty.c_cflag & ~CBAUD) | c_cflag_cbaud;
 
   switch (bit) {
     case '5':
