@@ -5,6 +5,7 @@ please refer to the ChangeLog file.
 
 New for version 2.11.0-rc1:
  - fix baudrate setting on Linux when compiled against glibc >= 2.42
+ - Support multi-column character for window drawing
  - Add 1843200 to the baud rate list
  - Allow any baud rate to be set
  - Updates translations: ka
