@@ -1,23 +1,23 @@
 # Georgian translation for minicom.
 # Copyright (C) 2022 Free Software Foundation, Inc.
 # This file is distributed under the same license as the minicom package.
-# Temuri Doghonadze <temuri.doghonadze@gmail.com>, 2022.
+# Temuri Doghonadze <temuri.doghonadze@gmail.com>, 2022 2026.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: minicom-2.8\n"
-"Report-Msgid-Bugs-To: minicom-devel@alioth-lists.debian.net\n"
-"POT-Creation-Date: 2021-01-01 13:47+0100\n"
-"PO-Revision-Date: 2022-11-17 18:23+0100\n"
+"Project-Id-Version: minicom-2.9-rc1\n"
+"Report-Msgid-Bugs-To: minicom-devel@lists.alioth.debian.org\n"
+"POT-Creation-Date: 2023-05-18 10:45+0200\n"
+"PO-Revision-Date: 2026-02-07 02:37+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <(nothing)>\n"
 "Language: ka\n"
-"X-Bugs: Report translation errors to the Language-Team address.\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.2\n"
+"X-Bugs: Report translation errors to the Language-Team address.\n"
+"X-Generator: Poedit 3.8\n"
 
 #: src/config.c:75
 #, c-format
@@ -37,7 +37,7 @@ msgid " C - Log file transfers        :"
 msgstr " C - ფაილების მიმოცვლის ჟურნალირება        :"
 
 #: src/config.c:249 src/config.c:303 src/config.c:554 src/config.c:719
-#: src/config.c:1271 src/dial.c:1184
+#: src/config.c:1322 src/dial.c:1186
 msgid "Change which setting?"
 msgstr "რომელი პარამეტრი შევცვალო?"
 
@@ -69,7 +69,7 @@ msgstr " E - Kermit პროგრამა     :"
 msgid " F - Logging options"
 msgstr " F - ჟურნალის მორგება"
 
-#: src/config.c:356 src/rwconf.c:104 src/rwconf.c:137 src/rwconf.c:138
+#: src/config.c:356 src/rwconf.c:104 src/rwconf.c:137
 msgid "Yes"
 msgstr "დიახ"
 
@@ -263,23 +263,11 @@ msgstr "მოდემისა და დარეკვის პარამ
 msgid "    Return or Esc to exit. Edit A+B to get defaults."
 msgstr "    Enter ან Esc გასასვლელად. Edit A+B ნაგულისხმებების მისაღებად."
 
-#: src/config.c:914
-msgid " A - Command key is         :"
-msgstr " A - ბრძანების ღილაკია         :"
-
-#: src/config.c:915
-msgid " B - Backspace key sends    :"
-msgstr " B - Backspace ღილაკი აგზავნის    :"
-
-#: src/config.c:916
+#: src/config.c:909
 msgid " C - Status line is         :"
 msgstr " C - სტატუსის ხაზია         :"
 
-#: src/config.c:917
-msgid " D - Alarm sound            :"
-msgstr " D - განგაშის ხმა            :"
-
-#: src/config.c:918
+#: src/config.c:910
 msgid " E - Foreground Color (menu):"
 msgstr " E - წინა პლანის ფერი (მენიუ):"
 
@@ -303,23 +291,7 @@ msgstr " I - წინა პლანის ფერი (სიმბოლო
 msgid " J - Background Color (stat):"
 msgstr " J - ფონის ფერი (სიმბოლო):"
 
-#: src/config.c:924
-msgid " K - History Buffer Size    :"
-msgstr " K - ისტორიის ბუფერის ზომა    :"
-
-#: src/config.c:925
-msgid " L - Macros file            :"
-msgstr " L - მაკროსის ფაილი            :"
-
-#: src/config.c:926
-msgid " N - Macros enabled         :"
-msgstr " N - მაკროები ჩართულია         :"
-
-#: src/config.c:927
-msgid " O - Character conversion   :"
-msgstr " O - სიმბოლოების გადაყვანა   :"
-
-#: src/config.c:928
+#: src/config.c:916
 msgid " P - Add linefeed           :"
 msgstr " P - ხაზის გადატანის დამატება           :"
 
@@ -339,31 +311,71 @@ msgstr " S - თექვსმეტობითში ჩვენება   
 msgid " T - Add carriage return    :"
 msgstr " T - კარეტის დაბრუნების დამატება    :"
 
-#: src/config.c:933 src/config.c:1692
+#: src/config.c:921
+msgid " U - Line Timestamp         :"
+msgstr " U - ხაზის დროის შტამპი         :"
+
+#: src/config.c:922 src/config.c:1138 src/config.c:1749
 msgid "Change which setting?  (Esc to exit)"
 msgstr "რომელი პარამეტრი შევცვალო?  (Esc გასასვლელად)"
 
-#: src/config.c:937 src/config.c:1457
-msgid "Screen and keyboard"
-msgstr "ეკრანი და კლავიატურა"
+#: src/config.c:926 src/config.c:1513
+msgid "Screen"
+msgstr "ეკრანი"
 
-#: src/config.c:956
-msgid " M - Edit Macros\n"
-msgstr " M - მაკროების ჩასწორება\n"
-
-#: src/config.c:984
-msgid "You can't change colors in black and white mode"
-msgstr "თქვენ არ შეგიძლიათ შეცვალოთ ფერები შავ და თეთრ რეჟიმში"
-
-#: src/config.c:996
+#: src/config.c:967
 msgid "Menu foreground == background color, change!"
 msgstr "მენიუს წინა პლანის ფერი == ფონის ფერს. შეცვალეთ!"
 
-#: src/config.c:1002
+#: src/config.c:973
 msgid "Terminal foreground == background color, change!"
 msgstr "ტერმინალის წინა პლანის ფერი == ფონის ფერს. შეცვალეთ!"
 
-#: src/config.c:1012
+#: src/config.c:985 src/config.c:1375
+msgid "disabled"
+msgstr "გამორთულია"
+
+#: src/config.c:988 src/config.c:1378 src/rwconf.c:136
+msgid "enabled"
+msgstr "ჩართულია"
+
+#: src/config.c:1131
+msgid " A - Command key is         :"
+msgstr " A - ბრძანების ღილაკია         :"
+
+#: src/config.c:1132
+msgid " B - Backspace key sends    :"
+msgstr " B - Backspace ღილაკი აგზავნის    :"
+
+#: src/config.c:1133
+msgid " D - Alarm sound            :"
+msgstr " D - განგაშის ხმა            :"
+
+#: src/config.c:1134
+msgid " K - History Buffer Size    :"
+msgstr " K - ისტორიის ბუფერის ზომა    :"
+
+#: src/config.c:1135
+msgid " L - Macros file            :"
+msgstr " L - მაკროსის ფაილი            :"
+
+#: src/config.c:1136
+msgid " N - Macros enabled         :"
+msgstr " N - მაკროები ჩართულია         :"
+
+#: src/config.c:1137
+msgid " O - Character conversion   :"
+msgstr " O - სიმბოლოების გადაყვანა   :"
+
+#: src/config.c:1142 src/config.c:1514
+msgid "Keyboard and Misc"
+msgstr "კლავიატურა და სხვ"
+
+#: src/config.c:1149
+msgid " M - Edit Macros\n"
+msgstr " M - მაკროების ჩასწორება\n"
+
+#: src/config.c:1177
 msgid "History Buffer Size"
 msgstr "ისტორიის ბუფერის ზომა"
 
@@ -418,15 +430,7 @@ msgstr "მეტა-მე-8-ე ბიტი "
 msgid "Escape (Meta)"
 msgstr "Escape (მეტა)"
 
-#: src/config.c:1076 src/config.c:1324
-msgid "disabled"
-msgstr "გამორთულია"
-
-#: src/config.c:1079 src/config.c:1327 src/rwconf.c:136
-msgid "enabled"
-msgstr "ჩართულია"
-
-#: src/config.c:1194
+#: src/config.c:1271
 msgid "ERROR: you do not have permission to create a file there!"
 msgstr "შეცდომა: აქ ფაილის შექმნის უფლება არ გაგაჩნიათ!"
 
@@ -1206,7 +1210,22 @@ msgstr "ზოგიერთი ფუნქცია დაამატა: Ju
 msgid "i18n by Arnaldo Carvalho de Melo 1998"
 msgstr "i18n დაამატა Arnaldo Carvalho de Melo 1998"
 
-#: src/main.c:323
+#: src/main.c:313
+#, c-format
+msgid "Lockfile %s cannot be queried (%d).\n"
+msgstr "ბლოკის ფაილის %s გამოთხოვა შეუძლებელია (%d).\n"
+
+#: src/main.c:321
+#, c-format
+msgid "Lockfile %s owned by someone else (uid=%d).\n"
+msgstr "ბლოკის ფაილის %s მფლობელი ვიღაც სხვაა (uid=%d).\n"
+
+#: src/main.c:331
+#, c-format
+msgid "Device %s is locked by someone else.\n"
+msgstr "მოწყობილობა %s ვიღაც სხვის მიერაა დაბლოკილი.\n"
+
+#: src/main.c:350
 #, c-format
 msgid "Lockfile is stale. Overriding it..\n"
 msgstr "ბლოკის ფაილი გაჭედილია. გადაფარვა...\n"
@@ -1440,19 +1459,39 @@ msgid ""
 "The configuration directory for the access file and the configurations\n"
 "is compiled to %s.\n"
 "\n"
-"Report bugs to <minicom-devel@alioth-lists.debian.net>.\n"
+"Report bugs to <minicom-devel@lists.alioth.debian.org>.\n"
 msgstr ""
 "კონფიგურაციის საქაღალდე წვდომის ფაილისა და კონფიგურაციებისთვის\n"
 "აგების დროსაა მითითებული %s.\n"
 "\n"
-"შეცდომების შესახებ მიიწერეთ ელფოსტაზე <minicom-devel@alioth-lists.debian.net>.\n"
+"შეცდომების შესახებ მიიწერეთ ელფოსტაზე <minicom-devel@lists.alioth.debian.org>.\n"
 
-#: src/minicom.c:968
+#: src/minicom.c:987
 #, c-format
 msgid "Activating iconv failed with: %s (%d)\n"
 msgstr "შეცდომა iconv-ის აქტივაციისას: %s (%d)\n"
 
-#: src/minicom.c:1250
+#: src/minicom.c:1147
+msgid "Timestamp OFF"
+msgstr "დროის შტამპი გამორთულია"
+
+#: src/minicom.c:1150
+msgid "Timestamp every line (simple)"
+msgstr "დროის შტამპი ყველა ხაზზე (მარტივი)"
+
+#: src/minicom.c:1153
+msgid "Timestamp every line (extended)"
+msgstr "დროის შტამპი ყველა ხაზზე (სრული)"
+
+#: src/minicom.c:1156
+msgid "Timestamp lines every second"
+msgstr "დროის შტამპი წამში ერთხელ"
+
+#: src/minicom.c:1159
+msgid "Timestamp delta between lines"
+msgstr "დროის შტამპის დელტა ხაზებს შორის"
+
+#: src/minicom.c:1325
 #, c-format
 msgid "%s version %s"
 msgstr "%s ვერსია %s"
@@ -1604,27 +1643,7 @@ msgstr "ხაზის გადატანა ჩართულია"
 msgid "Linewrap OFF"
 msgstr "ხაზის გადატანა გამორთულია"
 
-#: src/minicom.c:1758
-msgid "Timestamp OFF"
-msgstr "დროის შტამპი გამორთულია"
-
-#: src/minicom.c:1761
-msgid "Timestamp every line (simple)"
-msgstr "დროის შტამპი ყველა ხაზზე (მარტივი)"
-
-#: src/minicom.c:1764
-msgid "Timestamp every line (extended)"
-msgstr "დროის შტამპი ყველა ხაზზე (სრული)"
-
-#: src/minicom.c:1767
-msgid "Timestamp lines every second"
-msgstr "დროის შტამპი წამში ერთხელ"
-
-#: src/minicom.c:1770
-msgid "Timestamp delta between lines"
-msgstr "დროის შტამპის დელტა ხაზებს შორის"
-
-#: src/minicom.c:1811
+#: src/minicom.c:1871
 msgid "Quit without reset while online."
 msgstr "ონლაინ ყოფნისას მოდემის გადატვირთვის გარეშე გასვლა."
 
@@ -1830,7 +1849,15 @@ msgstr "ჩამოტვირთვა"
 msgid "pipe() call failed"
 msgstr "pipe() -ის შეცდომა"
 
-#: src/updown.c:434
+#: src/updown.c:435
+msgid ""
+"\n"
+" Failure executing protocol. Press any key to continue..."
+msgstr ""
+"\n"
+"პროტოკოლის შესრულების შეცდომა. გასაგრძელებლად დააწექით ნებისმიერ ღილაკს..."
+
+#: src/updown.c:437
 msgid ""
 "\n"
 " READY: press any key to continue..."
@@ -1914,3 +1941,9 @@ msgstr "ტერმინალის სვეტების რაოდე�
 #, c-format
 msgid "Not enough memory\n"
 msgstr "არასაკმარისი მეხსიერება\n"
+
+#~ msgid "Screen and keyboard"
+#~ msgstr "ეკრანი და კლავიატურა"
+
+#~ msgid "You can't change colors in black and white mode"
+#~ msgstr "თქვენ არ შეგიძლიათ შეცვალოთ ფერები შავ და თეთრ რეჟიმში"
