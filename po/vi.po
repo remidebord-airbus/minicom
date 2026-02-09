@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: minicom 2.7.1\n"
 "Report-Msgid-Bugs-To: minicom-devel@alioth-lists.debian.net\n"
-"POT-Creation-Date: 2026-02-08 16:20+0100\n"
+"POT-Creation-Date: 2026-02-09 21:34+0100\n"
 "PO-Revision-Date: 2018-11-03 08:19+0700\n"
 "Last-Translator: Trần Ngọc Quân <vnwildman@gmail.com>\n"
 "Language-Team: Vietnamese <translation-team-vi@lists.sourceforge.net>\n"
@@ -567,7 +567,7 @@ msgid "WHITE"
 msgstr "TRẮNG"
 
 #: src/config.c:1554
-msgid "Enter Baud rate"
+msgid "Enter baud rate"
 msgstr ""
 
 #: src/config.c:1567
@@ -1323,7 +1323,7 @@ msgstr " Hủy tạm dừng"
 
 #: src/minicom.c:122
 #, fuzzy
-msgid "Failed to set Baud rate"
+msgid "Failed to set baud rate"
 msgstr "Gặp lỗi khi đọc thư mục quay số\n"
 
 #: src/minicom.c:142

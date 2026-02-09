@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: minicom 2.7.1\n"
 "Report-Msgid-Bugs-To: minicom-devel@alioth-lists.debian.net\n"
-"POT-Creation-Date: 2026-02-08 16:20+0100\n"
+"POT-Creation-Date: 2026-02-09 21:34+0100\n"
 "PO-Revision-Date: 2019-02-03 16:13+0100\n"
 "Last-Translator: Joe Hansen <joedalton2@yahoo.dk>\n"
 "Language-Team: Danish <dansk@dansk-gruppen.dk>\n"
@@ -573,7 +573,7 @@ msgid "WHITE"
 msgstr "HVID"
 
 #: src/config.c:1554
-msgid "Enter Baud rate"
+msgid "Enter baud rate"
 msgstr ""
 
 #: src/config.c:1567
@@ -1327,7 +1327,7 @@ msgstr "Genoptag"
 
 #: src/minicom.c:122
 #, fuzzy
-msgid "Failed to set Baud rate"
+msgid "Failed to set baud rate"
 msgstr "Kunne ikke læse opkaldsmappe\n"
 
 #: src/minicom.c:142

@@ -119,7 +119,7 @@ void port_init(void)
                        P_HASRTS[0] == 'Y', P_HASXON[0] == 'Y',
                        P_RS485_EN[0] == 'Y');
   if (!ok) {
-    error_msg_and_bye_if_no_stdwin(_("Failed to set Baud rate"));
+    error_msg_and_bye_if_no_stdwin(_("Failed to set baud rate"));
     return;
   }
 

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: minicom 2.9-rc1\n"
 "Report-Msgid-Bugs-To: minicom-devel@alioth-lists.debian.net\n"
-"POT-Creation-Date: 2026-02-08 16:20+0100\n"
+"POT-Creation-Date: 2026-02-09 21:34+0100\n"
 "PO-Revision-Date: 2023-05-23 04:17+0900\n"
 "Last-Translator: Seong-ho Cho <darkcircle.0426@gmail.com>\n"
 "Language-Team: Korean <translation-team-ko@googlegroups.com>\n"
@@ -563,7 +563,7 @@ msgid "WHITE"
 msgstr "백"
 
 #: src/config.c:1554
-msgid "Enter Baud rate"
+msgid "Enter baud rate"
 msgstr ""
 
 #: src/config.c:1567
@@ -1317,7 +1317,7 @@ msgstr " 멈춤해제"
 #: src/minicom.c:122
 #, fuzzy
 #| msgid "Failed to read phonelist\n"
-msgid "Failed to set Baud rate"
+msgid "Failed to set baud rate"
 msgstr "전화번호 목록 읽기 실패\n"
 
 #: src/minicom.c:142

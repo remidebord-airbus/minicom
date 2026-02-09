@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: minicom-1.90\n"
 "Report-Msgid-Bugs-To: minicom-devel@alioth-lists.debian.net\n"
-"POT-Creation-Date: 2026-02-08 16:20+0100\n"
+"POT-Creation-Date: 2026-02-09 21:34+0100\n"
 "PO-Revision-Date: 2001-02-26 11:00+0100\n"
 "Last-Translator: Jiøí Pavlovský  <pavlovsk@ff.cuni.cz>\n"
 "Language-Team: Czech <cs@li.org>\n"
@@ -562,7 +562,7 @@ msgid "WHITE"
 msgstr "BÍLÁ"
 
 #: src/config.c:1554
-msgid "Enter Baud rate"
+msgid "Enter baud rate"
 msgstr ""
 
 #: src/config.c:1567
@@ -1340,7 +1340,7 @@ msgstr " Pokraèovat "
 
 #: src/minicom.c:122
 #, fuzzy
-msgid "Failed to set Baud rate"
+msgid "Failed to set baud rate"
 msgstr "Pøi ètení telefonního seznamu do¹la pamì»"
 
 #: src/minicom.c:142

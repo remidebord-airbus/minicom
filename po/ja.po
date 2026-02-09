@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: minicom-2.6.1.90\n"
 "Report-Msgid-Bugs-To: minicom-devel@alioth-lists.debian.net\n"
-"POT-Creation-Date: 2026-02-08 16:20+0100\n"
+"POT-Creation-Date: 2026-02-09 21:34+0100\n"
 "PO-Revision-Date: 2013-01-14 21:46+0900\n"
 "Last-Translator: Takeshi Hamasaki <hmatrjp@users.sourceforge.jp>\n"
 "Language-Team: Japanese <translation-team-ja@lists.sourceforge.net>\n"
@@ -593,7 +593,7 @@ msgid "WHITE"
 msgstr "白"
 
 #: src/config.c:1554
-msgid "Enter Baud rate"
+msgid "Enter baud rate"
 msgstr ""
 
 # wtitle
@@ -1445,7 +1445,7 @@ msgstr "  再開  "
 # c-format(werror)
 #: src/minicom.c:122
 #, fuzzy
-msgid "Failed to set Baud rate"
+msgid "Failed to set baud rate"
 msgstr "電話帳読み込み中にメモリが足りなくなりました"
 
 # ask

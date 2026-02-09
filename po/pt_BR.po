@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: minicom 2.7.1\n"
 "Report-Msgid-Bugs-To: minicom-devel@alioth-lists.debian.net\n"
-"POT-Creation-Date: 2026-02-08 16:20+0100\n"
+"POT-Creation-Date: 2026-02-09 21:34+0100\n"
 "PO-Revision-Date: 2018-11-03 13:29-0200\n"
 "Last-Translator: Rafael Fontenelle <rafaelff@gnome.org>\n"
 "Language-Team: Brazilian Portuguese <ldpbr-"
@@ -687,7 +687,7 @@ msgid "WHITE"
 msgstr "BRANCO  "
 
 #: src/config.c:1554
-msgid "Enter Baud rate"
+msgid "Enter baud rate"
 msgstr ""
 
 # ../config.c:1369
@@ -1587,7 +1587,7 @@ msgstr " Continuar"
 # ../dial.c:860
 #: src/minicom.c:122
 #, fuzzy
-msgid "Failed to set Baud rate"
+msgid "Failed to set baud rate"
 msgstr "Falha ao ler do diretório de discagem\n"
 
 # ../minicom.c:69

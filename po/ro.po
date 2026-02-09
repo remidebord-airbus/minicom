@@ -23,7 +23,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: minicom 2.9-rc1\n"
 "Report-Msgid-Bugs-To: minicom-devel@alioth-lists.debian.net\n"
-"POT-Creation-Date: 2026-02-08 16:20+0100\n"
+"POT-Creation-Date: 2026-02-09 21:34+0100\n"
 "PO-Revision-Date: 2023-05-22 12:13+0200\n"
 "Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
 "Language-Team: Romanian <translation-team-ro@lists.sourceforge.net>\n"
@@ -608,7 +608,7 @@ msgid "WHITE"
 msgstr "ALB"
 
 #: src/config.c:1554
-msgid "Enter Baud rate"
+msgid "Enter baud rate"
 msgstr ""
 
 #: src/config.c:1567
@@ -1415,7 +1415,7 @@ msgstr " Continuare"
 #: src/minicom.c:122
 #, fuzzy
 #| msgid "Failed to read phonelist\n"
-msgid "Failed to set Baud rate"
+msgid "Failed to set baud rate"
 msgstr "Nu s-a putut citi lista telefonică\n"
 
 #: src/minicom.c:142

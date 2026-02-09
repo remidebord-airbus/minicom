@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: minicom 2.9-rc1\n"
 "Report-Msgid-Bugs-To: minicom-devel@alioth-lists.debian.net\n"
-"POT-Creation-Date: 2026-02-08 16:20+0100\n"
+"POT-Creation-Date: 2026-02-09 21:34+0100\n"
 "PO-Revision-Date: 2024-01-06 16:30+0100\n"
 "Last-Translator: Johnny A. Solbu <johnny@solbu.net>\n"
 "Language-Team: Norwegian Bokmaal <l10n-no@lister.huftis.org>\n"
@@ -565,7 +565,7 @@ msgid "WHITE"
 msgstr "HVIT"
 
 #: src/config.c:1554
-msgid "Enter Baud rate"
+msgid "Enter baud rate"
 msgstr ""
 
 #: src/config.c:1567
@@ -1314,7 +1314,7 @@ msgstr " Fortsett"
 #: src/minicom.c:122
 #, fuzzy
 #| msgid "Failed to read phonelist\n"
-msgid "Failed to set Baud rate"
+msgid "Failed to set baud rate"
 msgstr "Klarte ikke å lese telefonliste\n"
 
 #: src/minicom.c:142
