@@ -1551,7 +1551,7 @@ static const unsigned int speeds[] =
 static void bbp_baud_rate_prompt(WIN *w)
 {
   mc_wlocate(w, 4, 8);
-  mc_wputs(w, _("Enter Baud rate"));
+  mc_wputs(w, _("Enter baud rate"));
 }
 
 /*
