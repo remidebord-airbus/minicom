@@ -1,15 +1,15 @@
 # French translation of Minicom.
-# Copyright (C) 2023 Free Software Foundation, Inc.
+# Copyright (C) 2026 Free Software Foundation, Inc.
 # This file is distributed under the same license as the minicom package.
 # Gaël Quéri <gael@lautre.net>, 1998.
-# Frédéric Marchal <fmarchal@perso.be>, 2023
+# Frédéric Marchal <fmarchal@perso.be>, 2026
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: minicom 2.9-rc1\n"
+"Project-Id-Version: minicom 2.11.0-rc2\n"
 "Report-Msgid-Bugs-To: minicom-devel@alioth-lists.debian.net\n"
-"POT-Creation-Date: 2026-02-08 16:20+0100\n"
-"PO-Revision-Date: 2023-05-22 16:46+0200\n"
+"POT-Creation-Date: 2026-02-09 21:34+0100\n"
+"PO-Revision-Date: 2026-02-10 17:00+0100\n"
 "Last-Translator: Frédéric Marchal <fmarchal@perso.be>\n"
 "Language-Team: French <traduc@traduc.org>\n"
 "Language: fr\n"
@@ -261,8 +261,7 @@ msgstr "Configuration du modem et de l'appel"
 
 #: src/config.c:760
 msgid "    Return or Esc to exit. Edit A+B to get defaults."
-msgstr ""
-"    Entrée ou Échap pour sortir. Éditez A+B pour les valeurs par défaut."
+msgstr "    Entrée ou Échap pour sortir. Éditez A+B pour les valeurs par défaut."
 
 #: src/config.c:906
 msgid " C - Status line is         :"
@@ -330,8 +329,7 @@ msgstr "La couleur du fond et la couleur du texte du menu sont identiques !"
 
 #: src/config.c:970
 msgid "Terminal foreground == background color, change!"
-msgstr ""
-"La couleur du fond et la couleur du texte du terminal sont identiques !"
+msgstr "La couleur du fond et la couleur du texte du terminal sont identiques !"
 
 #: src/config.c:982 src/config.c:1365
 msgid "disabled"
@@ -479,8 +477,7 @@ msgstr "Configuration enregistrée"
 
 #: src/config.c:1445
 msgid "ERROR: Macros have changed but no filename is set!"
-msgstr ""
-"ERREUR: Les macros ont changé sans que le nom du fichier ait été choisi !"
+msgstr "ERREUR: Les macros ont changé sans que le nom du fichier ait été choisi !"
 
 #: src/config.c:1449
 #, c-format
@@ -565,8 +562,8 @@ msgid "WHITE"
 msgstr "BLANCHE"
 
 #: src/config.c:1554
-msgid "Enter Baud rate"
-msgstr ""
+msgid "Enter baud rate"
+msgstr "Entrez le baud rate"
 
 #: src/config.c:1567
 msgid "Comm Parameters"
@@ -627,7 +624,7 @@ msgstr "Actuelle: %5s %s%s%s  "
 
 #: src/config.c:1622 src/minicom.c:114
 msgid "Invalid baud rate given"
-msgstr ""
+msgstr "Le baud rate donné est invalide"
 
 #: src/config.c:1762
 msgid "F1 to F12 Macros"
@@ -635,25 +632,19 @@ msgstr "Macros F1 à F12"
 
 #: src/config.c:1783
 msgid " (LEGEND: ^M = C-M, ^L = C-L, ^G = C-G, ^R = C-R, ^~ = pause 1 second,"
-msgstr ""
-" (LÉGENDE: ^M = C-M, ^L = C-L, ^G = C-G, ^R = C-R, ^~ = pause 1 seconde,"
+msgstr " (LÉGENDE: ^M = C-M, ^L = C-L, ^G = C-G, ^R = C-R, ^~ = pause 1 seconde,"
 
 #: src/config.c:1785
 msgid "  \\u = username, \\p = password, \\\\ = \\, \\e = toggle echo, "
 msgstr "  \\u = nom, \\p = mot de passe, \\\\ = \\, \\e = inverser écho, "
 
 #: src/config.c:1787
-msgid ""
-"  \\l = toggle LF, \\bX1..Xn<sp> = change baud rate. Example: \"\\beq \""
-msgstr ""
-"  \\l = inverser LF, \\bX1..Xn<sp> = change le baud rate. Exemple: \"\\beq \""
+msgid "  \\l = toggle LF, \\bX1..Xn<sp> = change baud rate. Example: \"\\beq \""
+msgstr "  \\l = inverser LF, \\bX1..Xn<sp> = change le baud rate. Exemple: \"\\beq \""
 
 #: src/config.c:1789
-msgid ""
-"  = 115200 8N1. (See the \"Comm Parameters\" menu for valid values of X.))"
-msgstr ""
-"  = 115200 8N1. (Consultez le menu « Paramètres de com. » pour les valeurs "
-"de X.))"
+msgid "  = 115200 8N1. (See the \"Comm Parameters\" menu for valid values of X.))"
+msgstr "  = 115200 8N1. (Consultez le menu « Paramètres de com. » pour les valeurs de X.))"
 
 #: src/config.c:1804
 msgid "CHANGED"
@@ -665,8 +656,7 @@ msgstr "Conversion de caractères"
 
 #: src/config.c:1908
 msgid " char    in out    char    in out    char    in out    char    in out\n"
-msgstr ""
-" caract. ent sor   caract. ent sor   caract. ent sor   caract. ent sor\n"
+msgstr " caract. ent sor   caract. ent sor   caract. ent sor   caract. ent sor\n"
 
 #: src/config.c:1930
 msgid ""
@@ -1315,10 +1305,8 @@ msgid " Unpause"
 msgstr " Continuer"
 
 #: src/minicom.c:122
-#, fuzzy
-#| msgid "Failed to read phonelist\n"
-msgid "Failed to set Baud rate"
-msgstr "Échec de lecture du répertoire téléphonique\n"
+msgid "Failed to set baud rate"
+msgstr "Échec de la sélection du baud rate"
 
 #: src/minicom.c:142
 msgid "Hang-up line?"
@@ -1354,11 +1342,8 @@ msgid "Search Wrapping Around to Start!"
 msgstr "La recherche est revenue au début !"
 
 #: src/minicom.c:532
-msgid ""
-"HISTORY: U=Up D=Down F=PgDn B=PgUp s=Srch S=CaseLess N=Next C=Cite ESC=Exit "
-msgstr ""
-"HISTORIQUE: U=Haut D=Bas F=PgDn B=PgUp s=Cherch S=Maj=min N=Suiv C=Citer "
-"ESC=Sortir"
+msgid "HISTORY: U=Up D=Down F=PgDn B=PgUp s=Srch S=CaseLess N=Next C=Cite ESC=Exit "
+msgstr "HISTORIQUE: U=Haut D=Bas F=PgDn B=PgUp s=Cherch S=Maj=min N=Suiv C=Citer ESC=Sortir"
 
 #: src/minicom.c:572
 msgid "History buffer Disabled!"
@@ -1377,16 +1362,12 @@ msgstr ""
 "  Utilisez « s » ou « S » d'abord !"
 
 #: src/minicom.c:796 src/minicom.c:839
-msgid ""
-"  CITATION: ENTER=select start line ESC=exit                               "
-msgstr ""
-"  CITATION: ENTRÉE=sélectionner début de ligne ÉCHAP=sortir                "
+msgid "  CITATION: ENTER=select start line ESC=exit                               "
+msgstr "  CITATION: ENTRÉE=sélectionner début de ligne ÉCHAP=sortir                "
 
 #: src/minicom.c:813
-msgid ""
-"  CITATION: ENTER=select end line ESC=exit                                 "
-msgstr ""
-"  CITATION: ENTRÉE=sélectionner fin de ligne ÉCHAP=sortir                  "
+msgid "  CITATION: ENTER=select end line ESC=exit                                 "
+msgstr "  CITATION: ENTRÉE=sélectionner fin de ligne ÉCHAP=sortir                  "
 
 #: src/minicom.c:873
 #, c-format
@@ -1410,8 +1391,7 @@ msgid ""
 "  -o, --noinit           : do not initialize modem & lockfiles at startup\n"
 "  -m, --metakey          : use meta or alt key for commands\n"
 "  -M, --metakey8         : use 8bit meta key for commands\n"
-"  -l, --ansi             : literal; assume screen uses non IBM-PC character "
-"set\n"
+"  -l, --ansi             : literal; assume screen uses non IBM-PC character set\n"
 "  -L, --iso              : don't assume screen uses ISO8859\n"
 "  -w, --wrap             : Linewrap on\n"
 "  -H, --displayhex       : display output in hex\n"
@@ -1437,18 +1417,13 @@ msgstr ""
 "Usage: %s [OPTION]... [configuration]\n"
 "Un programme de terminal pour Linux et d'autres systèmes Unix.\n"
 "\n"
-"  -b, --baudrate         : change le baudrate (ignore la valeur de la "
-"config)\n"
-"  -D, --device           : change le nom du périphérique (ignore la valeur "
-"de la config)\n"
+"  -b, --baudrate         : change le baudrate (ignore la valeur de la config)\n"
+"  -D, --device           : change le nom du périphérique (ignore la valeur de la config)\n"
 "  -s, --setup            : entre dans le mode de configuration\n"
-"  -o, --noinit           : n'initialise pas le modem et les fichiers verrous "
-"au démarrage\n"
+"  -o, --noinit           : n'initialise pas le modem et les fichiers verrous au démarrage\n"
 "  -m, --metakey          : utilise méta ou alt pour les commandes\n"
-"  -M, --metakey8         : utilise une touche méta sur 8 bits pour les "
-"commandes\n"
-"  -l, --ansi             : littéral; suppose que l'écran utilise un jeu de "
-"caractères non IBM-PC\n"
+"  -M, --metakey8         : utilise une touche méta sur 8 bits pour les commandes\n"
+"  -l, --ansi             : littéral; suppose que l'écran utilise un jeu de caractères non IBM-PC\n"
 "  -L, --iso              : ne suppose pas que l'écran utilise ISO8859\n"
 "  -w, --wrap             : retour auto à la ligne activé\n"
 "  -H, --displayhex       : affiche la sortie en hexa\n"
@@ -1456,24 +1431,20 @@ msgstr ""
 "  -7, --7bit             : force le mode 7 bits\n"
 "  -8, --8bit             : force le mode 8 bits\n"
 "  -c, --color=on/off     : style de couleurs ANSI activé ou désactivé\n"
-"  -a, --attrib=on/off    : active/désactive les attributs inverse ou "
-"illuminé\n"
+"  -a, --attrib=on/off    : active/désactive les attributs inverse ou illuminé\n"
 "  -t, --term=TERM        : outrepasse la variable d'environnement TERM\n"
 "  -S, --script=SCRIPT    : exécute SCRIPT au démarrage\n"
 "  -d, --dial=ENTRÉE      : appel ENTRÉE dans le répertoire\n"
 "  -p, --ptty=TTYP        : connecte au pseudo terminal\n"
 "  -C, --capturefile=FICH : capture sauvée dans FICH\n"
-"  --capturefile-buffer-mode=MODE : défini le mode de mise en mémoire tampon "
-"du fichier capturé\n"
+"  --capturefile-buffer-mode=MODE : défini le mode de mise en mémoire tampon du fichier capturé\n"
 "  -F, --statlinefmt      : format de la ligne de statut\n"
-"  -R, --remotecharset    : jeu de caractère de la communication du "
-"partenaire\n"
+"  -R, --remotecharset    : jeu de caractère de la communication du partenaire\n"
 "  -v, --version          : affiche la version et termine\n"
 "  -h, --help             : affiche l'aide\n"
 "  configuration          : fichier de configuration à utiliser\n"
 "\n"
-"Ces options peuvent aussi être spécifiées dans la variable d'environnement "
-"MINICOM.\n"
+"Ces options peuvent aussi être spécifiées dans la variable d'environnement MINICOM.\n"
 
 #: src/minicom.c:915
 #, c-format
@@ -1493,8 +1464,7 @@ msgid ""
 "\n"
 "Report bugs to <minicom-devel@alioth-lists.debian.net>.\n"
 msgstr ""
-"Le répertoire de configuration pour les fichiers d'accès et de "
-"configuration\n"
+"Le répertoire de configuration pour les fichiers d'accès et de configuration\n"
 "est compilé avec la valeur %s.\n"
 "\n"
 "Rapportez les bogues à <minicom-devel@alioth-lists.debian.net>.\n"
@@ -1693,8 +1663,7 @@ msgstr ""
 
 #: src/rwconf.c:229
 #, c-format
-msgid ""
-"# Machine-generated file - use setup menu in minicom to change parameters.\n"
+msgid "# Machine-generated file - use setup menu in minicom to change parameters.\n"
 msgstr ""
 "# Fichier généré automatiquement — utilisez le menu de configuration de\n"
 "# minicom pour changer les paramètres.\n"
@@ -1707,8 +1676,7 @@ msgstr "Échec de l'allocation de mémoire.\n"
 #: src/rwconf.c:323
 #, c-format
 msgid "** Line %d of the %s config file is unparsable.\n"
-msgstr ""
-"** Ligne %d du fichier de config %s n'est pas correctement structurée.\n"
+msgstr "** Ligne %d du fichier de config %s n'est pas correctement structurée.\n"
 
 #: src/rwconf.c:324
 msgid "global"
@@ -1869,9 +1837,7 @@ msgstr "Entrez les noms des fichiers"
 
 #: src/updown.c:289
 msgid "Out of memory: could allocate buffer for command line"
-msgstr ""
-"Pas assez de mémoire: impossible d'allouer le tampon pour la ligne de "
-"commande"
+msgstr "Pas assez de mémoire: impossible d'allouer le tampon pour la ligne de commande"
 
 #: src/updown.c:301
 #, c-format
@@ -1891,10 +1857,9 @@ msgid "pipe() call failed"
 msgstr "l'appel à pipe() a échoué"
 
 #: src/updown.c:449
-#, fuzzy, c-format
-#| msgid "Failed to write lockfile %s\n"
+#, c-format
 msgid "Failed to free flock: %s\n"
-msgstr "Impossible d'écrire le fichier verrou %s\n"
+msgstr "Impossible de libérer le fichier verrou : %s\n"
 
 #: src/updown.c:476
 #, c-format
@@ -1902,16 +1867,14 @@ msgid "Failed to write lockfile %s\n"
 msgstr "Impossible d'écrire le fichier verrou %s\n"
 
 #: src/updown.c:492
-#, fuzzy, c-format
-#| msgid "Device %s is locked.\n"
+#, c-format
 msgid "%s is already locked.\n"
-msgstr "Le périphérique %s est verrouillé.\n"
+msgstr "%s est déjà verrouillé.\n"
 
 #: src/updown.c:494
-#, fuzzy, c-format
-#| msgid "Failed to write lockfile %s\n"
+#, c-format
 msgid "Failed to lock %s.\n"
-msgstr "Impossible d'écrire le fichier verrou %s\n"
+msgstr "Impossible de verrouiller %s.\n"
 
 #: src/updown.c:503
 #, c-format
@@ -1993,8 +1956,7 @@ msgstr "Pas assez de mémoire\n"
 #~ " Failure executing protocol. Press any key to continue..."
 #~ msgstr ""
 #~ "\n"
-#~ " Échec lors de l'exécution du protocole. Appuyez sur une touche pour "
-#~ "continuer…"
+#~ " Échec lors de l'exécution du protocole. Appuyez sur une touche pour continuer…"
 
 #~ msgid ""
 #~ "\n"
@@ -2021,8 +1983,7 @@ msgstr "Pas assez de mémoire\n"
 #~ msgstr "minicom : il n'y a pas de fichier de configuration global %s\n"
 
 #~ msgid "Ask your sysadm to create one (with minicom -s).\n"
-#~ msgstr ""
-#~ "Demandez à votre administrateur système d'en créer un (avec minicom -s).\n"
+#~ msgstr "Demandez à votre administrateur système d'en créer un (avec minicom -s).\n"
 
 #~ msgid "You are not allowed to change this parameter"
 #~ msgstr "Vous n'avez pas le droit de changer ce paramètre"
@@ -2149,12 +2110,8 @@ msgstr "Pas assez de mémoire\n"
 #~ msgid "Resize not supported, screen may be messed up!"
 #~ msgstr "La modification de taille n'est pas supportée."
 
-#~ msgid ""
-#~ "  SCROLL MODE    U=up D=down F=page-forward B=page-backward C=Cite "
-#~ "ESC=exit "
-#~ msgstr ""
-#~ " DÉFILEMENT  U=haut D=bas F=page suivante B=page précédente C=citer "
-#~ "ESC=sortir"
+#~ msgid "  SCROLL MODE    U=up D=down F=page-forward B=page-backward C=Cite ESC=exit "
+#~ msgstr " DÉFILEMENT  U=haut D=bas F=page suivante B=page précédente C=citer ESC=sortir"
 
 #~ msgid "Usage: %s [OPTION]... [configuration]\n"
 #~ msgstr "Utilisation : %s [OPTIONS]... [configuration]\n"
@@ -2167,45 +2124,28 @@ msgstr "Pas assez de mémoire\n"
 #~ "d'exploitation dérivés d'unix.\n"
 
 #~ msgid "  -s, --setup            : enter setup mode (only as root)\n"
-#~ msgstr ""
-#~ "  -s, --setup         : entrer dans le mode de configuration (seulement "
-#~ "root)\n"
+#~ msgstr "  -s, --setup         : entrer dans le mode de configuration (seulement root)\n"
 
-#~ msgid ""
-#~ "  -o, --noinit           : do not initialize modem & lockfiles at "
-#~ "startup\n"
-#~ msgstr ""
-#~ "  -o, --noinit        : ne pas initialiser le modem et le verrouillage au "
-#~ "début\n"
+#~ msgid "  -o, --noinit           : do not initialize modem & lockfiles at startup\n"
+#~ msgstr "  -o, --noinit        : ne pas initialiser le modem et le verrouillage au début\n"
 
 #~ msgid "  -m, --metakey          : use meta or alt key for commands\n"
-#~ msgstr ""
-#~ "  -m, --metakey       : utiliser la touche META ou ALT pour les "
-#~ "commandes\n"
+#~ msgstr "  -m, --metakey       : utiliser la touche META ou ALT pour les commandes\n"
 
 #~ msgid "  -M, --metakey8         : use 8bit meta key for commands\n"
-#~ msgstr ""
-#~ "  -m, --metakey8      : utiliser la touche META ou ALT pour les "
-#~ "commandes\n"
+#~ msgstr "  -m, --metakey8      : utiliser la touche META ou ALT pour les commandes\n"
 
-#~ msgid ""
-#~ "  -l, --ansi             : literal; assume screen uses the IBM-PC "
-#~ "character set\n"
-#~ msgstr ""
-#~ "  -l, --ansi          : littéral ; l'écran utilise un jeu de caractères "
-#~ "IBM-PC\n"
+#~ msgid "  -l, --ansi             : literal; assume screen uses the IBM-PC character set\n"
+#~ msgstr "  -l, --ansi          : littéral ; l'écran utilise un jeu de caractères IBM-PC\n"
 
 #~ msgid "  -L, --iso              : Ditto, but assume screen uses ISO8859\n"
-#~ msgstr ""
-#~ "  -L, --iso           : pareil, mais en supposant que le jeu ISO8859 est "
-#~ "utilisé\n"
+#~ msgstr "  -L, --iso           : pareil, mais en supposant que le jeu ISO8859 est utilisé\n"
 
 #~ msgid "  -w, --wrap             : Linewrap on\n"
 #~ msgstr "  -w, --wrap          : Coupure des lignes\n"
 
 #~ msgid "  -z, --statline         : try to use terminal's status line\n"
-#~ msgstr ""
-#~ "  -z, --statline      : essayer d'utiliser la ligne d'état du terminal\n"
+#~ msgstr "  -z, --statline      : essayer d'utiliser la ligne d'état du terminal\n"
 
 #~ msgid "  -8, --8bit             : 8bit clean mode (for Japanese, etc)\n"
 #~ msgstr "  -8, --8bit          : mode 8 bits (Japonais, etc.)\n"
@@ -2213,22 +2153,17 @@ msgstr "Pas assez de mémoire\n"
 #~ msgid "  -c, --color=on/off     : ANSI style color usage on or off\n"
 #~ msgstr "  -c, --color=on/off  : utilisation des couleurs ANSI\n"
 
-#~ msgid ""
-#~ "  -a, --attrib=on/off    : use reverse or highlight attributes on or off\n"
-#~ msgstr ""
-#~ "  -a, --attrib=on/off : utiliser la vidéo inverse ou le surlignement\n"
+#~ msgid "  -a, --attrib=on/off    : use reverse or highlight attributes on or off\n"
+#~ msgstr "  -a, --attrib=on/off : utiliser la vidéo inverse ou le surlignement\n"
 
 #~ msgid "  -t, --term=TERM        : override TERM environment variable\n"
-#~ msgstr ""
-#~ "  -t, --term=TERM     : ne pas tenir compte de la variable "
-#~ "d'environnement TERM\n"
+#~ msgstr "  -t, --term=TERM     : ne pas tenir compte de la variable d'environnement TERM\n"
 
 #~ msgid "  -S, --script=SCRIPT    : run SCRIPT at startup\n"
 #~ msgstr "  -S, --script=SCRIPT : exécuter un script au démarrage\n"
 
 #~ msgid "  -d, --dial=ENTRY       : dial ENTRY from the dialing directory\n"
-#~ msgstr ""
-#~ "  -d, --dial=ENTRÉE   : appeler l'ENTRÉE du répertoire téléphonique\n"
+#~ msgstr "  -d, --dial=ENTRÉE   : appeler l'ENTRÉE du répertoire téléphonique\n"
 
 #~ msgid "  -p, --ptty=TTYP        : connect to pseudo terminal\n"
 #~ msgstr "  -p, --ptty=TTYP     : se connecter au pseudo-terminal TTYP\n"
@@ -2246,10 +2181,8 @@ msgstr "Pas assez de mémoire\n"
 #~ "  configuration       : fichier de configuration à utiliser\n"
 #~ "\n"
 
-#~ msgid ""
-#~ "These options can also be specified in the MINICOM environment variable.\n"
-#~ msgstr ""
-#~ "Ces options peuvent aussi être spécifiées dans la variable MINICOM.\n"
+#~ msgid "These options can also be specified in the MINICOM environment variable.\n"
+#~ msgstr "Ces options peuvent aussi être spécifiées dans la variable MINICOM.\n"
 
 #~ msgid "set to "
 #~ msgstr "contient actuellement "
@@ -2265,9 +2198,8 @@ msgstr "Pas assez de mémoire\n"
 #~ msgstr " (compilé le %s)"
 
 #, fuzzy
-#~ msgid "Report bugs to <minicom-devel@alioth-lists.debian.net>.\n"
-#~ msgstr ""
-#~ "Rapporter toutes anomalies à <minicom-devel@bazar.conectiva.com.br>.\n"
+#~ msgid "Report bugs to <minicom-devel@lists.alioth.debian.org>.\n"
+#~ msgstr "Rapporter toutes anomalies à <minicom-devel@bazar.conectiva.com.br>.\n"
 
 #~ msgid "minicom: -s switch needs root privilige\n"
 #~ msgstr "minicom : -s requiert les privilèges d'administrateur\n"
@@ -2288,9 +2220,7 @@ msgstr "Pas assez de mémoire\n"
 #~ msgstr "Demandez à votre administrateur système d'ajouter vorte nom à %s\n"
 
 #~ msgid "** Parameter %s is %s, but is marked %s in %s config file\n"
-#~ msgstr ""
-#~ "** Le paramètre %s est %s, mais est marqué %s dans le fichier de config "
-#~ "%s\n"
+#~ msgstr "** Le paramètre %s est %s, mais est marqué %s dans le fichier de config %s\n"
 
 #~ msgid "private"
 #~ msgstr "privé"
