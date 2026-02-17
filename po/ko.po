@@ -1,23 +1,23 @@
 # Korean translation of the minicom package.
-# Copyright (C) 2023 Free Software Foundation, Inc.
+# Copyright (C) 2023-2026 Free Software Foundation, Inc.
 # This file is distributed under the same license as the minicom package.
-# Seong-ho Cho <darkcircle.0426@gmail.com>, 2023.
+# Seong-ho Cho <darkcircle.0426@gmail.com>, 2023, 2026.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: minicom 2.9-rc1\n"
+"Project-Id-Version: minicom 2.11.0-rc2\n"
 "Report-Msgid-Bugs-To: minicom-devel@alioth-lists.debian.net\n"
-"POT-Creation-Date: 2026-02-08 16:20+0100\n"
-"PO-Revision-Date: 2023-05-23 04:17+0900\n"
+"POT-Creation-Date: 2026-02-09 21:34+0100\n"
+"PO-Revision-Date: 2026-02-11 11:54+0900\n"
 "Last-Translator: Seong-ho Cho <darkcircle.0426@gmail.com>\n"
 "Language-Team: Korean <translation-team-ko@googlegroups.com>\n"
 "Language: ko\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Poedit 2.3.1\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+"X-Bugs: Report translation errors to the Language-Team address.\n"
+"X-Generator: Poedit 3.6\n"
 
 #: src/config.c:72
 #, c-format
@@ -261,9 +261,7 @@ msgstr "모뎀 및 전화걸기 매개변수 설정"
 
 #: src/config.c:760
 msgid "    Return or Esc to exit. Edit A+B to get defaults."
-msgstr ""
-"    빠져 나가려면 리턴 또는 Esc 키를 누르십시오. 기본 설정 값을 가져오려면 "
-"A+B를 편집하십시오."
+msgstr "    빠져 나가려면 리턴 또는 Esc 키를 누르십시오. 기본 설정 값을 가져오려면 A+B를 편집하십시오."
 
 #: src/config.c:906
 msgid " C - Status line is         :"
@@ -563,8 +561,8 @@ msgid "WHITE"
 msgstr "백"
 
 #: src/config.c:1554
-msgid "Enter Baud rate"
-msgstr ""
+msgid "Enter baud rate"
+msgstr "보 전송율을 입력하십시오"
 
 #: src/config.c:1567
 msgid "Comm Parameters"
@@ -625,7 +623,7 @@ msgstr "현재값 : %5s %s%s%s  "
 
 #: src/config.c:1622 src/minicom.c:114
 msgid "Invalid baud rate given"
-msgstr ""
+msgstr "입력하신 보 전송율이 올바르지 않습니다"
 
 #: src/config.c:1762
 msgid "F1 to F12 Macros"
@@ -641,15 +639,12 @@ msgid "  \\u = username, \\p = password, \\\\ = \\, \\e = toggle echo, "
 msgstr "  \\u = 사용자명, \\p = 암호입력, \\\\ = \\, \\e = 반향 전환, "
 
 #: src/config.c:1787
-msgid ""
-"  \\l = toggle LF, \\bX1..Xn<sp> = change baud rate. Example: \"\\beq \""
+msgid "  \\l = toggle LF, \\bX1..Xn<sp> = change baud rate. Example: \"\\beq \""
 msgstr "  \\l = LF 전환, \\bX1..Xn<sp> = 보 전송율 전환. 에: \"\\beq \""
 
 #: src/config.c:1789
-msgid ""
-"  = 115200 8N1. (See the \"Comm Parameters\" menu for valid values of X.))"
-msgstr ""
-"  = 115200 8N1. (올바른 X 값은 \"통신 매개변수\" 메뉴를 참고하십시오.))"
+msgid "  = 115200 8N1. (See the \"Comm Parameters\" menu for valid values of X.))"
+msgstr "  = 115200 8N1. (올바른 X 값은 \"통신 매개변수\" 메뉴를 참고하십시오.))"
 
 #: src/config.c:1804
 msgid "CHANGED"
@@ -866,9 +861,7 @@ msgstr "전화번호 목록 읽기 실패\n"
 #: src/dial.c:978
 #, c-format
 msgid "Converted dialdir to new format, old saved as %s.v%hd"
-msgstr ""
-"새 형식으로 전화걸기 디렉터리를 변환했습니다, 이전 내용은 %s.v%hd(으)로 저장"
-"했습니다"
+msgstr "새 형식으로 전화걸기 디렉터리를 변환했습니다, 이전 내용은 %s.v%hd(으)로 저장했습니다"
 
 #: src/dial.c:1013
 msgid "Cannot open ~/.dialdir for writing!"
@@ -1315,10 +1308,8 @@ msgid " Unpause"
 msgstr " 멈춤해제"
 
 #: src/minicom.c:122
-#, fuzzy
-#| msgid "Failed to read phonelist\n"
-msgid "Failed to set Baud rate"
-msgstr "전화번호 목록 읽기 실패\n"
+msgid "Failed to set baud rate"
+msgstr "보 전송율 설정 실패"
 
 #: src/minicom.c:142
 msgid "Hang-up line?"
@@ -1354,11 +1345,8 @@ msgid "Search Wrapping Around to Start!"
 msgstr "처음부터 다시 검색을 시작합니다!"
 
 #: src/minicom.c:532
-msgid ""
-"HISTORY: U=Up D=Down F=PgDn B=PgUp s=Srch S=CaseLess N=Next C=Cite ESC=Exit "
-msgstr ""
-"기록: U=상 D=하 F=페이지아래 B=페이지위 s=검색 S=대소문자_무관 N=다음 C=인용 "
-"ESC=나감 "
+msgid "HISTORY: U=Up D=Down F=PgDn B=PgUp s=Srch S=CaseLess N=Next C=Cite ESC=Exit "
+msgstr "기록: U=상 D=하 F=페이지아래 B=페이지위 s=검색 S=대소문자_무관 N=다음 C=인용 ESC=나감 "
 
 #: src/minicom.c:572
 msgid "History buffer Disabled!"
@@ -1377,16 +1365,12 @@ msgstr ""
 "  's' 또는 'S'를 먼저 누르십시오!"
 
 #: src/minicom.c:796 src/minicom.c:839
-msgid ""
-"  CITATION: ENTER=select start line ESC=exit                               "
-msgstr ""
-"  인용: ENTER=시작 행 선택 ESC=나감                                        "
+msgid "  CITATION: ENTER=select start line ESC=exit                               "
+msgstr "  인용: ENTER=시작 행 선택 ESC=나감                                        "
 
 #: src/minicom.c:813
-msgid ""
-"  CITATION: ENTER=select end line ESC=exit                                 "
-msgstr ""
-"  인용: ENTER=마침 행 선택 ESC=나감                                        "
+msgid "  CITATION: ENTER=select end line ESC=exit                                 "
+msgstr "  인용: ENTER=마침 행 선택 ESC=나감                                        "
 
 #: src/minicom.c:873
 #, c-format
@@ -1410,8 +1394,7 @@ msgid ""
 "  -o, --noinit           : do not initialize modem & lockfiles at startup\n"
 "  -m, --metakey          : use meta or alt key for commands\n"
 "  -M, --metakey8         : use 8bit meta key for commands\n"
-"  -l, --ansi             : literal; assume screen uses non IBM-PC character "
-"set\n"
+"  -l, --ansi             : literal; assume screen uses non IBM-PC character set\n"
 "  -L, --iso              : don't assume screen uses ISO8859\n"
 "  -w, --wrap             : Linewrap on\n"
 "  -H, --displayhex       : display output in hex\n"
@@ -1674,15 +1657,12 @@ msgstr "아니요"
 #: src/rwconf.c:227
 #, c-format
 msgid "# Machine-generated file - use \"minicom -s\" to change parameters.\n"
-msgstr ""
-"# 기계-생성 파일 - 매개변수를 바꾸려면 \"minicom -s\" 명령을 활용하십시오.\n"
+msgstr "# 기계-생성 파일 - 매개변수를 바꾸려면 \"minicom -s\" 명령을 활용하십시오.\n"
 
 #: src/rwconf.c:229
 #, c-format
-msgid ""
-"# Machine-generated file - use setup menu in minicom to change parameters.\n"
-msgstr ""
-"# 기계-생성 파일 - 미니컴에서 설정 메뉴를 활용하여 매개변수를 바꾸십시오.\n"
+msgid "# Machine-generated file - use setup menu in minicom to change parameters.\n"
+msgstr "# 기계-생성 파일 - 미니컴에서 설정 메뉴를 활용하여 매개변수를 바꾸십시오.\n"
 
 #: src/rwconf.c:254
 #, c-format
@@ -1873,10 +1853,9 @@ msgid "pipe() call failed"
 msgstr "pipe() 호출에 실패했습니다"
 
 #: src/updown.c:449
-#, fuzzy, c-format
-#| msgid "Failed to write lockfile %s\n"
+#, c-format
 msgid "Failed to free flock: %s\n"
-msgstr "%s 잠금 파일 기록에 실패했습니다\n"
+msgstr "파일 잠금 해제 실패: %s\n"
 
 #: src/updown.c:476
 #, c-format
@@ -1884,16 +1863,14 @@ msgid "Failed to write lockfile %s\n"
 msgstr "%s 잠금 파일 기록에 실패했습니다\n"
 
 #: src/updown.c:492
-#, fuzzy, c-format
-#| msgid "Device %s is locked.\n"
+#, c-format
 msgid "%s is already locked.\n"
-msgstr "%s 장치를 잠궜습니다.\n"
+msgstr "%s을(를) 이미 잠궜습니다.\n"
 
 #: src/updown.c:494
-#, fuzzy, c-format
-#| msgid "Failed to write lockfile %s\n"
+#, c-format
 msgid "Failed to lock %s.\n"
-msgstr "%s 잠금 파일 기록에 실패했습니다\n"
+msgstr "%s 잠그기에 실패했습니다\n"
 
 #: src/updown.c:503
 #, c-format

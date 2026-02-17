@@ -8,7 +8,7 @@ New for version 2.11.0-rc2:
  - Support multi-column character for window drawing
  - Add 1843200 to the baud rate list
  - Allow any baud rate to be set
- - Updates translations: ka
+ - Updates translations: ka, fr, ro, pl, ko, de, ja
 
 New for version 2.10:
  - Add third locking method if file-based lock does not work.

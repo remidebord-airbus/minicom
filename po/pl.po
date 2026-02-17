@@ -1,14 +1,14 @@
 # Polish translation for minicom.
 # This file is distributed under the same license as the minicom package.
 # Copyright (c) 1998-2000 Arkadiusz Miśkiewicz <misiek@pld.org.pl>
-# Jakub Bogusz <qboosh@pld-linux.org>, 2003-2023.
+# Jakub Bogusz <qboosh@pld-linux.org>, 2003-2026.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: minicom 2.9-rc1\n"
+"Project-Id-Version: minicom 2.11.0-rc2\n"
 "Report-Msgid-Bugs-To: minicom-devel@alioth-lists.debian.net\n"
-"POT-Creation-Date: 2026-02-08 16:20+0100\n"
-"PO-Revision-Date: 2023-05-22 10:15+0200\n"
+"POT-Creation-Date: 2026-02-09 21:34+0100\n"
+"PO-Revision-Date: 2026-02-10 21:06+0100\n"
 "Last-Translator: Jakub Bogusz <qboosh@pld-linux.org>\n"
 "Language-Team: Polish <translation-team-pl@lists.sourceforge.net>\n"
 "Language: pl\n"
@@ -560,8 +560,8 @@ msgid "WHITE"
 msgstr "BIAŁY"
 
 #: src/config.c:1554
-msgid "Enter Baud rate"
-msgstr ""
+msgid "Enter baud rate"
+msgstr "Szybkość transmisji"
 
 #: src/config.c:1567
 msgid "Comm Parameters"
@@ -622,7 +622,7 @@ msgstr "Aktualnie: %5s %s%s%s  "
 
 #: src/config.c:1622 src/minicom.c:114
 msgid "Invalid baud rate given"
-msgstr ""
+msgstr "Podano błędną szybkość transmisji"
 
 #: src/config.c:1762
 msgid "F1 to F12 Macros"
@@ -630,24 +630,19 @@ msgstr "F1 - F12 Makra"
 
 #: src/config.c:1783
 msgid " (LEGEND: ^M = C-M, ^L = C-L, ^G = C-G, ^R = C-R, ^~ = pause 1 second,"
-msgstr ""
-" (LEGENDA: ^M = C-M, ^L = C-L, ^G = C-G, ^R = C-R, ^~ = 1-sekundowa pauza,"
+msgstr " (LEGENDA: ^M = C-M, ^L = C-L, ^G = C-G, ^R = C-R, ^~ = 1-sekundowa pauza,"
 
 #: src/config.c:1785
 msgid "  \\u = username, \\p = password, \\\\ = \\, \\e = toggle echo, "
 msgstr "  \\u = użytkownik, \\p = hasło, \\\\ = \\, \\e = przełączenie echa, "
 
 #: src/config.c:1787
-msgid ""
-"  \\l = toggle LF, \\bX1..Xn<sp> = change baud rate. Example: \"\\beq \""
-msgstr ""
-"  \\l = przełączenie LF, \\bX1..Xn<sp> = zmiana prędkości. Np.: \"\\beq \""
+msgid "  \\l = toggle LF, \\bX1..Xn<sp> = change baud rate. Example: \"\\beq \""
+msgstr "  \\l = przełączenie LF, \\bX1..Xn<sp> = zmiana prędkości. Np.: \"\\beq \""
 
 #: src/config.c:1789
-msgid ""
-"  = 115200 8N1. (See the \"Comm Parameters\" menu for valid values of X.))"
-msgstr ""
-"  = 115200 8N1 (poprawne wartości X w menu \"Parametry komunikacji\").)"
+msgid "  = 115200 8N1. (See the \"Comm Parameters\" menu for valid values of X.))"
+msgstr "  = 115200 8N1 (poprawne wartości X w menu \"Parametry komunikacji\").)"
 
 #: src/config.c:1804
 msgid "CHANGED"
@@ -659,8 +654,7 @@ msgstr "Konwersja znaków"
 
 #: src/config.c:1908
 msgid " char    in out    char    in out    char    in out    char    in out\n"
-msgstr ""
-" znak    we wyj    znak    we wyj    znak    we wyj    znak    we wyj\n"
+msgstr " znak    we wyj    znak    we wyj    znak    we wyj    znak    we wyj\n"
 
 #: src/config.c:1930
 msgid ""
@@ -865,9 +859,7 @@ msgstr "Nie udało się odczytać listy telefonów\n"
 #: src/dial.c:978
 #, c-format
 msgid "Converted dialdir to new format, old saved as %s.v%hd"
-msgstr ""
-"Przekonwertowano katalog telefonów do nowego formatu, stary zapisano jako "
-"%s.v%hd"
+msgstr "Przekonwertowano katalog telefonów do nowego formatu, stary zapisano jako %s.v%hd"
 
 #: src/dial.c:1013
 msgid "Cannot open ~/.dialdir for writing!"
@@ -993,7 +985,7 @@ msgstr "   Nie  "
 #: src/dial.c:1478
 #, c-format
 msgid "Entry \"%s\" not found. Enter dialdir?"
-msgstr "Wpis \"%s\" nie znaleziony. Podaj katalog dzwonienia?"
+msgstr "Wpis \"%s\" nieznaleziony. Podaj katalog dzwonienia?"
 
 #: src/dial.c:1508 src/file.c:427
 msgid "( Escape to exit, Space to tag )"
@@ -1222,7 +1214,7 @@ msgstr "i18n: Arnaldo Carvalho de Melo 1998"
 #: src/main.c:271
 #, c-format
 msgid "Lockfile %s cannot be queried (%d).\n"
-msgstr "Nie mozna odpytać pliku blokady %s (%d).\n"
+msgstr "Nie można odpytać pliku blokady %s (%d).\n"
 
 #: src/main.c:279
 #, c-format
@@ -1310,10 +1302,8 @@ msgid " Unpause"
 msgstr " Odpauzuj"
 
 #: src/minicom.c:122
-#, fuzzy
-#| msgid "Failed to read phonelist\n"
-msgid "Failed to set Baud rate"
-msgstr "Nie udało się odczytać listy telefonów\n"
+msgid "Failed to set baud rate"
+msgstr "Nie udało się ustawić szybkości transmisji"
 
 #: src/minicom.c:142
 msgid "Hang-up line?"
@@ -1330,7 +1320,7 @@ msgstr "Wstrzymany. Wpisz \"fg\" by przywrócić.\n"
 
 #: src/minicom.c:196
 msgid "SHELL variable not set"
-msgstr "Zmienna SHELL nie ustawiona"
+msgstr "Zmienna SHELL nieustawiona"
 
 #: src/minicom.c:200 src/updown.c:315 src/updown.c:533 src/updown.c:727
 msgid "Out of memory: could not fork()"
@@ -1349,10 +1339,8 @@ msgid "Search Wrapping Around to Start!"
 msgstr "Szukanie dobiło końca - kontynuacja od początku!"
 
 #: src/minicom.c:532
-msgid ""
-"HISTORY: U=Up D=Down F=PgDn B=PgUp s=Srch S=CaseLess N=Next C=Cite ESC=Exit "
-msgstr ""
-"HISTORIA: U=Góra D=Dół F=PgDn B=PgUp s=Szuk S=CaseLess N=Nast C=Miej ESC=Wyj "
+msgid "HISTORY: U=Up D=Down F=PgDn B=PgUp s=Srch S=CaseLess N=Next C=Cite ESC=Exit "
+msgstr "HISTORIA: U=Góra D=Dół F=PgDn B=PgUp s=Szuk S=CaseLess N=Nast C=Miej ESC=Wyj "
 
 #: src/minicom.c:572
 msgid "History buffer Disabled!"
@@ -1371,16 +1359,12 @@ msgstr ""
 "  Użyj najpierw 's' lub 'S'!"
 
 #: src/minicom.c:796 src/minicom.c:839
-msgid ""
-"  CITATION: ENTER=select start line ESC=exit                               "
-msgstr ""
-"  CYTUJĄC: ENTER=wybierz linię początkową ESC=wyjście                      "
+msgid "  CITATION: ENTER=select start line ESC=exit                               "
+msgstr "  CYTUJĄC: ENTER=wybierz linię początkową ESC=wyjście                      "
 
 #: src/minicom.c:813
-msgid ""
-"  CITATION: ENTER=select end line ESC=exit                                 "
-msgstr ""
-"  CYTUJĄĆ: ENTER=wybierz linię końcową ESC=wyjście                         "
+msgid "  CITATION: ENTER=select end line ESC=exit                                 "
+msgstr "  CYTUJĄĆ: ENTER=wybierz linię końcową ESC=wyjście                         "
 
 #: src/minicom.c:873
 #, c-format
@@ -1404,8 +1388,7 @@ msgid ""
 "  -o, --noinit           : do not initialize modem & lockfiles at startup\n"
 "  -m, --metakey          : use meta or alt key for commands\n"
 "  -M, --metakey8         : use 8bit meta key for commands\n"
-"  -l, --ansi             : literal; assume screen uses non IBM-PC character "
-"set\n"
+"  -l, --ansi             : literal; assume screen uses non IBM-PC character set\n"
 "  -L, --iso              : don't assume screen uses ISO8859\n"
 "  -w, --wrap             : Linewrap on\n"
 "  -H, --displayhex       : display output in hex\n"
@@ -1431,16 +1414,13 @@ msgstr ""
 "Składnia: %s [OPCJA]... [konfiguracja]\n"
 "Program terminala dla Linuksa i innych systemów uniksowych.\n"
 "\n"
-"  -b, --baudrate         : ustawienie szybkości (zignorowanie z "
-"konfiguracji)\n"
-"  -D, --device           : ustawienie urządzenia (zignorowanie z "
-"konfiguracji)\n"
+"  -b, --baudrate         : ustawienie szybkości (zignorowanie z konfiguracji)\n"
+"  -D, --device           : ustawienie urządzenia (zignorowanie z konfiguracji)\n"
 "  -s, --setup            : wejście w tryb konfiguracji (tylko jako root)\n"
 "  -o, --noinit           : bez inicjowania modemu i plików blokujących\n"
 "  -m, --metakey          : używanie klawisza meta lub alt dla poleceń\n"
 "  -M, --metakey8         : używanie 8. bitu jako klawisza meta dla poleceń\n"
-"  -l, --ansi             : założenie, że ekran używa znaków innych niż IBM-"
-"PC\n"
+"  -l, --ansi             : założenie, że ekran używa znaków innych niż IBM-PC\n"
 "  -L, --iso              : bez zakładania, że ekran używa ISO8859\n"
 "  -w, --wrap             : włączenie zawijania linii\n"
 "  -H, --displayhex       : wyświetlanie wyjścia szesnastkowo\n"
@@ -1448,15 +1428,13 @@ msgstr ""
 "  -7, --7bit             : wymuszenie trybu 7-bitowego\n"
 "  -8, --8bit             : wymuszenie trybu 8-bitowego\n"
 "  -c, --color=on/off     : wł./wył. użycia kolorów w stylu ANSI\n"
-"  -a, --attrib=on/off    : wł./wył. użycia atrybutów odwróconych/"
-"podświetlonych\n"
+"  -a, --attrib=on/off    : wł./wył. użycia atrybutów odwróconych/podświetlonych\n"
 "  -t, --term=TERM        : przykrycie zmiennej środowiskowej TERM\n"
 "  -S, --script=SKRYPT    : uruchomienie SKRYPTU przy starcie\n"
 "  -d, --dial=WPIS        : zadzwonienie pod WPIS z katalogu dzwonienia\n"
 "  -p, --ptty=TTYP        : podłączenie do pseudoterminala\n"
 "  -C, --capturefile=PLIK : rozpoczęcie zrzucania ekranu do PLIKU\n"
-"  --capturefile-buffer-mode=TRYB : ustawienie trybu buforowania pliku "
-"zrzutu\n"
+"  --capturefile-buffer-mode=TRYB : ustawienie trybu buforowania pliku zrzutu\n"
 "  -F, --statlinefmt      : format wiersza stanu\n"
 "  -R, --remotecharset    : zestaw znaków partnera komunikacji\n"
 "  -v, --version          : wypisanie informacji o wersji i zakończenie\n"
@@ -1676,15 +1654,12 @@ msgstr "Nie"
 #: src/rwconf.c:227
 #, c-format
 msgid "# Machine-generated file - use \"minicom -s\" to change parameters.\n"
-msgstr ""
-"# Wygenerowano przez Minicoma - użyj \"minicom -s\" do zmiany ustawień.\n"
+msgstr "# Wygenerowano przez Minicoma - użyj \"minicom -s\" do zmiany ustawień.\n"
 
 #: src/rwconf.c:229
 #, c-format
-msgid ""
-"# Machine-generated file - use setup menu in minicom to change parameters.\n"
-msgstr ""
-"# Wygenerowano przez Minicoma - użyj menu w minicomie do zmiany ustawień.\n"
+msgid "# Machine-generated file - use setup menu in minicom to change parameters.\n"
+msgstr "# Wygenerowano przez Minicoma - użyj menu w minicomie do zmiany ustawień.\n"
 
 #: src/rwconf.c:254
 #, c-format
@@ -1780,7 +1755,7 @@ msgstr "(w etykiecie goto/gosub)"
 #: src/script.c:734
 #, c-format
 msgid "script \"%s\" line %d: label \"%s\" not found%s\n"
-msgstr "skrypt \"%s\" linia %d: etykieta \"%s\" nie znaleziona%s\n"
+msgstr "skrypt \"%s\" linia %d: etykieta \"%s\" nieznaleziona%s\n"
 
 #: src/script.c:756
 #, c-format
@@ -1875,10 +1850,9 @@ msgid "pipe() call failed"
 msgstr "wywołanie pipe() nie powiodło się"
 
 #: src/updown.c:449
-#, fuzzy, c-format
-#| msgid "Failed to write lockfile %s\n"
+#, c-format
 msgid "Failed to free flock: %s\n"
-msgstr "Nie udało się zapisać pliku blokującego %s\n"
+msgstr "Nie udało się zwolnić blokady flock: %s\n"
 
 #: src/updown.c:476
 #, c-format
@@ -1886,16 +1860,14 @@ msgid "Failed to write lockfile %s\n"
 msgstr "Nie udało się zapisać pliku blokującego %s\n"
 
 #: src/updown.c:492
-#, fuzzy, c-format
-#| msgid "Device %s is locked.\n"
+#, c-format
 msgid "%s is already locked.\n"
-msgstr "Urządzenie %s jest zablokowane (lock).\n"
+msgstr "%s jest już zablokowane.\n"
 
 #: src/updown.c:494
-#, fuzzy, c-format
-#| msgid "Failed to write lockfile %s\n"
+#, c-format
 msgid "Failed to lock %s.\n"
-msgstr "Nie udało się zapisać pliku blokującego %s\n"
+msgstr "Nie udało się zablokować %s.\n"
 
 #: src/updown.c:503
 #, c-format
@@ -1933,7 +1905,7 @@ msgstr "Uruchomienie skryptu"
 #: src/window.c:1902
 #, c-format
 msgid "Environment variable TERM not set\n"
-msgstr "Zmienna TERM nie ustawiona\n"
+msgstr "Zmienna TERM nieustawiona\n"
 
 #: src/window.c:1908
 #, c-format
@@ -1964,27 +1936,3 @@ msgstr "Nieznana liczba kolumn terminala\n"
 #, c-format
 msgid "Not enough memory\n"
 msgstr "Za mało pamięci\n"
-
-#~ msgid " D - Alarm sound            :"
-#~ msgstr " D - Alarm dźwiękowy          :"
-
-#, c-format
-#~ msgid "minicom: cannot open %s. Sorry.\n"
-#~ msgstr "minicom: nie można otworzyć %s. Wybacz.\n"
-
-#~ msgid ""
-#~ "\n"
-#~ " Failure executing protocol. Press any key to continue..."
-#~ msgstr ""
-#~ "\n"
-#~ " Nie udało się uruchomić protokołu. Dowolny klawisz aby kontynuować..."
-
-#~ msgid ""
-#~ "\n"
-#~ " READY: press any key to continue..."
-#~ msgstr ""
-#~ "\n"
-#~ " GOTÓW: wciśnij dowolny klawisz by kontynuować."
-
-#~ msgid "Cannot create lockfile!"
-#~ msgstr "Nie można utworzyć pliku blokującego (lockfile)!"
