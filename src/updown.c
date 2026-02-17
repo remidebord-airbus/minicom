@@ -286,7 +286,7 @@ void updown(int what, int nr)
     cmdline_length = strlen(P_PPROG(g)) + strlen((char*) (multiple == 0 ? "" : s)) + 1; /* + 1 for ' ' */
     cmdline = malloc(cmdline_length + 1); /* + 1 for NUL */
     if (cmdline == NULL) {
-      werror(_("Out of memory: could allocate buffer for command line"));
+      werror(_("Out of memory: could not allocate buffer for command line"));
       return;
     }
     snprintf(cmdline, cmdline_length + 1, "%s %s", P_PPROG(g), multiple == 0 ? "" : s);
