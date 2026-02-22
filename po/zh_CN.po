@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: minicom 2.6.1.90\n"
 "Report-Msgid-Bugs-To: minicom-devel@alioth-lists.debian.net\n"
-"POT-Creation-Date: 2026-02-09 21:34+0100\n"
+"POT-Creation-Date: 2026-02-22 20:02+0100\n"
 "PO-Revision-Date: 2016-02-17 00:03-0500\n"
 "Last-Translator: Mingye Wang (Arthur2e5) <arthur200126@gmail.com>\n"
 "Language-Team: Chinese (Simplified) <i18n-zh@googlegroups.com>\n"
@@ -1851,7 +1851,9 @@ msgid "Please enter file names"
 msgstr "请输入文件名"
 
 #: src/updown.c:289
-msgid "Out of memory: could allocate buffer for command line"
+#, fuzzy
+#| msgid "Out of memory: could allocate buffer for command line"
+msgid "Out of memory: could not allocate buffer for command line"
 msgstr "内存耗尽: 可配置缓冲区用于命令行"
 
 #: src/updown.c:301

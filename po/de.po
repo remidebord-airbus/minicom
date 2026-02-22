@@ -1,14 +1,14 @@
 # German messages for minicom.
 # Copyright (C) 2003 Free Software Foundation, Inc.
 # This file is distributed under the same license as the minicom package.
-# Jochen Hein <jochen@jochen.org>, 2003-2023
+# Jochen Hein <jochen@jochen.org>, 2003-2026
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: minicom 2.9-rc1\n"
+"Project-Id-Version: minicom 2.11.0-rc2\n"
 "Report-Msgid-Bugs-To: minicom-devel@alioth-lists.debian.net\n"
-"POT-Creation-Date: 2026-02-09 21:34+0100\n"
-"PO-Revision-Date: 2023-05-22 20:03+0200\n"
+"POT-Creation-Date: 2026-02-22 20:02+0100\n"
+"PO-Revision-Date: 2026-02-16 20:27+0100\n"
 "Last-Translator: Jochen Hein <jochen@jochen.org>\n"
 "Language-Team: German <translation-team-de@lists.sourceforge.net>\n"
 "Language: de\n"
@@ -568,7 +568,7 @@ msgstr "Weiß"
 
 #: src/config.c:1554
 msgid "Enter baud rate"
-msgstr ""
+msgstr "Datenrate (baud rate) eingeben"
 
 #: src/config.c:1567
 msgid "Comm Parameters"
@@ -629,7 +629,7 @@ msgstr "Aktuelle Einstellung: %5s %s%s%s  "
 
 #: src/config.c:1622 src/minicom.c:114
 msgid "Invalid baud rate given"
-msgstr ""
+msgstr "Ungültige Datenrate (baud rate) eingegeben"
 
 #: src/config.c:1762
 msgid "F1 to F12 Macros"
@@ -1321,10 +1321,8 @@ msgid " Unpause"
 msgstr " Fortsetzen"
 
 #: src/minicom.c:122
-#, fuzzy
-#| msgid "Failed to read phonelist\n"
 msgid "Failed to set baud rate"
-msgstr "Fehler beim Lesen des Telefonbuchs\n"
+msgstr "Fehler beim Setzen der Datenrate (baud rate)"
 
 #: src/minicom.c:142
 msgid "Hang-up line?"
@@ -1875,7 +1873,9 @@ msgid "Please enter file names"
 msgstr "Bitte geben Sie die Dateinamen ein"
 
 #: src/updown.c:289
-msgid "Out of memory: could allocate buffer for command line"
+#, fuzzy
+#| msgid "Out of memory: could allocate buffer for command line"
+msgid "Out of memory: could not allocate buffer for command line"
 msgstr "Kein Hauptspeicher für die Kommandozeile verfügbar"
 
 #: src/updown.c:301
@@ -1896,10 +1896,9 @@ msgid "pipe() call failed"
 msgstr "Aufruf der Funktion »pipe()« fehlgeschlagen"
 
 #: src/updown.c:449
-#, fuzzy, c-format
-#| msgid "Failed to write lockfile %s\n"
+#, c-format
 msgid "Failed to free flock: %s\n"
-msgstr "Kann die Lock-Datei »%s« nicht schreiben\n"
+msgstr "Fehler bei der Freigabe von »flock«: %s\n"
 
 #: src/updown.c:476
 #, c-format
@@ -1907,16 +1906,14 @@ msgid "Failed to write lockfile %s\n"
 msgstr "Kann die Lock-Datei »%s« nicht schreiben\n"
 
 #: src/updown.c:492
-#, fuzzy, c-format
-#| msgid "Device %s is locked.\n"
+#, c-format
 msgid "%s is already locked.\n"
-msgstr "Das Gerät »%s« ist gesperrt.\n"
+msgstr "»%s« ist bereits gesperrt.\n"
 
 #: src/updown.c:494
-#, fuzzy, c-format
-#| msgid "Failed to write lockfile %s\n"
+#, c-format
 msgid "Failed to lock %s.\n"
-msgstr "Kann die Lock-Datei »%s« nicht schreiben\n"
+msgstr "Fehler »%s« zu sperren.\n"
 
 #: src/updown.c:503
 #, c-format
@@ -1988,28 +1985,3 @@ msgstr "Die Spaltenzahl des Terminals ist unbekannt\n"
 #, c-format
 msgid "Not enough memory\n"
 msgstr "Nicht genügend Sepeicher verfügbar\n"
-
-#~ msgid " D - Alarm sound            :"
-#~ msgstr " D - Alarmton               :"
-
-#, c-format
-#~ msgid "minicom: cannot open %s. Sorry.\n"
-#~ msgstr "minicom: Fehler beim Öffnen der Datei »%s«.\n"
-
-#~ msgid ""
-#~ "\n"
-#~ " Failure executing protocol. Press any key to continue..."
-#~ msgstr ""
-#~ "\n"
-#~ " Fehler beim Ausführen des Übertragungsprotokolls. Drücken Sie eine "
-#~ "beliebige Taste zum Fortfahren ..."
-
-#~ msgid ""
-#~ "\n"
-#~ " READY: press any key to continue..."
-#~ msgstr ""
-#~ "\n"
-#~ " Fertig: Drücken Sie eine beliebige Taste zum Fortfahren ..."
-
-#~ msgid "Cannot create lockfile!"
-#~ msgstr "Kann die Lock-Datei nicht  anlegen"

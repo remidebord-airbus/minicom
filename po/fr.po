@@ -1,15 +1,15 @@
 # French translation of Minicom.
-# Copyright (C) 2023 Free Software Foundation, Inc.
+# Copyright (C) 2026 Free Software Foundation, Inc.
 # This file is distributed under the same license as the minicom package.
 # Gaël Quéri <gael@lautre.net>, 1998.
-# Frédéric Marchal <fmarchal@perso.be>, 2023
+# Frédéric Marchal <fmarchal@perso.be>, 2026
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: minicom 2.9-rc1\n"
+"Project-Id-Version: minicom 2.11.0-rc2\n"
 "Report-Msgid-Bugs-To: minicom-devel@alioth-lists.debian.net\n"
-"POT-Creation-Date: 2026-02-09 21:34+0100\n"
-"PO-Revision-Date: 2023-05-22 16:46+0200\n"
+"POT-Creation-Date: 2026-02-22 20:02+0100\n"
+"PO-Revision-Date: 2026-02-10 17:00+0100\n"
 "Last-Translator: Frédéric Marchal <fmarchal@perso.be>\n"
 "Language-Team: French <traduc@traduc.org>\n"
 "Language: fr\n"
@@ -566,7 +566,7 @@ msgstr "BLANCHE"
 
 #: src/config.c:1554
 msgid "Enter baud rate"
-msgstr ""
+msgstr "Entrez le baud rate"
 
 #: src/config.c:1567
 msgid "Comm Parameters"
@@ -627,7 +627,7 @@ msgstr "Actuelle: %5s %s%s%s  "
 
 #: src/config.c:1622 src/minicom.c:114
 msgid "Invalid baud rate given"
-msgstr ""
+msgstr "Le baud rate donné est invalide"
 
 #: src/config.c:1762
 msgid "F1 to F12 Macros"
@@ -1315,10 +1315,8 @@ msgid " Unpause"
 msgstr " Continuer"
 
 #: src/minicom.c:122
-#, fuzzy
-#| msgid "Failed to read phonelist\n"
 msgid "Failed to set baud rate"
-msgstr "Échec de lecture du répertoire téléphonique\n"
+msgstr "Échec de la sélection du baud rate"
 
 #: src/minicom.c:142
 msgid "Hang-up line?"
@@ -1868,7 +1866,9 @@ msgid "Please enter file names"
 msgstr "Entrez les noms des fichiers"
 
 #: src/updown.c:289
-msgid "Out of memory: could allocate buffer for command line"
+#, fuzzy
+#| msgid "Out of memory: could allocate buffer for command line"
+msgid "Out of memory: could not allocate buffer for command line"
 msgstr ""
 "Pas assez de mémoire: impossible d'allouer le tampon pour la ligne de "
 "commande"
@@ -1891,10 +1891,9 @@ msgid "pipe() call failed"
 msgstr "l'appel à pipe() a échoué"
 
 #: src/updown.c:449
-#, fuzzy, c-format
-#| msgid "Failed to write lockfile %s\n"
+#, c-format
 msgid "Failed to free flock: %s\n"
-msgstr "Impossible d'écrire le fichier verrou %s\n"
+msgstr "Impossible de libérer le fichier verrou : %s\n"
 
 #: src/updown.c:476
 #, c-format
@@ -1902,16 +1901,14 @@ msgid "Failed to write lockfile %s\n"
 msgstr "Impossible d'écrire le fichier verrou %s\n"
 
 #: src/updown.c:492
-#, fuzzy, c-format
-#| msgid "Device %s is locked.\n"
+#, c-format
 msgid "%s is already locked.\n"
-msgstr "Le périphérique %s est verrouillé.\n"
+msgstr "%s est déjà verrouillé.\n"
 
 #: src/updown.c:494
-#, fuzzy, c-format
-#| msgid "Failed to write lockfile %s\n"
+#, c-format
 msgid "Failed to lock %s.\n"
-msgstr "Impossible d'écrire le fichier verrou %s\n"
+msgstr "Impossible de verrouiller %s.\n"
 
 #: src/updown.c:503
 #, c-format
@@ -2265,7 +2262,7 @@ msgstr "Pas assez de mémoire\n"
 #~ msgstr " (compilé le %s)"
 
 #, fuzzy
-#~ msgid "Report bugs to <minicom-devel@alioth-lists.debian.net>.\n"
+#~ msgid "Report bugs to <minicom-devel@lists.alioth.debian.org>.\n"
 #~ msgstr ""
 #~ "Rapporter toutes anomalies à <minicom-devel@bazar.conectiva.com.br>.\n"
 

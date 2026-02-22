@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: minicom 2.6.1.90\n"
 "Report-Msgid-Bugs-To: minicom-devel@alioth-lists.debian.net\n"
-"POT-Creation-Date: 2026-02-09 21:34+0100\n"
+"POT-Creation-Date: 2026-02-22 20:02+0100\n"
 "PO-Revision-Date: 2014-08-03 11:45+0700\n"
 "Last-Translator: Arif E. Nugroho <arif_endro@yahoo.com>\n"
 "Language-Team: Indonesian <translation-team-id@lists.sourceforge.net>\n"
@@ -1858,7 +1858,9 @@ msgid "Please enter file names"
 msgstr "Tolong masukan nama berkas"
 
 #: src/updown.c:289
-msgid "Out of memory: could allocate buffer for command line"
+#, fuzzy
+#| msgid "Out of memory: could allocate buffer for command line"
+msgid "Out of memory: could not allocate buffer for command line"
 msgstr "Kehabisan memori: tidak dapat fork()"
 
 #: src/updown.c:301

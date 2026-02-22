@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: minicom-1.90\n"
 "Report-Msgid-Bugs-To: minicom-devel@alioth-lists.debian.net\n"
-"POT-Creation-Date: 2026-02-09 21:34+0100\n"
+"POT-Creation-Date: 2026-02-22 20:02+0100\n"
 "PO-Revision-Date: 2001-02-26 11:00+0100\n"
 "Last-Translator: Jiøí Pavlovský  <pavlovsk@ff.cuni.cz>\n"
 "Language-Team: Czech <cs@li.org>\n"
@@ -1848,7 +1848,7 @@ msgstr "Zadejte jméno souboru"
 
 #: src/updown.c:289
 #, fuzzy
-msgid "Out of memory: could allocate buffer for command line"
+msgid "Out of memory: could not allocate buffer for command line"
 msgstr "Volání fork selhalo: do¹la pamì»"
 
 #: src/updown.c:301

@@ -1,15 +1,15 @@
 # Swedish translation of minicom.
-# Copyright © 2005, 2016, 2018, 2022, 2023 Free Software Foundation, Inc.
+# Copyright © 2005, 2016, 2018, 2022, 2023, 2026 Free Software Foundation, Inc.
 # This file is distributed under the same license as the minicom package.
 # Daniel Nylander <po@danielnylander.se>, 2005
-# Sebastian Rasmussen <sebras@gmail.com>, 2016, 2018, 2022, 2023
+# Sebastian Rasmussen <sebras@gmail.com>, 2016, 2018, 2022, 2023, 2026
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: minicom 2.9-rc1\n"
+"Project-Id-Version: minicom 2.11.0-rc2\n"
 "Report-Msgid-Bugs-To: minicom-devel@alioth-lists.debian.net\n"
-"POT-Creation-Date: 2026-02-09 21:34+0100\n"
-"PO-Revision-Date: 2023-05-23 00:04+0200\n"
+"POT-Creation-Date: 2026-02-22 20:02+0100\n"
+"PO-Revision-Date: 2026-02-22 17:21+0800\n"
 "Last-Translator: Sebastian Rasmussen <sebras@gmail.com>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
 "Language: sv\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Poedit 3.2.2\n"
+"X-Generator: Poedit 3.4.2\n"
 
 #: src/config.c:72
 #, c-format
@@ -564,7 +564,7 @@ msgstr "VIT"
 
 #: src/config.c:1554
 msgid "Enter baud rate"
-msgstr ""
+msgstr "Mata in baudhastighet"
 
 #: src/config.c:1567
 msgid "Comm Parameters"
@@ -625,7 +625,7 @@ msgstr "Nuvarande: %5s %s%s%s  "
 
 #: src/config.c:1622 src/minicom.c:114
 msgid "Invalid baud rate given"
-msgstr ""
+msgstr "Ogiltig baudhastiget angiven"
 
 #: src/config.c:1762
 msgid "F1 to F12 Macros"
@@ -1311,10 +1311,8 @@ msgid " Unpause"
 msgstr "Fortsätt"
 
 #: src/minicom.c:122
-#, fuzzy
-#| msgid "Failed to read phonelist\n"
 msgid "Failed to set baud rate"
-msgstr "Kunde inte läsa telefonlista\n"
+msgstr "Kunde inte sätta baudhastighet"
 
 #: src/minicom.c:142
 msgid "Hang-up line?"
@@ -1489,7 +1487,7 @@ msgstr ""
 "Konfigurationskatalogen för tillgångsfilen och konfigurationerna\n"
 "är kompilerad till %s.\n"
 "\n"
-"Rapportera fel till <minicom-devel@alioth-lists.debian.net>.\n"
+"Rapportera fel till <minicom-devel@alioth-lists.debian.org>.\n"
 "Skicka synpunkter på översättningen till <tp-sv@listor.tp-sv.se>\n"
 
 #: src/minicom.c:1035
@@ -1861,7 +1859,9 @@ msgid "Please enter file names"
 msgstr "Vänligen ange filnamn"
 
 #: src/updown.c:289
-msgid "Out of memory: could allocate buffer for command line"
+#, fuzzy
+#| msgid "Out of memory: could allocate buffer for command line"
+msgid "Out of memory: could not allocate buffer for command line"
 msgstr "Slut på minne: kunde inte allokera buffert för kommandorad"
 
 #: src/updown.c:301
@@ -1882,10 +1882,9 @@ msgid "pipe() call failed"
 msgstr "anrop till pipe() misslyckades"
 
 #: src/updown.c:449
-#, fuzzy, c-format
-#| msgid "Failed to write lockfile %s\n"
+#, c-format
 msgid "Failed to free flock: %s\n"
-msgstr "Kan inte spara låsfil %s\n"
+msgstr "Kan inte frigöra låsfil: %s\n"
 
 #: src/updown.c:476
 #, c-format
@@ -1893,16 +1892,14 @@ msgid "Failed to write lockfile %s\n"
 msgstr "Kan inte spara låsfil %s\n"
 
 #: src/updown.c:492
-#, fuzzy, c-format
-#| msgid "Device %s is locked.\n"
+#, c-format
 msgid "%s is already locked.\n"
-msgstr "Enhet %s är låst.\n"
+msgstr "Enhet %s är redan låst.\n"
 
 #: src/updown.c:494
-#, fuzzy, c-format
-#| msgid "Failed to write lockfile %s\n"
+#, c-format
 msgid "Failed to lock %s.\n"
-msgstr "Kan inte spara låsfil %s\n"
+msgstr "Kan inte låsa %s.\n"
 
 #: src/updown.c:503
 #, c-format
@@ -2251,8 +2248,8 @@ msgstr "Inte tillräckligt minne\n"
 #~ "är kompilerad till %s.\n"
 #~ "\n"
 
-#~ msgid "Report bugs to <minicom-devel@alioth-lists.debian.net>.\n"
-#~ msgstr "Rapportera fel till <minicom-devel@alioth-lists.debian.net>.\n"
+#~ msgid "Report bugs to <minicom-devel@lists.alioth.debian.org>.\n"
+#~ msgstr "Rapportera fel till <minicom-devel@lists.alioth.debian.org>.\n"
 
 #~ msgid "minicom: -s switch needs root privilige\n"
 #~ msgstr "minicom: flaggan -s behöver root-priviliger\n"

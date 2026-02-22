@@ -1,14 +1,14 @@
 # Polish translation for minicom.
 # This file is distributed under the same license as the minicom package.
 # Copyright (c) 1998-2000 Arkadiusz Miśkiewicz <misiek@pld.org.pl>
-# Jakub Bogusz <qboosh@pld-linux.org>, 2003-2023.
+# Jakub Bogusz <qboosh@pld-linux.org>, 2003-2026.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: minicom 2.9-rc1\n"
+"Project-Id-Version: minicom 2.11.0-rc2\n"
 "Report-Msgid-Bugs-To: minicom-devel@alioth-lists.debian.net\n"
-"POT-Creation-Date: 2026-02-09 21:34+0100\n"
-"PO-Revision-Date: 2023-05-22 10:15+0200\n"
+"POT-Creation-Date: 2026-02-22 20:02+0100\n"
+"PO-Revision-Date: 2026-02-10 21:06+0100\n"
 "Last-Translator: Jakub Bogusz <qboosh@pld-linux.org>\n"
 "Language-Team: Polish <translation-team-pl@lists.sourceforge.net>\n"
 "Language: pl\n"
@@ -561,7 +561,7 @@ msgstr "BIAŁY"
 
 #: src/config.c:1554
 msgid "Enter baud rate"
-msgstr ""
+msgstr "Szybkość transmisji"
 
 #: src/config.c:1567
 msgid "Comm Parameters"
@@ -622,7 +622,7 @@ msgstr "Aktualnie: %5s %s%s%s  "
 
 #: src/config.c:1622 src/minicom.c:114
 msgid "Invalid baud rate given"
-msgstr ""
+msgstr "Podano błędną szybkość transmisji"
 
 #: src/config.c:1762
 msgid "F1 to F12 Macros"
@@ -993,7 +993,7 @@ msgstr "   Nie  "
 #: src/dial.c:1478
 #, c-format
 msgid "Entry \"%s\" not found. Enter dialdir?"
-msgstr "Wpis \"%s\" nie znaleziony. Podaj katalog dzwonienia?"
+msgstr "Wpis \"%s\" nieznaleziony. Podaj katalog dzwonienia?"
 
 #: src/dial.c:1508 src/file.c:427
 msgid "( Escape to exit, Space to tag )"
@@ -1222,7 +1222,7 @@ msgstr "i18n: Arnaldo Carvalho de Melo 1998"
 #: src/main.c:271
 #, c-format
 msgid "Lockfile %s cannot be queried (%d).\n"
-msgstr "Nie mozna odpytać pliku blokady %s (%d).\n"
+msgstr "Nie można odpytać pliku blokady %s (%d).\n"
 
 #: src/main.c:279
 #, c-format
@@ -1310,10 +1310,8 @@ msgid " Unpause"
 msgstr " Odpauzuj"
 
 #: src/minicom.c:122
-#, fuzzy
-#| msgid "Failed to read phonelist\n"
 msgid "Failed to set baud rate"
-msgstr "Nie udało się odczytać listy telefonów\n"
+msgstr "Nie udało się ustawić szybkości transmisji"
 
 #: src/minicom.c:142
 msgid "Hang-up line?"
@@ -1330,7 +1328,7 @@ msgstr "Wstrzymany. Wpisz \"fg\" by przywrócić.\n"
 
 #: src/minicom.c:196
 msgid "SHELL variable not set"
-msgstr "Zmienna SHELL nie ustawiona"
+msgstr "Zmienna SHELL nieustawiona"
 
 #: src/minicom.c:200 src/updown.c:315 src/updown.c:533 src/updown.c:727
 msgid "Out of memory: could not fork()"
@@ -1780,7 +1778,7 @@ msgstr "(w etykiecie goto/gosub)"
 #: src/script.c:734
 #, c-format
 msgid "script \"%s\" line %d: label \"%s\" not found%s\n"
-msgstr "skrypt \"%s\" linia %d: etykieta \"%s\" nie znaleziona%s\n"
+msgstr "skrypt \"%s\" linia %d: etykieta \"%s\" nieznaleziona%s\n"
 
 #: src/script.c:756
 #, c-format
@@ -1854,7 +1852,9 @@ msgid "Please enter file names"
 msgstr "Wpisz nazwy plików"
 
 #: src/updown.c:289
-msgid "Out of memory: could allocate buffer for command line"
+#, fuzzy
+#| msgid "Out of memory: could allocate buffer for command line"
+msgid "Out of memory: could not allocate buffer for command line"
 msgstr "Brak pamięci: nie udało się przydzielić bufora dla linii poleceń"
 
 #: src/updown.c:301
@@ -1875,10 +1875,9 @@ msgid "pipe() call failed"
 msgstr "wywołanie pipe() nie powiodło się"
 
 #: src/updown.c:449
-#, fuzzy, c-format
-#| msgid "Failed to write lockfile %s\n"
+#, c-format
 msgid "Failed to free flock: %s\n"
-msgstr "Nie udało się zapisać pliku blokującego %s\n"
+msgstr "Nie udało się zwolnić blokady flock: %s\n"
 
 #: src/updown.c:476
 #, c-format
@@ -1886,16 +1885,14 @@ msgid "Failed to write lockfile %s\n"
 msgstr "Nie udało się zapisać pliku blokującego %s\n"
 
 #: src/updown.c:492
-#, fuzzy, c-format
-#| msgid "Device %s is locked.\n"
+#, c-format
 msgid "%s is already locked.\n"
-msgstr "Urządzenie %s jest zablokowane (lock).\n"
+msgstr "%s jest już zablokowane.\n"
 
 #: src/updown.c:494
-#, fuzzy, c-format
-#| msgid "Failed to write lockfile %s\n"
+#, c-format
 msgid "Failed to lock %s.\n"
-msgstr "Nie udało się zapisać pliku blokującego %s\n"
+msgstr "Nie udało się zablokować %s.\n"
 
 #: src/updown.c:503
 #, c-format
@@ -1933,7 +1930,7 @@ msgstr "Uruchomienie skryptu"
 #: src/window.c:1902
 #, c-format
 msgid "Environment variable TERM not set\n"
-msgstr "Zmienna TERM nie ustawiona\n"
+msgstr "Zmienna TERM nieustawiona\n"
 
 #: src/window.c:1908
 #, c-format
@@ -1964,27 +1961,3 @@ msgstr "Nieznana liczba kolumn terminala\n"
 #, c-format
 msgid "Not enough memory\n"
 msgstr "Za mało pamięci\n"
-
-#~ msgid " D - Alarm sound            :"
-#~ msgstr " D - Alarm dźwiękowy          :"
-
-#, c-format
-#~ msgid "minicom: cannot open %s. Sorry.\n"
-#~ msgstr "minicom: nie można otworzyć %s. Wybacz.\n"
-
-#~ msgid ""
-#~ "\n"
-#~ " Failure executing protocol. Press any key to continue..."
-#~ msgstr ""
-#~ "\n"
-#~ " Nie udało się uruchomić protokołu. Dowolny klawisz aby kontynuować..."
-
-#~ msgid ""
-#~ "\n"
-#~ " READY: press any key to continue..."
-#~ msgstr ""
-#~ "\n"
-#~ " GOTÓW: wciśnij dowolny klawisz by kontynuować."
-
-#~ msgid "Cannot create lockfile!"
-#~ msgstr "Nie można utworzyć pliku blokującego (lockfile)!"

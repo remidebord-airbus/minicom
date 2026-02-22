@@ -1,9 +1,9 @@
 # Mesajele în limba română pentru pachetul minicom.
-# Copyright © 2003, 2022, 2023 Free Software Foundation, Inc.
+# Copyright © 2003, 2022, 2023, 2026 Free Software Foundation, Inc.
 # This file is distributed under the same license as the minicom package.
 #
 # Eugen Hoanca <eugenh@urban-grafx.ro>, 2003.
-# Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>, 2022 - 2023.
+# Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>, 2022 - 2023, 2026.
 #
 # Cronologia traducerii fișierului „minicom”:
 # Traducerea inițială, făcută de EH, pentru versiunea minicom 2.1
@@ -17,14 +17,15 @@
 # Actualizare a traducerii pentru versiunea 2.7.1, făcută de R-GC, ian-2022.
 # Actualizare a traducerii pentru versiunea 2.8, făcută de R-GC, ian-2022.
 # Actualizare a traducerii pentru versiunea 2.9-rc1, făcută de R-GC mai-2023.
+# Actualizare a traducerii pentru versiunea 2.11.0-rc2, făcută de R-GC feb-2026.
 # Actualizare a traducerii pentru versiunea Y, făcută de X, Z(luna-anul).
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: minicom 2.9-rc1\n"
+"Project-Id-Version: minicom 2.11.0-rc2\n"
 "Report-Msgid-Bugs-To: minicom-devel@alioth-lists.debian.net\n"
-"POT-Creation-Date: 2026-02-09 21:34+0100\n"
-"PO-Revision-Date: 2023-05-22 12:13+0200\n"
+"POT-Creation-Date: 2026-02-22 20:02+0100\n"
+"PO-Revision-Date: 2026-02-10 19:01+0100\n"
 "Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
 "Language-Team: Romanian <translation-team-ro@lists.sourceforge.net>\n"
 "Language: ro\n"
@@ -34,7 +35,7 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
 "20)) ? 1 : 2);\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Poedit 3.2.2\n"
+"X-Generator: Poedit 3.8\n"
 
 #: src/config.c:72
 #, c-format
@@ -609,7 +610,7 @@ msgstr "ALB"
 
 #: src/config.c:1554
 msgid "Enter baud rate"
-msgstr ""
+msgstr "Introduceți viteza de transfer (în baud)"
 
 #: src/config.c:1567
 msgid "Comm Parameters"
@@ -670,7 +671,7 @@ msgstr "Curent: %5s %s%s%s  "
 
 #: src/config.c:1622 src/minicom.c:114
 msgid "Invalid baud rate given"
-msgstr ""
+msgstr "Viteză de transfer nevalidă specificată"
 
 # DȘ, spune:
 # «msgstr "De la F1 la F12 Macrouri"
@@ -1401,22 +1402,9 @@ msgstr "  Ieșire  "
 msgid " Unpause"
 msgstr " Continuare"
 
-# R-GC, scrie:
-# nu cred să fie vorba de-o „agendă telefonică”.
-# acesta este un software de comunicare între aparate, de tipul: comandant și executor...
-# ==================================
-# DȘ, spune:
-# Ca să fii sigur poți pune ceva mai generic ca «lista apelanților»
-# R-GC, răspunde:
-# traducerea cuvîntului „phonelist”, trebuie făcută
-# de-o formă impersonală, e vorba de apelarea
-# între «mașini»; în plus, traducerea actuală, oferă
-# coerență cu restul mesajelor traduse
 #: src/minicom.c:122
-#, fuzzy
-#| msgid "Failed to read phonelist\n"
 msgid "Failed to set baud rate"
-msgstr "Nu s-a putut citi lista telefonică\n"
+msgstr "Nu s-a putut configura viteza de transfer"
 
 #: src/minicom.c:142
 msgid "Hang-up line?"
@@ -1605,7 +1593,7 @@ msgstr ""
 "\n"
 "este compilat la %s.\n"
 "\n"
-"Raportați defectele la <minicom-devel@alioth-lists.debian.net>.\n"
+"Raportați erorile la <minicom-devel@alioth-lists.debian.net>.\n"
 "\n"
 
 #: src/minicom.c:1035
@@ -1980,7 +1968,9 @@ msgid "Please enter file names"
 msgstr "Introduceți numele de fișiere"
 
 #: src/updown.c:289
-msgid "Out of memory: could allocate buffer for command line"
+#, fuzzy
+#| msgid "Out of memory: could allocate buffer for command line"
+msgid "Out of memory: could not allocate buffer for command line"
 msgstr ""
 "Memorie insuficientă: nu s-a putut aloca memorie tampon pentru linia de "
 "comandă"
@@ -2003,10 +1993,9 @@ msgid "pipe() call failed"
 msgstr "apelul pipe() a eșuat"
 
 #: src/updown.c:449
-#, fuzzy, c-format
-#| msgid "Failed to write lockfile %s\n"
+#, c-format
 msgid "Failed to free flock: %s\n"
-msgstr "Nu s-a putut scrie fișierul de blocare %s\n"
+msgstr "Nu s-a putut elibera fișierul de blocare: %s\n"
 
 #: src/updown.c:476
 #, c-format
@@ -2014,16 +2003,14 @@ msgid "Failed to write lockfile %s\n"
 msgstr "Nu s-a putut scrie fișierul de blocare %s\n"
 
 #: src/updown.c:492
-#, fuzzy, c-format
-#| msgid "Device %s is locked.\n"
+#, c-format
 msgid "%s is already locked.\n"
-msgstr "Dispozitivul %s este blocat.\n"
+msgstr "%s este deja blocat.\n"
 
 #: src/updown.c:494
-#, fuzzy, c-format
-#| msgid "Failed to write lockfile %s\n"
+#, c-format
 msgid "Failed to lock %s.\n"
-msgstr "Nu s-a putut scrie fișierul de blocare %s\n"
+msgstr "Nu s-a putut bloca %s.\n"
 
 #: src/updown.c:503
 #, c-format

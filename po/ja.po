@@ -2,22 +2,24 @@
 # Copyright (C) 1998, 1999, 2000 Tomohiro KUBOTA, 2012 Takeshi Hamasaki
 # This file is distributed under the same license as the minicom package.
 # Tomohiro KUBOTA <kubota@debian.or.jp>, 1998.
-# Takeshi Hamasaki <hmatrjp@users.sourceforge.jp>, 2012, 2013.
+# Takeshi Hamasaki <Takeshi.Ken.Hamasaki+hmatrjp@gmail.com>, 2012, 2013, 2026.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: minicom-2.6.1.90\n"
+"Project-Id-Version: minicom-2.11.0-rc2\n"
 "Report-Msgid-Bugs-To: minicom-devel@alioth-lists.debian.net\n"
-"POT-Creation-Date: 2026-02-09 21:34+0100\n"
-"PO-Revision-Date: 2013-01-14 21:46+0900\n"
-"Last-Translator: Takeshi Hamasaki <hmatrjp@users.sourceforge.jp>\n"
+"POT-Creation-Date: 2026-02-22 20:02+0100\n"
+"PO-Revision-Date: 2026-02-17 22:50+0900\n"
+"Last-Translator: Takeshi Hamasaki <Takeshi.Ken.Hamasaki+hmatrjp@gmail.com>\n"
 "Language-Team: Japanese <translation-team-ja@lists.sourceforge.net>\n"
 "Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 1.5.4\n"
-"X-Poedit-Basepath: /factory/ja-po/minicom/minicom-2.6.1.90\n"
+"X-Bugs: Report translation errors to the Language-Team address.\n"
+"X-Generator: Poedit 3.6\n"
+"X-Poedit-Basepath: minicom-2.11.0-rc2\n"
+"X-Poedit-SearchPath-0: .\n"
 
 # c-format(have percent)
 #: src/config.c:72
@@ -73,7 +75,7 @@ msgstr " F - ログ(記録)オプション"
 
 #: src/config.c:353 src/rwconf.c:102 src/rwconf.c:135
 msgid "Yes"
-msgstr "はい  "
+msgstr "はい"
 
 #: src/config.c:353
 msgid "No "
@@ -144,9 +146,8 @@ msgid " G - Software Flow Control :"
 msgstr " G - ソフトウェア流れ制御  :"
 
 #: src/config.c:544
-#, fuzzy
 msgid " H -     RS485 Enable      :"
-msgstr " A -    シリアルデバイス   :"
+msgstr " H -     RS485 有効        :"
 
 #: src/config.c:545
 msgid " I -   RS485 Rts On Send   :"
@@ -161,9 +162,8 @@ msgid " K -  RS485 Rx During Tx   :"
 msgstr ""
 
 #: src/config.c:548
-#, fuzzy
 msgid " L -  RS485 Terminate Bus  :"
-msgstr " H -  ターミナルの種類    :"
+msgstr " L -  RS485 終端バス       :"
 
 #: src/config.c:549
 msgid " M - RS485 Delay Rts Before:"
@@ -320,9 +320,8 @@ msgid " T - Add carriage return    :"
 msgstr " T - Carriage Returnの追加  :"
 
 #: src/config.c:918
-#, fuzzy
 msgid " U - Line Timestamp         :"
-msgstr " R -  行末折り返し        :"
+msgstr " U - 行に タイムスタンプ    :"
 
 #: src/config.c:919 src/config.c:1134 src/config.c:1759
 msgid "Change which setting?  (Esc to exit)"
@@ -330,17 +329,17 @@ msgstr "どの設定を変更しますか (Esc で終了)"
 
 #: src/config.c:923 src/config.c:1503
 msgid "Screen"
-msgstr ""
+msgstr "画面設定"
 
 # c-format(werror)
 #: src/config.c:964
 msgid "Menu foreground == background color, change!"
-msgstr "メニューの前景色と背景色が同じです。"
+msgstr "メニューの前景色と背景色が同じです！"
 
 # c-format(werror)
 #: src/config.c:970
 msgid "Terminal foreground == background color, change!"
-msgstr "ターミナルの前景色と背景色が同じです。"
+msgstr "ターミナルの前景色と背景色が同じです！"
 
 # P_STATLINE
 #: src/config.c:982 src/config.c:1365
@@ -378,7 +377,7 @@ msgstr " O - 文字変換               :"
 
 #: src/config.c:1138 src/config.c:1504
 msgid "Keyboard and Misc"
-msgstr ""
+msgstr "キーボードとその他"
 
 # c-format(wprintf)
 #: src/config.c:1144
@@ -392,7 +391,6 @@ msgstr "ヒストリ領域のサイズ"
 
 # wputs
 #: src/config.c:1174
-#, fuzzy
 msgid ""
 "\n"
 " You have changed the history buffer size.\n"
@@ -402,11 +400,11 @@ msgid ""
 " Hit a key to Continue... "
 msgstr ""
 "\n"
-"  ヒストリ領域のサイズが変更されました。\n"
-"  設定ファイルを保存して、minicom を再起動すると\n"
-"  変更が有効になります。\n"
+" ヒストリ領域のサイズが変更されました。\n"
+" 設定ファイルを保存して、minicom を再起動すると\n"
+" 変更が有効になります。\n"
 "\n"
-"  何かキーを押してください..."
+" 何かキーを押してください... "
 
 # wtitle
 #: src/config.c:1192
@@ -437,13 +435,13 @@ msgstr "Escape (Meta)"
 # c-format(werror)
 #: src/config.c:1261
 msgid "ERROR: you do not have permission to create a file there!"
-msgstr "エラー: そこにファイルを作ることは許可されていません。"
+msgstr "エラー: そこにファイルを作ることは許可されていません！"
 
 # c-format(have percent)
 #: src/config.c:1267
 #, c-format
 msgid "ERROR: cannot open macro file %s"
-msgstr "エラー: マクロファイル %s をオープンできません。"
+msgstr "エラー: マクロファイル %s をオープンできません"
 
 # c-format(werror)
 #: src/config.c:1273
@@ -486,33 +484,33 @@ msgstr "ターミナルの設定"
 #: src/config.c:1423
 #, c-format
 msgid "Cannot write to %s"
-msgstr "%s に書き込めません。"
+msgstr "%s に書き込めません"
 
 # c-format(werror)
 #: src/config.c:1430
 msgid "Configuration saved"
-msgstr "設定を保存しました。"
+msgstr "設定を保存しました"
 
 # c-format(werror)
 #: src/config.c:1445
 msgid "ERROR: Macros have changed but no filename is set!"
-msgstr "エラー: マクロが変更されましたがファイル名がありません。"
+msgstr "エラー: マクロが変更されましたがファイル名がありません!"
 
 # c-format(have percent)
 #: src/config.c:1449
 #, c-format
 msgid "Cannot write macros file %s"
-msgstr "マクロファイル %s に書き込めません。"
+msgstr "マクロファイル %s に書き込めません"
 
 # c-format(werror)
 #: src/config.c:1455
 msgid "Macros saved"
-msgstr "マクロを保存しました。"
+msgstr "マクロを保存しました"
 
 # input
 #: src/config.c:1472
 msgid "Give name to save this configuration?"
-msgstr "この設定を保存するファイル名"
+msgstr "この設定を保存するファイル名は?"
 
 # wselect
 #: src/config.c:1499
@@ -537,7 +535,7 @@ msgstr "モデムとダイヤル"
 # wselect
 #: src/config.c:1506
 msgid "Save setup as.."
-msgstr "新規に設定を保存"
+msgstr "新規に設定を保存.."
 
 # wselect
 #: src/config.c:1507
@@ -594,7 +592,7 @@ msgstr "白"
 
 #: src/config.c:1554
 msgid "Enter baud rate"
-msgstr ""
+msgstr "ボーレートを入力"
 
 # wtitle
 #: src/config.c:1567
@@ -665,18 +663,17 @@ msgstr "現設定: %5s %s%s%s  "
 
 #: src/config.c:1622 src/minicom.c:114
 msgid "Invalid baud rate given"
-msgstr ""
+msgstr "無効なボーレートです"
 
 # wtitle
 #: src/config.c:1762
-#, fuzzy
 msgid "F1 to F12 Macros"
-msgstr "F1 から F10 のマクロ"
+msgstr "F1 から F12 のマクロ"
 
 # wputs
 #: src/config.c:1783
 msgid " (LEGEND: ^M = C-M, ^L = C-L, ^G = C-G, ^R = C-R, ^~ = pause 1 second,"
-msgstr " (凡例: ^M = C-M, ^L = C-L, ^G = C-G, ^R = C-R, ^~ = 1秒停止, "
+msgstr " (凡例: ^M = C-M, ^L = C-L, ^G = C-G, ^R = C-R, ^~ = 1秒停止,"
 
 #: src/config.c:1785
 msgid "  \\u = username, \\p = password, \\\\ = \\, \\e = toggle echo, "
@@ -780,9 +777,9 @@ msgstr "変換表 %s をオープンできません"
 
 # c-format(have percent)
 #: src/config.c:2043
-#, fuzzy, c-format
+#, c-format
 msgid "Cannot read conversion table %s"
-msgstr "変換表を %s に書き込みできません"
+msgstr "変換表 %s を読み込めません"
 
 # c-format(have percent)
 #: src/config.c:2056
@@ -842,7 +839,7 @@ msgstr "最大再接続回数"
 # c-format(werror)
 #: src/dial.c:376
 msgid "You are already online! Hang up first."
-msgstr "すでに接続しています。まず切断して下さい"
+msgstr "すでに接続しています! まず切断して下さい。"
 
 # wtitle
 #: src/dial.c:381
@@ -861,9 +858,9 @@ msgstr "      電話番号 : %s"
 
 # c-format(have percent)
 #: src/dial.c:389 src/dial.c:422
-#, fuzzy, c-format
+#, c-format
 msgid " Last on : %s at %s"
-msgstr " 前回 : %s at %s"
+msgstr " 前回 : %s %s"
 
 # c-format(have percent)
 #: src/dial.c:437
@@ -916,9 +913,8 @@ msgstr "~/.dialdir をオープンできません: 許可がありません"
 
 # c-format(werror)
 #: src/dial.c:838
-#, fuzzy
 msgid "Failed to read dialing directory\n"
-msgstr "電話帳読み込み中にメモリが足りなくなりました"
+msgstr "電話帳読み込み中に失敗しました\n"
 
 # c-format(werror)
 #: src/dial.c:873
@@ -945,11 +941,9 @@ msgstr "電話帳が書き直されている (?)"
 msgid "Out of memory while reading dialing directory"
 msgstr "電話帳読み込み中にメモリが足りなくなりました"
 
-# c-format(werror)
 #: src/dial.c:956
-#, fuzzy
 msgid "Failed to read phonelist\n"
-msgstr "電話帳読み込み中にメモリが足りなくなりました"
+msgstr ""
 
 #: src/dial.c:978
 #, c-format
@@ -959,13 +953,12 @@ msgstr ""
 # c-format(werror)
 #: src/dial.c:1013
 msgid "Cannot open ~/.dialdir for writing!"
-msgstr "~/.dialdir を書き込みのためにオープンできません"
+msgstr "~/.dialdir を書き込みのためにオープンできません!"
 
 # c-format(werror)
 #: src/dial.c:1029 src/dial.c:1041
-#, fuzzy
 msgid "Error writing to ~/.dialdir!"
-msgstr "~/.dialdir 書き込み中にエラー発生"
+msgstr "~/.dialdir 書き込み中にエラー発生!"
 
 #: src/dial.c:1106
 msgid " A -  Name                :"
@@ -1245,7 +1238,7 @@ msgstr "ファイル \"%s\" が存在します!上書きしますか?"
 # c-format(file_tell)
 #: src/file.c:863
 msgid "no such file!"
-msgstr "ファイルが存在しません"
+msgstr "そのファイルは存在しません!"
 
 # c-format(have percent)
 #: src/getsdir.c:313
@@ -1354,9 +1347,9 @@ msgstr ""
 
 # c-format(have percent)
 #: src/main.c:289
-#, fuzzy, c-format
+#, c-format
 msgid "Device %s is locked by someone else.\n"
-msgstr "%s はロックされています。\n"
+msgstr "デバイス %s は他の誰かにロックされています。\n"
 
 # c-format(fprintf)
 #: src/main.c:314
@@ -1390,6 +1383,7 @@ msgstr "%s をオープンできません！"
 
 #: src/main.c:600
 #, fuzzy
+#| msgid " %7.7sZ for help |           |     | Minicom %-6.6s |       | "
 msgid "%H for help | %b | %C | Minicom %V | %T | %t | %D"
 msgstr " 説明画面 %7.7sZ |           |     | Minicom %-6.6s |       | "
 
@@ -1442,16 +1436,14 @@ msgstr "  終了  "
 msgid " Unpause"
 msgstr "  再開  "
 
-# c-format(werror)
 #: src/minicom.c:122
-#, fuzzy
 msgid "Failed to set baud rate"
-msgstr "電話帳読み込み中にメモリが足りなくなりました"
+msgstr "ボーレートを設定できませんでした"
 
 # ask
 #: src/minicom.c:142
 msgid "Hang-up line?"
-msgstr "回線を切断しますか？ "
+msgstr "回線を切断しますか？"
 
 # c-format(have percent)
 #: src/minicom.c:153
@@ -1484,7 +1476,7 @@ msgstr "検索 (ESC=終了)"
 # c-format(werror)
 #: src/minicom.c:378 src/minicom.c:406
 msgid "Search Wrapping Around to Start!"
-msgstr "先頭から検索しなおします。"
+msgstr "先頭から検索しなおします!"
 
 #: src/minicom.c:532
 msgid ""
@@ -1603,9 +1595,9 @@ msgstr ""
 
 # c-format(have percent)
 #: src/minicom.c:915
-#, fuzzy, c-format
+#, c-format
 msgid "This variable is currently set to \"%s\".\n"
-msgstr "この変数は現在、%s%s。\n"
+msgstr "この変数は現在、\"%s\" に設定されています。\n"
 
 # c-format(have percent)
 #: src/minicom.c:917
@@ -1689,9 +1681,9 @@ msgstr "minicom: argument to -p must be a pty\n"
 
 # c-format(werror)
 #: src/minicom.c:1465
-#, fuzzy, c-format
+#, c-format
 msgid "Cannot open capture file\n"
-msgstr "記録ファイルをオープンできません。"
+msgstr "記録ファイルをオープンできません\n"
 
 #: src/minicom.c:1483
 #, c-format
@@ -1716,7 +1708,7 @@ msgstr "オプション"
 
 #: src/minicom.c:1707
 msgid "Compiled on"
-msgstr "コンパイルされた日時は: "
+msgstr "コンパイルされた日時は:"
 
 #: src/minicom.c:1724
 msgid "Port"
@@ -1730,6 +1722,7 @@ msgstr "文字コード変換を使用中"
 # c-format(have percent)
 #: src/minicom.c:1730
 #, fuzzy
+#| msgid " (compiled %s)"
 msgid " (failed test)"
 msgstr " (compiled %s)"
 
@@ -1801,7 +1794,7 @@ msgstr "記録するファイル名は? "
 # c-format(werror)
 #: src/minicom.c:1825
 msgid "Cannot open capture file"
-msgstr "記録ファイルをオープンできません。"
+msgstr "記録ファイルをオープンできません"
 
 # ask
 #: src/minicom.c:1831 src/minicom.c:1840
@@ -1848,7 +1841,7 @@ msgstr "メモリの割り当てに失敗しました。\n"
 #: src/rwconf.c:323
 #, c-format
 msgid "** Line %d of the %s config file is unparsable.\n"
-msgstr ""
+msgstr "** %d 行め、 %s 設定ファイルを解析できません。\n"
 
 #: src/rwconf.c:324
 msgid "global"
@@ -1880,7 +1873,7 @@ msgstr "runscript: \"%s\" をオープンできません。%s\n"
 #: src/script.c:359
 #, c-format
 msgid "Input line %u too long, aborting (and fix me!)!\n"
-msgstr ""
+msgstr "入力行 %u が長すぎます、中止 (修正してください!)!\n"
 
 #: src/script.c:368 src/script.c:482
 #, c-format
@@ -1890,7 +1883,7 @@ msgstr "スクリプト \"%s\": メモリ不足です。%s\n"
 #: src/script.c:419
 #, c-format
 msgid "NULL paramenter to %s!"
-msgstr ""
+msgstr "NULL 引数が %s に渡されました!"
 
 #: src/script.c:476
 #, c-format
@@ -1995,9 +1988,8 @@ msgid "Cannot chdir to %.30s"
 msgstr "%.30s にディレクトリ変更できません"
 
 #: src/updown.c:137
-#, fuzzy
 msgid "out of memory"
-msgstr "スクリプト %s: メモリ不足です。%s\n"
+msgstr "メモリ不足です"
 
 # wselect(wtitle)
 #: src/updown.c:224
@@ -2017,8 +2009,9 @@ msgstr "ファイル名を入力して下さい"
 # c-format(werror)
 #: src/updown.c:289
 #, fuzzy
-msgid "Out of memory: could allocate buffer for command line"
-msgstr "メモリ不足です。fork() できません。"
+#| msgid "Out of memory: could allocate buffer for command line"
+msgid "Out of memory: could not allocate buffer for command line"
+msgstr "メモリ不足です: コマンドライン用のバッファを確保できません"
 
 # c-format(have percent)
 #: src/updown.c:301
@@ -2036,32 +2029,30 @@ msgstr "ダウンロード"
 
 #: src/updown.c:305
 msgid "pipe() call failed"
-msgstr ""
+msgstr "pipe() 呼び出しが失敗しました"
 
-# c-format(have percent)
 #: src/updown.c:449
-#, fuzzy, c-format
+#, c-format
 msgid "Failed to free flock: %s\n"
-msgstr "マクロファイル %s に書き込めません。"
+msgstr "flock の解放に失敗しました: %s\n"
 
 # c-format(have percent)
 #: src/updown.c:476
-#, fuzzy, c-format
+#, c-format
 msgid "Failed to write lockfile %s\n"
-msgstr "マクロファイル %s に書き込めません。"
+msgstr "ロックファイル %s に書き込めません\n"
 
 # c-format(have percent)
 #: src/updown.c:492
-#, fuzzy, c-format
-#| msgid "Device %s is locked.\n"
+#, c-format
 msgid "%s is already locked.\n"
 msgstr "%s はロックされています。\n"
 
 # c-format(have percent)
 #: src/updown.c:494
-#, fuzzy, c-format
+#, c-format
 msgid "Failed to lock %s.\n"
-msgstr "マクロファイル %s に書き込めません。"
+msgstr "%s をロックできませんでした\n"
 
 # c-format(fprintf)
 #: src/updown.c:503
@@ -2071,7 +2062,7 @@ msgstr "%s のロックファイルを作れません: %s\n"
 
 #: src/updown.c:523
 msgid "No kermit path defined!"
-msgstr ""
+msgstr "kermit パスが定義されていません!"
 
 # c-format(have percent)
 #: src/updown.c:642
@@ -2134,10 +2125,18 @@ msgstr "ターミナルの桁数が不明です。\n"
 #: src/window.c:2070
 #, c-format
 msgid "Not enough memory\n"
-msgstr ""
+msgstr "十分なメモリがありません\n"
 
 #~ msgid " D - Alarm sound            :"
 #~ msgstr " D - 警告音                 :"
+
+# wtitle, wselect
+#~ msgid "Screen and keyboard"
+#~ msgstr "画面とキーボード"
+
+# c-format(werror)
+#~ msgid "You can't change colors in black and white mode"
+#~ msgstr "白黒モード時には色を変えることはできません"
 
 # c-format(have percent)
 #, c-format
@@ -2155,14 +2154,6 @@ msgstr ""
 # c-format(werror)
 #~ msgid "Cannot create lockfile!"
 #~ msgstr "ロックファイルを作成できません!"
-
-# wtitle, wselect
-#~ msgid "Screen and keyboard"
-#~ msgstr "画面とキーボード"
-
-# c-format(werror)
-#~ msgid "You can't change colors in black and white mode"
-#~ msgstr "白黒モード時には色を変えることはできません"
 
 # c-format(have percent)
 #~ msgid "Old dialdir copied as %s.%hd"
@@ -2381,16 +2372,9 @@ msgstr ""
 #~ "これらのオプションは、MINICOM 環境変数でも指定することができます。\n"
 
 #, fuzzy
-#~ msgid "Report bugs to <minicom-devel@alioth-lists.debian.net>.\n"
+#~ msgid "Report bugs to <minicom-devel@lists.alioth.debian.org>.\n"
 #~ msgstr ""
 #~ "バグは <minicom-devel@bazar.conectiva.com.br> に報告してください。\n"
-
-# c-format(have percent)
-#, fuzzy
-#~ msgid ""
-#~ "is compiled to %s.\n"
-#~ "\n"
-#~ msgstr " (compiled %s)"
 
 # c-format(have percent)
 #~ msgid "Select %s for %s"

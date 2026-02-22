@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: minicom 2.7.1\n"
 "Report-Msgid-Bugs-To: minicom-devel@alioth-lists.debian.net\n"
-"POT-Creation-Date: 2026-02-09 21:34+0100\n"
+"POT-Creation-Date: 2026-02-22 20:02+0100\n"
 "PO-Revision-Date: 2018-11-03 13:29-0200\n"
 "Last-Translator: Rafael Fontenelle <rafaelff@gnome.org>\n"
 "Language-Team: Brazilian Portuguese <ldpbr-"
@@ -2207,7 +2207,9 @@ msgstr "Informe os nomes de arquivos"
 
 # ../minicom.c:124 ../updown.c:251 ../updown.c:384 ../updown.c:589
 #: src/updown.c:289
-msgid "Out of memory: could allocate buffer for command line"
+#, fuzzy
+#| msgid "Out of memory: could allocate buffer for command line"
+msgid "Out of memory: could not allocate buffer for command line"
 msgstr "Sem memória: não foi possível alocar buffer para a linha de comando"
 
 # ../updown.c:242
