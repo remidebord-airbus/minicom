@@ -271,6 +271,13 @@ void m_hupcl(int fd, int on);
 void m_flush(int fd);
 void m_flush_script( int fd);
 unsigned m_getmaxspd(void);
+void init_baud_rates(void);
+static inline bool arbitrary_baud_rates_available(void)
+{
+  extern bool have_arbitrary_baud_rates;
+  return have_arbitrary_baud_rates;
+}
+
 bool m_setparms(int fd, int baudrate, char *par, char *bits, char *stopb,
                 int hwf, int swf, int rs485en);
 void m_set485parms(int fd, int en, int rts_on_snd, int rts_aft_snd,

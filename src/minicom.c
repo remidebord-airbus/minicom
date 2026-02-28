@@ -1321,6 +1321,7 @@ int main(int argc, char **argv)
   sbcolor = RED;
   st_attr = XA_NORMAL;
 
+  init_baud_rates();
 
   /* If no LANG or LC_ALL is set, fall back to 7bit mode
    * since in 8bit mode we can't have fancy window borders... */

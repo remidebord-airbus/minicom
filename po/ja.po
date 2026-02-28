@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: minicom-2.11.0-rc2\n"
 "Report-Msgid-Bugs-To: minicom-devel@alioth-lists.debian.net\n"
-"POT-Creation-Date: 2026-02-22 20:02+0100\n"
+"POT-Creation-Date: 2026-02-28 11:29+0100\n"
 "PO-Revision-Date: 2026-02-17 22:50+0900\n"
 "Last-Translator: Takeshi Hamasaki <Takeshi.Ken.Hamasaki+hmatrjp@gmail.com>\n"
 "Language-Team: Japanese <translation-team-ja@lists.sourceforge.net>\n"
@@ -323,7 +323,7 @@ msgstr " T - Carriage Returnの追加  :"
 msgid " U - Line Timestamp         :"
 msgstr " U - 行に タイムスタンプ    :"
 
-#: src/config.c:919 src/config.c:1134 src/config.c:1759
+#: src/config.c:919 src/config.c:1134 src/config.c:1786
 msgid "Change which setting?  (Esc to exit)"
 msgstr "どの設定を変更しますか (Esc で終了)"
 
@@ -590,64 +590,64 @@ msgstr "水色"
 msgid "WHITE"
 msgstr "白"
 
-#: src/config.c:1554
+#: src/config.c:1577
 msgid "Enter baud rate"
 msgstr "ボーレートを入力"
 
 # wtitle
-#: src/config.c:1567
+#: src/config.c:1590
 msgid "Comm Parameters"
 msgstr "通信パラメータ"
 
 # wputs
-#: src/config.c:1572
+#: src/config.c:1595
 msgid " Speed            Parity      Data\n"
 msgstr " 速度           パリティ       データ\n"
 
 # wputs
-#: src/config.c:1573
+#: src/config.c:1596
 #, fuzzy
 msgid " A: <next>        L: None     S: 5\n"
 msgstr " A: 300           L: なし(N)      S: 5\n"
 
 # wputs
-#: src/config.c:1574
+#: src/config.c:1597
 #, fuzzy
 msgid " B: <prev>        M: Even     T: 6\n"
 msgstr " B: 1200          M: 偶数(E)      T: 6\n"
 
 # wputs
-#: src/config.c:1575
+#: src/config.c:1598
 msgid " C:   9600        N: Odd      U: 7\n"
 msgstr " C: 9600          N: 奇数(O)      U: 7\n"
 
 # wputs
-#: src/config.c:1576
+#: src/config.c:1599
 msgid " D:  38400        O: Mark     V: 8\n"
 msgstr " D: 38400         O: マーク       V: 8\n"
 
-#: src/config.c:1577
+#: src/config.c:1600
 msgid " E: 115200        P: Space\n"
 msgstr " E: 115200        P: スペース\n"
 
-#: src/config.c:1580
+#: src/config.c:1606
 msgid " Stopbits\n"
 msgstr " ストップビット\n"
 
-#: src/config.c:1581
+#: src/config.c:1607
 msgid " W: 1             Q: 8-N-1\n"
 msgstr " W: 1             Q: 8-N-1\n"
 
-#: src/config.c:1582
+#: src/config.c:1608
 msgid " X: 2             R: 7-E-1\n"
 msgstr " X: 2             R: 7-E-1\n"
 
-#: src/config.c:1584
+#: src/config.c:1610
 msgid " K: Current\n"
 msgstr " K: 現在\n"
 
 # wputs
-#: src/config.c:1587
+#: src/config.c:1613
 msgid ""
 "\n"
 " Choice, or <Enter> to exit? "
@@ -656,57 +656,57 @@ msgstr ""
 " 選んで下さい。<Enter> で終了。"
 
 # c-format(have percent)
-#: src/config.c:1597
+#: src/config.c:1624
 #, c-format
 msgid "Current: %5s %s%s%s  "
 msgstr "現設定: %5s %s%s%s  "
 
-#: src/config.c:1622 src/minicom.c:114
+#: src/config.c:1649 src/minicom.c:114
 msgid "Invalid baud rate given"
 msgstr "無効なボーレートです"
 
 # wtitle
-#: src/config.c:1762
+#: src/config.c:1789
 msgid "F1 to F12 Macros"
 msgstr "F1 から F12 のマクロ"
 
 # wputs
-#: src/config.c:1783
+#: src/config.c:1810
 msgid " (LEGEND: ^M = C-M, ^L = C-L, ^G = C-G, ^R = C-R, ^~ = pause 1 second,"
 msgstr " (凡例: ^M = C-M, ^L = C-L, ^G = C-G, ^R = C-R, ^~ = 1秒停止,"
 
-#: src/config.c:1785
+#: src/config.c:1812
 msgid "  \\u = username, \\p = password, \\\\ = \\, \\e = toggle echo, "
 msgstr "  \\u = ユーザー名, \\p = パスワード, \\\\ = \\, \\e = エコー切替え, "
 
-#: src/config.c:1787
+#: src/config.c:1814
 msgid ""
 "  \\l = toggle LF, \\bX1..Xn<sp> = change baud rate. Example: \"\\beq \""
 msgstr ""
 
-#: src/config.c:1789
+#: src/config.c:1816
 msgid ""
 "  = 115200 8N1. (See the \"Comm Parameters\" menu for valid values of X.))"
 msgstr ""
 
 # P_MACCHG
-#: src/config.c:1804
+#: src/config.c:1831
 msgid "CHANGED"
 msgstr "変更しました"
 
 # wtitle
-#: src/config.c:1903
+#: src/config.c:1930
 msgid "Character conversion"
 msgstr "文字変換"
 
 # c-format(wprintf)
-#: src/config.c:1908
+#: src/config.c:1935
 msgid " char    in out    char    in out    char    in out    char    in out\n"
 msgstr ""
 " 文字    in out    文字    in out    文字    in out    文字    in out\n"
 
 # c-format(wprintf)
-#: src/config.c:1930
+#: src/config.c:1957
 msgid ""
 "\n"
 " A - load table\tB - save table"
@@ -715,13 +715,13 @@ msgstr ""
 " A - ロード    \tB - セーブ"
 
 # c-format(have percent)
-#: src/config.c:1932
+#: src/config.c:1959
 #, c-format
 msgid "\tfile:%s"
 msgstr "\tファイル:%s"
 
 # c-format(wprintf)
-#: src/config.c:1933
+#: src/config.c:1960
 msgid ""
 "\n"
 " C - edit char\tD - next screen\tE - prev screen\n"
@@ -730,59 +730,59 @@ msgstr ""
 " C - 文字編集 \tD - 次画面     \tE - 前画面     \n"
 
 # c-format(have percent)
-#: src/config.c:1934
+#: src/config.c:1961
 #, c-format
 msgid " F - convert capture: %s\n"
 msgstr " F - 記録 (キャプチャ) も変換: %s\n"
 
 # c-format(have percent)
-#: src/config.c:1949
+#: src/config.c:1976
 #, c-format
 msgid "Load file: %s"
 msgstr "ロードファイル名: %s"
 
 # c-format(have percent)
-#: src/config.c:1961
+#: src/config.c:1988
 #, c-format
 msgid "Save as file: %s"
 msgstr "セーブファイル名: %s"
 
 # c-format(wprintf)
-#: src/config.c:1972
+#: src/config.c:1999
 msgid "Character to be edited: "
 msgstr "編集する文字: "
 
 # c-format(wprintf)
-#: src/config.c:1980 src/config.c:1992 src/config.c:2004
+#: src/config.c:2007 src/config.c:2019 src/config.c:2031
 msgid "Input character ascii value 0-255"
 msgstr "0-255の番号を入力して下さい"
 
 # c-format(have percent)
-#: src/config.c:1986
+#: src/config.c:2013
 #, c-format
 msgid "Change input to: %s"
 msgstr "入力: %s"
 
 # c-format(have percent)
-#: src/config.c:1998
+#: src/config.c:2025
 #, c-format
 msgid "Change output to: %s"
 msgstr "出力: %s"
 
 # c-format(have percent)
-#: src/config.c:2037
+#: src/config.c:2064
 #, c-format
 msgid "Cannot open conversion table %s"
 msgstr "変換表 %s をオープンできません"
 
 # c-format(have percent)
-#: src/config.c:2043
+#: src/config.c:2070
 #, c-format
 msgid "Cannot read conversion table %s"
 msgstr "変換表 %s を読み込めません"
 
 # c-format(have percent)
-#: src/config.c:2056
+#: src/config.c:2083
 #, c-format
 msgid "Cannot write conversion table %s"
 msgstr "変換表を %s に書き込みできません"
@@ -1643,19 +1643,19 @@ msgstr ""
 msgid "Timestamp delta between lines"
 msgstr ""
 
-#: src/minicom.c:1372
+#: src/minicom.c:1373
 #, c-format
 msgid "%s version %s"
 msgstr "%s バージョン %s"
 
 # c-format(have percent)
-#: src/minicom.c:1374
+#: src/minicom.c:1375
 #, c-format
 msgid " (compiled %s)"
 msgstr " (compiled %s)"
 
 # c-format(have percent)
-#: src/minicom.c:1377
+#: src/minicom.c:1378
 #, c-format
 msgid ""
 "Copyright (C) Miquel van Smoorenburg.\n"
@@ -1664,7 +1664,7 @@ msgstr ""
 "Copyright (C) Miquel van Smoorenburg.\n"
 "\n"
 
-#: src/minicom.c:1378
+#: src/minicom.c:1379
 #, c-format
 msgid ""
 "This program is free software; you can redistribute it and/or\n"
@@ -1674,60 +1674,60 @@ msgid ""
 "\n"
 msgstr ""
 
-#: src/minicom.c:1400
+#: src/minicom.c:1401
 #, c-format
 msgid "minicom: argument to -p must be a pty\n"
 msgstr "minicom: argument to -p must be a pty\n"
 
 # c-format(werror)
-#: src/minicom.c:1465
+#: src/minicom.c:1466
 #, c-format
 msgid "Cannot open capture file\n"
 msgstr "記録ファイルをオープンできません\n"
 
-#: src/minicom.c:1483
+#: src/minicom.c:1484
 #, c-format
 msgid "Invalid buffering mode '%s'\n"
 msgstr ""
 
-#: src/minicom.c:1548
+#: src/minicom.c:1549
 msgid "You don't exist. Go away.\n"
 msgstr "あなたは存在しません。\n"
 
-#: src/minicom.c:1629
+#: src/minicom.c:1630
 msgid "Sorry. Your screen is too small.\n"
 msgstr "残念ながら、画面が小さすぎます。\n"
 
-#: src/minicom.c:1704
+#: src/minicom.c:1705
 msgid "Welcome to minicom"
 msgstr "minicom へようこそ"
 
-#: src/minicom.c:1705
+#: src/minicom.c:1706
 msgid "OPTIONS"
 msgstr "オプション"
 
-#: src/minicom.c:1707
+#: src/minicom.c:1708
 msgid "Compiled on"
 msgstr "コンパイルされた日時は:"
 
-#: src/minicom.c:1724
+#: src/minicom.c:1725
 msgid "Port"
 msgstr "ポート"
 
 # wtitle
-#: src/minicom.c:1729
+#: src/minicom.c:1730
 msgid "Using character set conversion"
 msgstr "文字コード変換を使用中"
 
 # c-format(have percent)
-#: src/minicom.c:1730
+#: src/minicom.c:1731
 #, fuzzy
 #| msgid " (compiled %s)"
 msgid " (failed test)"
 msgstr " (compiled %s)"
 
 # c-format(have percent)
-#: src/minicom.c:1731
+#: src/minicom.c:1732
 #, c-format
 msgid ""
 "\n"
@@ -1739,80 +1739,80 @@ msgstr ""
 "\n"
 
 # c-format(werror)
-#: src/minicom.c:1752
+#: src/minicom.c:1753
 msgid "Add linefeed ON"
 msgstr "linefeed の追加: ON"
 
 # c-format(werror)
-#: src/minicom.c:1752
+#: src/minicom.c:1753
 msgid "Add linefeed OFF"
 msgstr "linefeed の追加: OFF"
 
-#: src/minicom.c:1757
+#: src/minicom.c:1758
 msgid "Add carriage return ON"
 msgstr "Carriage Returnの追加 ON"
 
-#: src/minicom.c:1757
+#: src/minicom.c:1758
 msgid "Add carriage return OFF"
 msgstr "Carriage Returnの追加 OFF"
 
 # c-format(werror)
-#: src/minicom.c:1762
+#: src/minicom.c:1763
 msgid "Local echo ON"
 msgstr "ローカルエコー: ON"
 
 # c-format(werror)
-#: src/minicom.c:1762
+#: src/minicom.c:1763
 msgid "Local echo OFF"
 msgstr "ローカルエコー: OFF"
 
 # ask
-#: src/minicom.c:1781
+#: src/minicom.c:1782
 msgid "You are online. Really initialize?"
 msgstr "接続中です。ほんとうに初期化しますか?"
 
 # ask
-#: src/minicom.c:1788
+#: src/minicom.c:1789
 msgid "Leave without reset?"
 msgstr "リセットせずに終了しますか?"
 
 # ask
-#: src/minicom.c:1792 src/minicom.c:1810
+#: src/minicom.c:1793 src/minicom.c:1811
 msgid "Save macros?"
 msgstr "マクロをセーブしますか?"
 
 # ask
-#: src/minicom.c:1802
+#: src/minicom.c:1803
 msgid "Leave Minicom?"
 msgstr "Minicomを終了しますか?"
 
 # input
-#: src/minicom.c:1821
+#: src/minicom.c:1822
 msgid "Capture to which file? "
 msgstr "記録するファイル名は? "
 
 # c-format(werror)
-#: src/minicom.c:1825
+#: src/minicom.c:1826
 msgid "Cannot open capture file"
 msgstr "記録ファイルをオープンできません"
 
 # ask
-#: src/minicom.c:1831 src/minicom.c:1840
+#: src/minicom.c:1832 src/minicom.c:1841
 msgid "Capture file"
 msgstr "記録ファイル"
 
 # c-format(werror)
-#: src/minicom.c:1874
+#: src/minicom.c:1875
 msgid "Linewrap ON"
 msgstr "行末折り返し: ON"
 
 # c-format(werror)
-#: src/minicom.c:1874
+#: src/minicom.c:1875
 msgid "Linewrap OFF"
 msgstr "行末折り返し: OFF"
 
 # do_log
-#: src/minicom.c:1917
+#: src/minicom.c:1918
 msgid "Quit without reset while online."
 msgstr "接続中ですが、リセットせずに終了します。"
 

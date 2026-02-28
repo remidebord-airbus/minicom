@@ -24,7 +24,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: minicom 2.11.0-rc2\n"
 "Report-Msgid-Bugs-To: minicom-devel@alioth-lists.debian.net\n"
-"POT-Creation-Date: 2026-02-22 20:02+0100\n"
+"POT-Creation-Date: 2026-02-28 11:29+0100\n"
 "PO-Revision-Date: 2026-02-10 19:01+0100\n"
 "Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
 "Language-Team: Romanian <translation-team-ro@lists.sourceforge.net>\n"
@@ -344,7 +344,7 @@ msgstr " T - Adăugați returul de caret↵ :"
 msgid " U - Line Timestamp         :"
 msgstr " U - Linia marcajului de timp   :"
 
-#: src/config.c:919 src/config.c:1134 src/config.c:1759
+#: src/config.c:919 src/config.c:1134 src/config.c:1786
 msgid "Change which setting?  (Esc to exit)"
 msgstr "Ce configurație să modific?  (Esc pentru ieșire)"
 
@@ -608,55 +608,55 @@ msgstr "BLEU"
 msgid "WHITE"
 msgstr "ALB"
 
-#: src/config.c:1554
+#: src/config.c:1577
 msgid "Enter baud rate"
 msgstr "Introduceți viteza de transfer (în baud)"
 
-#: src/config.c:1567
+#: src/config.c:1590
 msgid "Comm Parameters"
 msgstr "Parametrii Comunicație"
 
-#: src/config.c:1572
+#: src/config.c:1595
 msgid " Speed            Parity      Data\n"
 msgstr " Viteză           Paritate    Date\n"
 
-#: src/config.c:1573
+#: src/config.c:1596
 msgid " A: <next>        L: None     S: 5\n"
 msgstr " A: <următorul>           L: Niciuna      S: 5\n"
 
-#: src/config.c:1574
+#: src/config.c:1597
 msgid " B: <prev>        M: Even     T: 6\n"
 msgstr " B: <prev>        M: Par      T: 6\n"
 
-#: src/config.c:1575
+#: src/config.c:1598
 msgid " C:   9600        N: Odd      U: 7\n"
 msgstr " C:   9600        N: Impar    U: 7\n"
 
-#: src/config.c:1576
+#: src/config.c:1599
 msgid " D:  38400        O: Mark     V: 8\n"
 msgstr " D:  38400        O: Marcaj   V: 8\n"
 
-#: src/config.c:1577
+#: src/config.c:1600
 msgid " E: 115200        P: Space\n"
 msgstr " E: 115200        P: Spațiu\n"
 
-#: src/config.c:1580
+#: src/config.c:1606
 msgid " Stopbits\n"
 msgstr " Biți de oprire\n"
 
-#: src/config.c:1581
+#: src/config.c:1607
 msgid " W: 1             Q: 8-N-1\n"
 msgstr " W: 1             Q: 8-N-1\n"
 
-#: src/config.c:1582
+#: src/config.c:1608
 msgid " X: 2             R: 7-E-1\n"
 msgstr " X: 2             R: 7-E-1\n"
 
-#: src/config.c:1584
+#: src/config.c:1610
 msgid " K: Current\n"
 msgstr " K: Curent\n"
 
-#: src/config.c:1587
+#: src/config.c:1613
 msgid ""
 "\n"
 " Choice, or <Enter> to exit? "
@@ -664,12 +664,12 @@ msgstr ""
 "\n"
 " Se alege sau <Enter>  pentru ieșire? "
 
-#: src/config.c:1597
+#: src/config.c:1624
 #, c-format
 msgid "Current: %5s %s%s%s  "
 msgstr "Curent: %5s %s%s%s  "
 
-#: src/config.c:1622 src/minicom.c:114
+#: src/config.c:1649 src/minicom.c:114
 msgid "Invalid baud rate given"
 msgstr "Viteză de transfer nevalidă specificată"
 
@@ -682,48 +682,48 @@ msgstr "Viteză de transfer nevalidă specificată"
 # incorporează cuvîntul „macro(s)” la macrocomandă/zi”, prea îmi miroseau a «macrou»..., bun pește, dar în platou  :)ˇ
 # Mulțumesc, DȘ pentru sugestie, așa mi s-a
 # aprins „beculețul”!
-#: src/config.c:1762
+#: src/config.c:1789
 msgid "F1 to F12 Macros"
 msgstr "Macrocomenzi, de la F1 la F12"
 
-#: src/config.c:1783
+#: src/config.c:1810
 msgid " (LEGEND: ^M = C-M, ^L = C-L, ^G = C-G, ^R = C-R, ^~ = pause 1 second,"
 msgstr ""
 " (LEGENDA: ^M = C-M, ^L = C-L, ^G = C-G, ^R = C-R, ^~ = pauză 1 secundă,"
 
-#: src/config.c:1785
+#: src/config.c:1812
 msgid "  \\u = username, \\p = password, \\\\ = \\, \\e = toggle echo, "
 msgstr ""
 "  \\u = nume utilizator, \\p = parolă, \\\\ = \\, \\e = inversare echo, "
 
-#: src/config.c:1787
+#: src/config.c:1814
 msgid ""
 "  \\l = toggle LF, \\bX1..Xn<sp> = change baud rate. Example: \"\\beq \""
 msgstr ""
 "  \\l = comută LF, \\bX1..Xn<sp> = modifică viteza de transmisie(baud). "
 "Exemplu: \"\\beq \""
 
-#: src/config.c:1789
+#: src/config.c:1816
 msgid ""
 "  = 115200 8N1. (See the \"Comm Parameters\" menu for valid values of X.))"
 msgstr ""
 "  = 115200 8N1. (Consultați meniul „Parametrii de comunicație” pentru "
 "valorile valide ale lui X.))"
 
-#: src/config.c:1804
+#: src/config.c:1831
 msgid "CHANGED"
 msgstr "SCHIMBAT"
 
-#: src/config.c:1903
+#: src/config.c:1930
 msgid "Character conversion"
 msgstr "Conversie caracter"
 
-#: src/config.c:1908
+#: src/config.c:1935
 msgid " char    in out    char    in out    char    in out    char    in out\n"
 msgstr ""
 " char    in out    char    in out    char    in out    char    in out\n"
 
-#: src/config.c:1930
+#: src/config.c:1957
 msgid ""
 "\n"
 " A - load table\tB - save table"
@@ -731,12 +731,12 @@ msgstr ""
 "\n"
 " A - încărcare tabel\tB - salvare tabel"
 
-#: src/config.c:1932
+#: src/config.c:1959
 #, c-format
 msgid "\tfile:%s"
 msgstr "\tfișier:%s"
 
-#: src/config.c:1933
+#: src/config.c:1960
 msgid ""
 "\n"
 " C - edit char\tD - next screen\tE - prev screen\n"
@@ -744,50 +744,50 @@ msgstr ""
 "\n"
 " C - editare caracter\tD - următorul ecran\tE - ecranul anterior\n"
 
-#: src/config.c:1934
+#: src/config.c:1961
 #, c-format
 msgid " F - convert capture: %s\n"
 msgstr " F - captură conversie: %s\n"
 
-#: src/config.c:1949
+#: src/config.c:1976
 #, c-format
 msgid "Load file: %s"
 msgstr "Încarcă fișier: %s"
 
-#: src/config.c:1961
+#: src/config.c:1988
 #, c-format
 msgid "Save as file: %s"
 msgstr "Salvează ca fișier: %s"
 
-#: src/config.c:1972
+#: src/config.c:1999
 msgid "Character to be edited: "
 msgstr "Caractere ce vor fi editate: "
 
-#: src/config.c:1980 src/config.c:1992 src/config.c:2004
+#: src/config.c:2007 src/config.c:2019 src/config.c:2031
 msgid "Input character ascii value 0-255"
 msgstr "Valoare ascii a caracterului de intrare între 0 și 255"
 
-#: src/config.c:1986
+#: src/config.c:2013
 #, c-format
 msgid "Change input to: %s"
 msgstr "Schimbare input în: %s"
 
-#: src/config.c:1998
+#: src/config.c:2025
 #, c-format
 msgid "Change output to: %s"
 msgstr "Schimbare output în: %s"
 
-#: src/config.c:2037
+#: src/config.c:2064
 #, c-format
 msgid "Cannot open conversion table %s"
 msgstr "Nu s-a putut deschide tabela de conversie %s"
 
-#: src/config.c:2043
+#: src/config.c:2070
 #, c-format
 msgid "Cannot read conversion table %s"
 msgstr "Nu s-a putut citi tabela de conversie %s"
 
-#: src/config.c:2056
+#: src/config.c:2083
 #, c-format
 msgid "Cannot write conversion table %s"
 msgstr "Nu s-a putut scrie tabela de conversie %s"
@@ -1621,17 +1621,17 @@ msgstr "Linii de marcare temporală în fiecare secundă"
 msgid "Timestamp delta between lines"
 msgstr "Marcaj de timp delta între linii"
 
-#: src/minicom.c:1372
+#: src/minicom.c:1373
 #, c-format
 msgid "%s version %s"
 msgstr "%s versiunea %s"
 
-#: src/minicom.c:1374
+#: src/minicom.c:1375
 #, c-format
 msgid " (compiled %s)"
 msgstr " (compilat %s)"
 
-#: src/minicom.c:1377
+#: src/minicom.c:1378
 #, c-format
 msgid ""
 "Copyright (C) Miquel van Smoorenburg.\n"
@@ -1643,7 +1643,7 @@ msgstr ""
 # DȘ, îmi atrage atenția asupra unei erori de
 # dactilografiere: „Free Software Foundatiom”
 # Mulțumesc, corecție efectuată!
-#: src/minicom.c:1378
+#: src/minicom.c:1379
 #, c-format
 msgid ""
 "This program is free software; you can redistribute it and/or\n"
@@ -1658,54 +1658,54 @@ msgstr ""
 "(la alegerea dumneavoastră) orice altă versiune ulterioară.\n"
 "\n"
 
-#: src/minicom.c:1400
+#: src/minicom.c:1401
 #, c-format
 msgid "minicom: argument to -p must be a pty\n"
 msgstr "minicom: argumentul lui -p trebuie să fie un pty\n"
 
-#: src/minicom.c:1465
+#: src/minicom.c:1466
 #, c-format
 msgid "Cannot open capture file\n"
 msgstr "Nu se poate deschide fișierul de captură\n"
 
-#: src/minicom.c:1483
+#: src/minicom.c:1484
 #, c-format
 msgid "Invalid buffering mode '%s'\n"
 msgstr "Modul de încărcare al memoriei tampon „%s”, nu este valid\n"
 
-#: src/minicom.c:1548
+#: src/minicom.c:1549
 msgid "You don't exist. Go away.\n"
 msgstr "Nu existați. Plecați.\n"
 
-#: src/minicom.c:1629
+#: src/minicom.c:1630
 msgid "Sorry. Your screen is too small.\n"
 msgstr "Îmi pare rău. Ecranul dumneavoastră este prea mic.\n"
 
-#: src/minicom.c:1704
+#: src/minicom.c:1705
 msgid "Welcome to minicom"
 msgstr "Bine ați venit în minicom"
 
-#: src/minicom.c:1705
+#: src/minicom.c:1706
 msgid "OPTIONS"
 msgstr "OPȚIUNI"
 
-#: src/minicom.c:1707
+#: src/minicom.c:1708
 msgid "Compiled on"
 msgstr "Compilat pe"
 
-#: src/minicom.c:1724
+#: src/minicom.c:1725
 msgid "Port"
 msgstr "Port"
 
-#: src/minicom.c:1729
+#: src/minicom.c:1730
 msgid "Using character set conversion"
 msgstr "Se utilizează conversia setului de caractere"
 
-#: src/minicom.c:1730
+#: src/minicom.c:1731
 msgid " (failed test)"
 msgstr " (test eșuat)"
 
-#: src/minicom.c:1731
+#: src/minicom.c:1732
 #, c-format
 msgid ""
 "\n"
@@ -1716,67 +1716,67 @@ msgstr ""
 "Tastați %sZ pentru ajutor în tastele speciale%c\n"
 "\n"
 
-#: src/minicom.c:1752
+#: src/minicom.c:1753
 msgid "Add linefeed ON"
 msgstr "Adăugare linefeed ACTIVATĂ"
 
-#: src/minicom.c:1752
+#: src/minicom.c:1753
 msgid "Add linefeed OFF"
 msgstr "Adăugare linefeed DEZACTIVATĂ"
 
-#: src/minicom.c:1757
+#: src/minicom.c:1758
 msgid "Add carriage return ON"
 msgstr "Adăugare retur de caret↵ ACTIVAT"
 
-#: src/minicom.c:1757
+#: src/minicom.c:1758
 msgid "Add carriage return OFF"
 msgstr "Adăugare retur de caret↵ DEZACTIVAT"
 
-#: src/minicom.c:1762
+#: src/minicom.c:1763
 msgid "Local echo ON"
 msgstr "Echo local ACTIVAT"
 
-#: src/minicom.c:1762
+#: src/minicom.c:1763
 msgid "Local echo OFF"
 msgstr "Echo local DEZACTIVAT"
 
-#: src/minicom.c:1781
+#: src/minicom.c:1782
 msgid "You are online. Really initialize?"
 msgstr "Sunteți conectat. Sigur reinițializați?"
 
-#: src/minicom.c:1788
+#: src/minicom.c:1789
 msgid "Leave without reset?"
 msgstr "Părăsire fără reinițiere la zero?"
 
-#: src/minicom.c:1792 src/minicom.c:1810
+#: src/minicom.c:1793 src/minicom.c:1811
 msgid "Save macros?"
 msgstr "Salvați macrocomenzile?"
 
-#: src/minicom.c:1802
+#: src/minicom.c:1803
 msgid "Leave Minicom?"
 msgstr "Părăsire Minicom?"
 
-#: src/minicom.c:1821
+#: src/minicom.c:1822
 msgid "Capture to which file? "
 msgstr "Capturează în ce fișier? "
 
-#: src/minicom.c:1825
+#: src/minicom.c:1826
 msgid "Cannot open capture file"
 msgstr "Nu se poate deschide fișierul de captură"
 
-#: src/minicom.c:1831 src/minicom.c:1840
+#: src/minicom.c:1832 src/minicom.c:1841
 msgid "Capture file"
 msgstr "Fișier de captură"
 
-#: src/minicom.c:1874
+#: src/minicom.c:1875
 msgid "Linewrap ON"
 msgstr "Încadrare linie ACTIVAT"
 
-#: src/minicom.c:1874
+#: src/minicom.c:1875
 msgid "Linewrap OFF"
 msgstr "Încadrare linie DEZACTIVAT"
 
-#: src/minicom.c:1917
+#: src/minicom.c:1918
 msgid "Quit without reset while online."
 msgstr "Ieșiți fără repornire în timp ce sunteți online."
 

@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: minicom 2.1\n"
 "Report-Msgid-Bugs-To: minicom-devel@alioth-lists.debian.net\n"
-"POT-Creation-Date: 2026-02-22 20:02+0100\n"
+"POT-Creation-Date: 2026-02-28 11:29+0100\n"
 "PO-Revision-Date: 2005-04-04 10:55-0700\n"
 "Last-Translator: Steven Michael Murphy <murf@e-tools.com>\n"
 "Language-Team: Kinyarwanda <translation-team-rw@lists.sourceforge.net>\n"
@@ -370,7 +370,7 @@ msgstr ""
 msgid " U - Line Timestamp         :"
 msgstr "E"
 
-#: src/config.c:919 src/config.c:1134 src/config.c:1759
+#: src/config.c:919 src/config.c:1134 src/config.c:1786
 #, fuzzy
 msgid "Change which setting?  (Esc to exit)"
 msgstr "Igenamiterere Kuri Gusohoka"
@@ -651,63 +651,63 @@ msgstr "Ubururu bukeye"
 msgid "WHITE"
 msgstr "Umweru"
 
-#: src/config.c:1554
+#: src/config.c:1577
 msgid "Enter baud rate"
 msgstr ""
 
-#: src/config.c:1567
+#: src/config.c:1590
 msgid "Comm Parameters"
 msgstr ""
 
-#: src/config.c:1572
+#: src/config.c:1595
 #, fuzzy
 msgid " Speed            Parity      Data\n"
 msgstr "8"
 
-#: src/config.c:1573
+#: src/config.c:1596
 #, fuzzy
 msgid " A: <next>        L: None     S: 5\n"
 msgstr "A 300"
 
-#: src/config.c:1574
+#: src/config.c:1597
 #, fuzzy
 msgid " B: <prev>        M: Even     T: 6\n"
 msgstr "8"
 
-#: src/config.c:1575
+#: src/config.c:1598
 #, fuzzy
 msgid " C:   9600        N: Odd      U: 7\n"
 msgstr "C U"
 
-#: src/config.c:1576
+#: src/config.c:1599
 #, fuzzy
 msgid " D:  38400        O: Mark     V: 8\n"
 msgstr "V"
 
-#: src/config.c:1577
+#: src/config.c:1600
 #, fuzzy
 msgid " E: 115200        P: Space\n"
 msgstr "E"
 
-#: src/config.c:1580
+#: src/config.c:1606
 msgid " Stopbits\n"
 msgstr ""
 
-#: src/config.c:1581
+#: src/config.c:1607
 #, fuzzy
 msgid " W: 1             Q: 8-N-1\n"
 msgstr "8"
 
-#: src/config.c:1582
+#: src/config.c:1608
 #, fuzzy
 msgid " X: 2             R: 7-E-1\n"
 msgstr "7 E"
 
-#: src/config.c:1584
+#: src/config.c:1610
 msgid " K: Current\n"
 msgstr ""
 
-#: src/config.c:1587
+#: src/config.c:1613
 #, fuzzy
 msgid ""
 "\n"
@@ -715,56 +715,56 @@ msgid ""
 msgstr "Cyangwa Kuri Gusohoka"
 
 # sc/source\core\src\compiler.src:RID_SC_FUNCTION_NAMES.SC_OPCODE_CURRENT.text
-#: src/config.c:1597
+#: src/config.c:1624
 #, fuzzy, c-format
 msgid "Current: %5s %s%s%s  "
 msgstr "KIGEZWEHO"
 
-#: src/config.c:1622 src/minicom.c:114
+#: src/config.c:1649 src/minicom.c:114
 msgid "Invalid baud rate given"
 msgstr ""
 
-#: src/config.c:1762
+#: src/config.c:1789
 #, fuzzy
 msgid "F1 to F12 Macros"
 msgstr "Kuri"
 
-#: src/config.c:1783
+#: src/config.c:1810
 #, fuzzy
 msgid " (LEGEND: ^M = C-M, ^L = C-L, ^G = C-G, ^R = C-R, ^~ = pause 1 second,"
 msgstr "(C C C C Akaruhuko... 1. ISEGONDA"
 
-#: src/config.c:1785
+#: src/config.c:1812
 #, fuzzy
 msgid "  \\u = username, \\p = password, \\\\ = \\, \\e = toggle echo, "
 msgstr "\\u=Izina ry'ukoresha Ijambobanga..."
 
-#: src/config.c:1787
+#: src/config.c:1814
 msgid ""
 "  \\l = toggle LF, \\bX1..Xn<sp> = change baud rate. Example: \"\\beq \""
 msgstr ""
 
-#: src/config.c:1789
+#: src/config.c:1816
 msgid ""
 "  = 115200 8N1. (See the \"Comm Parameters\" menu for valid values of X.))"
 msgstr ""
 
-#: src/config.c:1804
+#: src/config.c:1831
 #, fuzzy
 msgid "CHANGED"
 msgstr "Byahinduwe"
 
-#: src/config.c:1903
+#: src/config.c:1930
 #, fuzzy
 msgid "Character conversion"
 msgstr "Ihindurangero"
 
-#: src/config.c:1908
+#: src/config.c:1935
 #, fuzzy
 msgid " char    in out    char    in out    char    in out    char    in out\n"
 msgstr "INYUGUTI in Inyuma INYUGUTI in Inyuma INYUGUTI in Inyuma INYUGUTI in"
 
-#: src/config.c:1930
+#: src/config.c:1957
 #, fuzzy
 msgid ""
 "\n"
@@ -772,64 +772,64 @@ msgid ""
 msgstr "A Ibirimo Kubika imbonerahamwe#"
 
 # sc/source\ui\src\globstr.src:RID_GLOBSTR.STR_HFCMD_FILE.text
-#: src/config.c:1932
+#: src/config.c:1959
 #, fuzzy, c-format
 msgid "\tfile:%s"
 msgstr "IDOSIYE"
 
-#: src/config.c:1933
+#: src/config.c:1960
 #, fuzzy
 msgid ""
 "\n"
 " C - edit char\tD - next screen\tE - prev screen\n"
 msgstr "C Guhindura Komeza>>"
 
-#: src/config.c:1934
+#: src/config.c:1961
 #, fuzzy, c-format
 msgid " F - convert capture: %s\n"
 msgstr "GUHINDURA"
 
-#: src/config.c:1949
+#: src/config.c:1976
 #, fuzzy, c-format
 msgid "Load file: %s"
 msgstr "IDOSIYE"
 
-#: src/config.c:1961
+#: src/config.c:1988
 #, fuzzy, c-format
 msgid "Save as file: %s"
 msgstr "Kubika Nka IDOSIYE"
 
-#: src/config.c:1972
+#: src/config.c:1999
 #, fuzzy
 msgid "Character to be edited: "
 msgstr "Kuri"
 
-#: src/config.c:1980 src/config.c:1992 src/config.c:2004
+#: src/config.c:2007 src/config.c:2019 src/config.c:2031
 #, fuzzy
 msgid "Input character ascii value 0-255"
 msgstr "Inyuguti ASCII Agaciro 0"
 
-#: src/config.c:1986
+#: src/config.c:2013
 #, fuzzy, c-format
 msgid "Change input to: %s"
 msgstr "Iyinjiza Kuri"
 
-#: src/config.c:1998
+#: src/config.c:2025
 #, fuzzy, c-format
 msgid "Change output to: %s"
 msgstr "Ibisohoka Kuri"
 
-#: src/config.c:2037
+#: src/config.c:2064
 #, fuzzy, c-format
 msgid "Cannot open conversion table %s"
 msgstr "Gufungura Ihindurangero imbonerahamwe#"
 
-#: src/config.c:2043
+#: src/config.c:2070
 #, fuzzy, c-format
 msgid "Cannot read conversion table %s"
 msgstr "Kwandika Ihindurangero imbonerahamwe#"
 
-#: src/config.c:2056
+#: src/config.c:2083
 #, fuzzy, c-format
 msgid "Cannot write conversion table %s"
 msgstr "Kwandika Ihindurangero imbonerahamwe#"
@@ -1667,24 +1667,24 @@ msgstr ""
 msgid "Timestamp delta between lines"
 msgstr ""
 
-#: src/minicom.c:1372
+#: src/minicom.c:1373
 #, fuzzy, c-format
 msgid "%s version %s"
 msgstr "%sVerisiyo"
 
-#: src/minicom.c:1374
+#: src/minicom.c:1375
 #, c-format
 msgid " (compiled %s)"
 msgstr ""
 
-#: src/minicom.c:1377
+#: src/minicom.c:1378
 #, fuzzy, c-format
 msgid ""
 "Copyright (C) Miquel van Smoorenburg.\n"
 "\n"
 msgstr "C"
 
-#: src/minicom.c:1378
+#: src/minicom.c:1379
 #, c-format
 msgid ""
 "This program is free software; you can redistribute it and/or\n"
@@ -1694,60 +1694,60 @@ msgid ""
 "\n"
 msgstr ""
 
-#: src/minicom.c:1400
+#: src/minicom.c:1401
 #, fuzzy, c-format
 msgid "minicom: argument to -p must be a pty\n"
 msgstr "Kuri P a"
 
-#: src/minicom.c:1465
+#: src/minicom.c:1466
 #, fuzzy, c-format
 msgid "Cannot open capture file\n"
 msgstr "Gufungura IDOSIYE"
 
-#: src/minicom.c:1483
+#: src/minicom.c:1484
 #, c-format
 msgid "Invalid buffering mode '%s'\n"
 msgstr ""
 
-#: src/minicom.c:1548
+#: src/minicom.c:1549
 msgid "You don't exist. Go away.\n"
 msgstr ""
 
-#: src/minicom.c:1629
+#: src/minicom.c:1630
 #, fuzzy
 msgid "Sorry. Your screen is too small.\n"
 msgstr "Mugaragaza ni Gitoya"
 
-#: src/minicom.c:1704
+#: src/minicom.c:1705
 #, fuzzy
 msgid "Welcome to minicom"
 msgstr "Kuri"
 
 # basctl/source\basicide\moduldlg.src:RID_DLG_LIBS.RID_FL_OPTIONS.text
-#: src/minicom.c:1705
+#: src/minicom.c:1706
 #, fuzzy
 msgid "OPTIONS"
 msgstr "Amahitamo"
 
-#: src/minicom.c:1707
+#: src/minicom.c:1708
 #, fuzzy
 msgid "Compiled on"
 msgstr "ku"
 
-#: src/minicom.c:1724
+#: src/minicom.c:1725
 msgid "Port"
 msgstr ""
 
-#: src/minicom.c:1729
+#: src/minicom.c:1730
 #, fuzzy
 msgid "Using character set conversion"
 msgstr "Ihindurangero"
 
-#: src/minicom.c:1730
+#: src/minicom.c:1731
 msgid " (failed test)"
 msgstr ""
 
-#: src/minicom.c:1731
+#: src/minicom.c:1732
 #, fuzzy, c-format
 msgid ""
 "\n"
@@ -1755,73 +1755,73 @@ msgid ""
 "\n"
 msgstr "kugirango Ifashayobora ku Bidasanzwe Utubuto"
 
-#: src/minicom.c:1752
+#: src/minicom.c:1753
 msgid "Add linefeed ON"
 msgstr ""
 
-#: src/minicom.c:1752
+#: src/minicom.c:1753
 msgid "Add linefeed OFF"
 msgstr ""
 
-#: src/minicom.c:1757
+#: src/minicom.c:1758
 msgid "Add carriage return ON"
 msgstr ""
 
-#: src/minicom.c:1757
+#: src/minicom.c:1758
 msgid "Add carriage return OFF"
 msgstr ""
 
-#: src/minicom.c:1762
+#: src/minicom.c:1763
 msgid "Local echo ON"
 msgstr ""
 
-#: src/minicom.c:1762
+#: src/minicom.c:1763
 msgid "Local echo OFF"
 msgstr ""
 
-#: src/minicom.c:1781
+#: src/minicom.c:1782
 #, fuzzy
 msgid "You are online. Really initialize?"
 msgstr "kiri kuri interineti gutangiza"
 
-#: src/minicom.c:1788
+#: src/minicom.c:1789
 #, fuzzy
 msgid "Leave without reset?"
 msgstr "Kugarura"
 
-#: src/minicom.c:1792 src/minicom.c:1810
+#: src/minicom.c:1793 src/minicom.c:1811
 #, fuzzy
 msgid "Save macros?"
 msgstr "Kubika Makoro"
 
-#: src/minicom.c:1802
+#: src/minicom.c:1803
 msgid "Leave Minicom?"
 msgstr ""
 
-#: src/minicom.c:1821
+#: src/minicom.c:1822
 #, fuzzy
 msgid "Capture to which file? "
 msgstr "Kuri IDOSIYE"
 
-#: src/minicom.c:1825
+#: src/minicom.c:1826
 #, fuzzy
 msgid "Cannot open capture file"
 msgstr "Gufungura IDOSIYE"
 
-#: src/minicom.c:1831 src/minicom.c:1840
+#: src/minicom.c:1832 src/minicom.c:1841
 #, fuzzy
 msgid "Capture file"
 msgstr "IDOSIYE"
 
-#: src/minicom.c:1874
+#: src/minicom.c:1875
 msgid "Linewrap ON"
 msgstr ""
 
-#: src/minicom.c:1874
+#: src/minicom.c:1875
 msgid "Linewrap OFF"
 msgstr ""
 
-#: src/minicom.c:1917
+#: src/minicom.c:1918
 #, fuzzy
 msgid "Quit without reset while online."
 msgstr "Kugarura kiri kuri interineti"

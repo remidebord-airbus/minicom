@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: minicom 2.11.0-rc2\n"
 "Report-Msgid-Bugs-To: minicom-devel@alioth-lists.debian.net\n"
-"POT-Creation-Date: 2026-02-22 20:02+0100\n"
+"POT-Creation-Date: 2026-02-28 11:29+0100\n"
 "PO-Revision-Date: 2026-02-16 20:27+0100\n"
 "Last-Translator: Jochen Hein <jochen@jochen.org>\n"
 "Language-Team: German <translation-team-de@lists.sourceforge.net>\n"
@@ -317,7 +317,7 @@ msgstr " T - Wagenrücklauf          :"
 msgid " U - Line Timestamp         :"
 msgstr " U -  Zeilen mit Zeitstempel:"
 
-#: src/config.c:919 src/config.c:1134 src/config.c:1759
+#: src/config.c:919 src/config.c:1134 src/config.c:1786
 msgid "Change which setting?  (Esc to exit)"
 msgstr "Welchen Parameter ändern? (Escape zum Verlassen)"
 
@@ -566,55 +566,55 @@ msgstr "Cyan"
 msgid "WHITE"
 msgstr "Weiß"
 
-#: src/config.c:1554
+#: src/config.c:1577
 msgid "Enter baud rate"
 msgstr "Datenrate (baud rate) eingeben"
 
-#: src/config.c:1567
+#: src/config.c:1590
 msgid "Comm Parameters"
 msgstr "Kommunikationsparameter"
 
-#: src/config.c:1572
+#: src/config.c:1595
 msgid " Speed            Parity      Data\n"
 msgstr " Geschwindigkeit  Parität     Datenbits\n"
 
-#: src/config.c:1573
+#: src/config.c:1596
 msgid " A: <next>        L: None     S: 5\n"
 msgstr " A: <next>        L: Keine    S: 5\n"
 
-#: src/config.c:1574
+#: src/config.c:1597
 msgid " B: <prev>        M: Even     T: 6\n"
 msgstr " B: <prev>        M: Gerade   T: 6\n"
 
-#: src/config.c:1575
+#: src/config.c:1598
 msgid " C:   9600        N: Odd      U: 7\n"
 msgstr " C:   9600        N: Ungerade U: 7\n"
 
-#: src/config.c:1576
+#: src/config.c:1599
 msgid " D:  38400        O: Mark     V: 8\n"
 msgstr " D:   38400       O: Mark     V: 8\n"
 
-#: src/config.c:1577
+#: src/config.c:1600
 msgid " E: 115200        P: Space\n"
 msgstr " E: 115200        P: Leerzeichen\n"
 
-#: src/config.c:1580
+#: src/config.c:1606
 msgid " Stopbits\n"
 msgstr " Stopbits\n"
 
-#: src/config.c:1581
+#: src/config.c:1607
 msgid " W: 1             Q: 8-N-1\n"
 msgstr " W: 1             Q: 8-N-1\n"
 
-#: src/config.c:1582
+#: src/config.c:1608
 msgid " X: 2             R: 7-E-1\n"
 msgstr " X: 2             R: 7-E-1\n"
 
-#: src/config.c:1584
+#: src/config.c:1610
 msgid " K: Current\n"
 msgstr " K: Aktuelle Einstellungen\n"
 
-#: src/config.c:1587
+#: src/config.c:1613
 msgid ""
 "\n"
 " Choice, or <Enter> to exit? "
@@ -622,57 +622,57 @@ msgstr ""
 "\n"
 " Welche Einstellung? (<Enter> zum Verlassen) "
 
-#: src/config.c:1597
+#: src/config.c:1624
 #, c-format
 msgid "Current: %5s %s%s%s  "
 msgstr "Aktuelle Einstellung: %5s %s%s%s  "
 
-#: src/config.c:1622 src/minicom.c:114
+#: src/config.c:1649 src/minicom.c:114
 msgid "Invalid baud rate given"
 msgstr "Ungültige Datenrate (baud rate) eingegeben"
 
-#: src/config.c:1762
+#: src/config.c:1789
 msgid "F1 to F12 Macros"
 msgstr "F1 bis F12 Makros"
 
-#: src/config.c:1783
+#: src/config.c:1810
 msgid " (LEGEND: ^M = C-M, ^L = C-L, ^G = C-G, ^R = C-R, ^~ = pause 1 second,"
 msgstr ""
 " (Legende: ^M = Strg-M, ^L = Strg-L, ^G = Strg-G, ^R = Strg-R, ^~ = eine "
 "Sekunde Pause,"
 
-#: src/config.c:1785
+#: src/config.c:1812
 msgid "  \\u = username, \\p = password, \\\\ = \\, \\e = toggle echo, "
 msgstr "  \\u = Benutzername, \\p = Passwort, \\\\ = \\, \\e = Echo an/aus, "
 
-#: src/config.c:1787
+#: src/config.c:1814
 msgid ""
 "  \\l = toggle LF, \\bX1..Xn<sp> = change baud rate. Example: \"\\beq \""
 msgstr ""
 "  \\l = Zeilenvorschub an/aus, \\bX1..Xn<sp> = Baud Rate ändern. Beispiel: "
 "\"\\beq \""
 
-#: src/config.c:1789
+#: src/config.c:1816
 msgid ""
 "  = 115200 8N1. (See the \"Comm Parameters\" menu for valid values of X.))"
 msgstr ""
 "  = 115200 8N1. (Siehe das Menü »Kommunikationsparameter« für gültige Werte "
 "für X.))"
 
-#: src/config.c:1804
+#: src/config.c:1831
 msgid "CHANGED"
 msgstr "geändert"
 
-#: src/config.c:1903
+#: src/config.c:1930
 msgid "Character conversion"
 msgstr "Zeichensatz-Konvertierung"
 
-#: src/config.c:1908
+#: src/config.c:1935
 msgid " char    in out    char    in out    char    in out    char    in out\n"
 msgstr ""
 " Zeichen in out    Zeichen in out    Zeichen in out    Zeichen in out\n"
 
-#: src/config.c:1930
+#: src/config.c:1957
 msgid ""
 "\n"
 " A - load table\tB - save table"
@@ -680,12 +680,12 @@ msgstr ""
 "\n"
 " A - Tabelle laden\tB - Tabelle speichern"
 
-#: src/config.c:1932
+#: src/config.c:1959
 #, c-format
 msgid "\tfile:%s"
 msgstr "\tDatei:%s"
 
-#: src/config.c:1933
+#: src/config.c:1960
 msgid ""
 "\n"
 " C - edit char\tD - next screen\tE - prev screen\n"
@@ -693,50 +693,50 @@ msgstr ""
 "\n"
 " C - Zeichen ändern\tD - nächste Seite\tE - vorherige Seite\n"
 
-#: src/config.c:1934
+#: src/config.c:1961
 #, c-format
 msgid " F - convert capture: %s\n"
 msgstr " F - Protokoll konvertieren: %s\n"
 
-#: src/config.c:1949
+#: src/config.c:1976
 #, c-format
 msgid "Load file: %s"
 msgstr "Datei laden: %s"
 
-#: src/config.c:1961
+#: src/config.c:1988
 #, c-format
 msgid "Save as file: %s"
 msgstr "Speichern als Datei: %s"
 
-#: src/config.c:1972
+#: src/config.c:1999
 msgid "Character to be edited: "
 msgstr "Zu änderndes Zeichen: "
 
-#: src/config.c:1980 src/config.c:1992 src/config.c:2004
+#: src/config.c:2007 src/config.c:2019 src/config.c:2031
 msgid "Input character ascii value 0-255"
 msgstr "Geben Sie einen ASCII-Wert (0-255) ein"
 
-#: src/config.c:1986
+#: src/config.c:2013
 #, c-format
 msgid "Change input to: %s"
 msgstr "Eingabe ändern zu: %s"
 
-#: src/config.c:1998
+#: src/config.c:2025
 #, c-format
 msgid "Change output to: %s"
 msgstr "Ausgabe ändern zu: %s"
 
-#: src/config.c:2037
+#: src/config.c:2064
 #, c-format
 msgid "Cannot open conversion table %s"
 msgstr "Kann die Konvertierungstabelle »%s« nicht öffnen"
 
-#: src/config.c:2043
+#: src/config.c:2070
 #, c-format
 msgid "Cannot read conversion table %s"
 msgstr "Kann die Konvertierungstabelle »%s« nicht lesen"
 
-#: src/config.c:2056
+#: src/config.c:2083
 #, c-format
 msgid "Cannot write conversion table %s"
 msgstr "Kann die Konvertierungstabelle »%s« nicht speichern"
@@ -1529,17 +1529,17 @@ msgstr "Zeitstempel Zeilen für jede Sekunde"
 msgid "Timestamp delta between lines"
 msgstr "Zeitsdifferenz zwischen den Zeilen"
 
-#: src/minicom.c:1372
+#: src/minicom.c:1373
 #, c-format
 msgid "%s version %s"
 msgstr "%s Version %s"
 
-#: src/minicom.c:1374
+#: src/minicom.c:1375
 #, c-format
 msgid " (compiled %s)"
 msgstr " (kompiliert am %s)"
 
-#: src/minicom.c:1377
+#: src/minicom.c:1378
 #, c-format
 msgid ""
 "Copyright (C) Miquel van Smoorenburg.\n"
@@ -1548,7 +1548,7 @@ msgstr ""
 "Copyright (C) Miquel van Smoorenburg.\n"
 "\n"
 
-#: src/minicom.c:1378
+#: src/minicom.c:1379
 #, c-format
 msgid ""
 "This program is free software; you can redistribute it and/or\n"
@@ -1563,56 +1563,56 @@ msgstr ""
 "die Version 2 oder (frei nach Ihrer Wahl) jede spätere Version.\n"
 "\n"
 
-#: src/minicom.c:1400
+#: src/minicom.c:1401
 #, c-format
 msgid "minicom: argument to -p must be a pty\n"
 msgstr "minicom: Das Argument zur Option »-p« muss ein Pseudo-TTY sein\n"
 
-#: src/minicom.c:1465
+#: src/minicom.c:1466
 #, c-format
 msgid "Cannot open capture file\n"
 msgstr "Die Capture-Datei kann nicht geöffnet werden\n"
 
-#: src/minicom.c:1483
+#: src/minicom.c:1484
 #, c-format
 msgid "Invalid buffering mode '%s'\n"
 msgstr "Ungültiger Puffermode »%s«\n"
 
-#: src/minicom.c:1548
+#: src/minicom.c:1549
 msgid "You don't exist. Go away.\n"
 msgstr ""
 "Ihre Benutzerkennung ist nicht in der Benutzerdatenbank (/etc/passwd) "
 "enthalten. Gehen Sie weg!\n"
 
-#: src/minicom.c:1629
+#: src/minicom.c:1630
 msgid "Sorry. Your screen is too small.\n"
 msgstr "Der Bildschirm ist zu klein - tut mir leid.\n"
 
-#: src/minicom.c:1704
+#: src/minicom.c:1705
 msgid "Welcome to minicom"
 msgstr "Willkommen zu minicom"
 
-#: src/minicom.c:1705
+#: src/minicom.c:1706
 msgid "OPTIONS"
 msgstr "Optionen"
 
-#: src/minicom.c:1707
+#: src/minicom.c:1708
 msgid "Compiled on"
 msgstr "Übersetzt am"
 
-#: src/minicom.c:1724
+#: src/minicom.c:1725
 msgid "Port"
 msgstr "Port"
 
-#: src/minicom.c:1729
+#: src/minicom.c:1730
 msgid "Using character set conversion"
 msgstr "Verwende Zeichensatz-Konvertierung"
 
-#: src/minicom.c:1730
+#: src/minicom.c:1731
 msgid " (failed test)"
 msgstr " (Test fehlgeschlagen)"
 
-#: src/minicom.c:1731
+#: src/minicom.c:1732
 #, c-format
 msgid ""
 "\n"
@@ -1622,67 +1622,67 @@ msgstr ""
 "\n"
 "Drücken Sie %s Z für Hilfe zu speziellen Tasten%c\n"
 
-#: src/minicom.c:1752
+#: src/minicom.c:1753
 msgid "Add linefeed ON"
 msgstr "automatischer Zeilenvorschub AN"
 
-#: src/minicom.c:1752
+#: src/minicom.c:1753
 msgid "Add linefeed OFF"
 msgstr "automatischer Zeilenvorschub AUS"
 
-#: src/minicom.c:1757
+#: src/minicom.c:1758
 msgid "Add carriage return ON"
 msgstr "Sende Wagenrücklauf AN"
 
-#: src/minicom.c:1757
+#: src/minicom.c:1758
 msgid "Add carriage return OFF"
 msgstr "Sende Wagenrücklauf AUS"
 
-#: src/minicom.c:1762
+#: src/minicom.c:1763
 msgid "Local echo ON"
 msgstr "Lokales Echo EIN"
 
-#: src/minicom.c:1762
+#: src/minicom.c:1763
 msgid "Local echo OFF"
 msgstr "Lokales Echo AUS"
 
-#: src/minicom.c:1781
+#: src/minicom.c:1782
 msgid "You are online. Really initialize?"
 msgstr "Eine Verbindung besteht. Wirklich initialisieren?"
 
-#: src/minicom.c:1788
+#: src/minicom.c:1789
 msgid "Leave without reset?"
 msgstr "Minicom ohne Reset verlassen?"
 
-#: src/minicom.c:1792 src/minicom.c:1810
+#: src/minicom.c:1793 src/minicom.c:1811
 msgid "Save macros?"
 msgstr "Makros speichern?"
 
-#: src/minicom.c:1802
+#: src/minicom.c:1803
 msgid "Leave Minicom?"
 msgstr "Minicom verlassen?"
 
-#: src/minicom.c:1821
+#: src/minicom.c:1822
 msgid "Capture to which file? "
 msgstr "Protokoll in welche Datei schreiben? "
 
-#: src/minicom.c:1825
+#: src/minicom.c:1826
 msgid "Cannot open capture file"
 msgstr "Die Capture-Datei kann nicht geöffnet werden"
 
-#: src/minicom.c:1831 src/minicom.c:1840
+#: src/minicom.c:1832 src/minicom.c:1841
 msgid "Capture file"
 msgstr "Protokoll-Datei"
 
-#: src/minicom.c:1874
+#: src/minicom.c:1875
 msgid "Linewrap ON"
 msgstr "Zeilenumbruch AN"
 
-#: src/minicom.c:1874
+#: src/minicom.c:1875
 msgid "Linewrap OFF"
 msgstr "Zeilenumbruch AUS"
 
-#: src/minicom.c:1917
+#: src/minicom.c:1918
 msgid "Quit without reset while online."
 msgstr "Verlassen ohne Reset solange eine Verbindung besteht"
 

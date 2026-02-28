@@ -1539,14 +1539,37 @@ const char *J_col[] =
   { N_("BLACK"), N_("RED"), N_("GREEN"), N_("YELLOW"),
     N_("BLUE"), N_("MAGENTA"), N_("CYAN"), N_("WHITE") };
 
-static const unsigned int speeds[] =
+/* Speed values covered by standard termbits.h definitions */
+static const unsigned int speeds_std[] =
+   {     300,    1200,    2400,    4800,    9600,
+       19200,   38400,   57600,  115200,  230400,
+      460800,  500000,  576000,  921600, 1000000,
+     1152000, 1500000, 2000000, 2500000, 3000000,
+     3500000, 4000000
+   };
+
+/* Speed values including arbitrary useful values */
+static const unsigned int speeds_ext[] =
    {     300,    1200,    2400,    4800,    9600,
        19200,   38400,   57600,  115200,  230400,
       460800,  500000,  576000,  921600, 1000000,
      1152000, 1500000, 1843200, 2000000, 2500000, 3000000,
      3500000, 4000000
    };
-#define NR_SPEEDS (sizeof(speeds) / sizeof(speeds[0]))
+
+static inline int num_speeds(void)
+{
+  if (arbitrary_baud_rates_available())
+    return sizeof(speeds_ext) / sizeof(speeds_ext[0]);
+  return sizeof(speeds_std) / sizeof(speeds_std[0]);
+}
+
+static inline unsigned int speed_val(int idx)
+{
+  if (arbitrary_baud_rates_available())
+    return speeds_ext[idx];
+  return speeds_std[idx];
+}
 
 static void bbp_baud_rate_prompt(WIN *w)
 {
@@ -1575,7 +1598,10 @@ void get_bbp(char *ba, char *bi, char *pa, char *stopb, int curr_ok)
   mc_wputs(w, _(" C:   9600        N: Odd      U: 7\n"));
   mc_wputs(w, _(" D:  38400        O: Mark     V: 8\n"));
   mc_wputs(w, _(" E: 115200        P: Space\n"));
-  mc_wputs(w,   " Z: \n");
+  if (arbitrary_baud_rates_available())
+    mc_wputs(w,   " Z: \n");
+  else
+    mc_wputs(w,   "\n");
   mc_wputs(w, "\n");
   mc_wputs(w, _(" Stopbits\n"));
   mc_wputs(w, _(" W: 1             Q: 8-N-1\n"));
@@ -1588,7 +1614,8 @@ void get_bbp(char *ba, char *bi, char *pa, char *stopb, int curr_ok)
   x = w->curx;
   y = w->cury;
 
-  bbp_baud_rate_prompt(w);
+  if (arbitrary_baud_rates_available())
+    bbp_baud_rate_prompt(w);
 
   mc_wredraw(w, 1);
 
@@ -1607,7 +1634,7 @@ void get_bbp(char *ba, char *bi, char *pa, char *stopb, int curr_ok)
         return;
       case 'Z':
       case 'z':
-        {
+        if (arbitrary_baud_rates_available()) {
           struct pars buf;
           buf.value[0] = '\0';
 
@@ -1640,7 +1667,7 @@ int update_bbp_from_char(char c, char *ba, char *bi, char *pa, char *stopb,
                          int curr_ok)
 {
   int characterRecognised = 1;
-  unsigned i;
+  int i;
   int speed_idx = 0; /* Default value is the first value of the speeds array */
   int delta = -1;
   unsigned max_speed = m_getmaxspd();
@@ -1648,8 +1675,8 @@ int update_bbp_from_char(char c, char *ba, char *bi, char *pa, char *stopb,
   int update_ba = 0;
 
   /* We have strings for the baud rate, find the index in the speeds array */
-  for (i = 0; !speed_idx && i < NR_SPEEDS; i++) {
-    snprintf(tmps, sizeof(tmps), "%d", speeds[i]);
+  for (i = 0; !speed_idx && i < num_speeds(); i++) {
+    snprintf(tmps, sizeof(tmps), "%d", speed_val(i));
     tmps[sizeof(tmps) - 1] = 0;
     if (!strcmp(tmps, ba))
       speed_idx = i;
@@ -1665,9 +1692,9 @@ int update_bbp_from_char(char c, char *ba, char *bi, char *pa, char *stopb,
     case 'B':
       speed_idx += delta;
       if (speed_idx < 0)
-	speed_idx = NR_SPEEDS - 1;
-      else if (speed_idx > (int)NR_SPEEDS - 1
-               || max_speed < speeds[speed_idx])
+	speed_idx = num_speeds() - 1;
+      else if (speed_idx > num_speeds() - 1
+               || max_speed < speed_val(speed_idx))
 	speed_idx = 0;
       /* FALLTHRU */
     case 'C':
@@ -1735,7 +1762,7 @@ int update_bbp_from_char(char c, char *ba, char *bi, char *pa, char *stopb,
   }
 
   if (update_ba)
-    sprintf(ba, "%d", speeds[speed_idx]); /* XXX: uff, how long is 'ba' ? */
+    sprintf(ba, "%d", speed_val(speed_idx)); /* XXX: uff, how long is 'ba' ? */
 
   return characterRecognised;
 }

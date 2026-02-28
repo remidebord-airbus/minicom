@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: minicom 2.7.1\n"
 "Report-Msgid-Bugs-To: minicom-devel@alioth-lists.debian.net\n"
-"POT-Creation-Date: 2026-02-22 20:02+0100\n"
+"POT-Creation-Date: 2026-02-28 11:29+0100\n"
 "PO-Revision-Date: 2018-11-03 08:19+0700\n"
 "Last-Translator: Trần Ngọc Quân <vnwildman@gmail.com>\n"
 "Language-Team: Vietnamese <translation-team-vi@lists.sourceforge.net>\n"
@@ -320,7 +320,7 @@ msgstr " T - Thêm ký hiệu về đầu dòng:"
 msgid " U - Line Timestamp         :"
 msgstr " R - Ngắt dòng              :"
 
-#: src/config.c:919 src/config.c:1134 src/config.c:1759
+#: src/config.c:919 src/config.c:1134 src/config.c:1786
 msgid "Change which setting?  (Esc to exit)"
 msgstr "Thay đổi cài đặt nào? (Esc để thoát)"
 
@@ -566,55 +566,55 @@ msgstr "XANH LÁ MẠ"
 msgid "WHITE"
 msgstr "TRẮNG"
 
-#: src/config.c:1554
+#: src/config.c:1577
 msgid "Enter baud rate"
 msgstr ""
 
-#: src/config.c:1567
+#: src/config.c:1590
 msgid "Comm Parameters"
 msgstr "Tham số viễn thông"
 
-#: src/config.c:1572
+#: src/config.c:1595
 msgid " Speed            Parity      Data\n"
 msgstr " Tốc độ     Tính chẵn lẻ     Dữ liệu\n"
 
-#: src/config.c:1573
+#: src/config.c:1596
 msgid " A: <next>        L: None     S: 5\n"
 msgstr " A: <kế>          L: Không    S: 5\n"
 
-#: src/config.c:1574
+#: src/config.c:1597
 msgid " B: <prev>        M: Even     T: 6\n"
 msgstr " B: <lùi>         M: Chẵn     T: 6\n"
 
-#: src/config.c:1575
+#: src/config.c:1598
 msgid " C:   9600        N: Odd      U: 7\n"
 msgstr " C:   9600        N: Lẻ       U: 7\n"
 
-#: src/config.c:1576
+#: src/config.c:1599
 msgid " D:  38400        O: Mark     V: 8\n"
 msgstr " D:  38400        O: Dấu      V: 8\n"
 
-#: src/config.c:1577
+#: src/config.c:1600
 msgid " E: 115200        P: Space\n"
 msgstr " E: 115200        P: Space\n"
 
-#: src/config.c:1580
+#: src/config.c:1606
 msgid " Stopbits\n"
 msgstr " Bit dừng\n"
 
-#: src/config.c:1581
+#: src/config.c:1607
 msgid " W: 1             Q: 8-N-1\n"
 msgstr " W: 1             Q: 8-N-1\n"
 
-#: src/config.c:1582
+#: src/config.c:1608
 msgid " X: 2             R: 7-E-1\n"
 msgstr " X: 2             R: 7-E-1\n"
 
-#: src/config.c:1584
+#: src/config.c:1610
 msgid " K: Current\n"
 msgstr " K - Hiện tại\n"
 
-#: src/config.c:1587
+#: src/config.c:1613
 msgid ""
 "\n"
 " Choice, or <Enter> to exit? "
@@ -622,57 +622,57 @@ msgstr ""
 "\n"
 " Chọn, hay <Enter> để thoát ?"
 
-#: src/config.c:1597
+#: src/config.c:1624
 #, c-format
 msgid "Current: %5s %s%s%s  "
 msgstr "HIện thời : %5s %s%s%s  "
 
-#: src/config.c:1622 src/minicom.c:114
+#: src/config.c:1649 src/minicom.c:114
 msgid "Invalid baud rate given"
 msgstr ""
 
-#: src/config.c:1762
+#: src/config.c:1789
 #, fuzzy
 msgid "F1 to F12 Macros"
 msgstr "Vĩ lệnh F1 đến F10"
 
-#: src/config.c:1783
+#: src/config.c:1810
 msgid " (LEGEND: ^M = C-M, ^L = C-L, ^G = C-G, ^R = C-R, ^~ = pause 1 second,"
 msgstr ""
 " (CHU GIẢI: ^M = C-M, ^L = C-L, ^G = C-G, ^R = C-R, ^~ = tạm dừng 1 giây,"
 
-#: src/config.c:1785
+#: src/config.c:1812
 msgid "  \\u = username, \\p = password, \\\\ = \\, \\e = toggle echo, "
 msgstr ""
 "  \\u = tên người dùng, \\p = mật khẩu, \\\\ = \\, \\e = bật/tắt phản chiếu, "
 
-#: src/config.c:1787
+#: src/config.c:1814
 msgid ""
 "  \\l = toggle LF, \\bX1..Xn<sp> = change baud rate. Example: \"\\beq \""
 msgstr ""
 "  \\l = bật/tắt LF, \\bX1..Xn<sp> = thay đổi tỷ lệ baud. Ví dụ: \"\\bfq \""
 
-#: src/config.c:1789
+#: src/config.c:1816
 msgid ""
 "  = 115200 8N1. (See the \"Comm Parameters\" menu for valid values of X.))"
 msgstr ""
 "  = 192000 8N1. (Xem trình đơn \"Comm Parameters\" để tìm các giá trị X hợp "
 "lệ.))"
 
-#: src/config.c:1804
+#: src/config.c:1831
 msgid "CHANGED"
 msgstr "ĐÃ ĐỔI"
 
-#: src/config.c:1903
+#: src/config.c:1930
 msgid "Character conversion"
 msgstr "Chuyển đổi ký tự"
 
-#: src/config.c:1908
+#: src/config.c:1935
 msgid " char    in out    char    in out    char    in out    char    in out\n"
 msgstr ""
 " k.tự    vào ra    k.tự    vào ra    k.tự    vào ra    k.tự    vào ra\n"
 
-#: src/config.c:1930
+#: src/config.c:1957
 msgid ""
 "\n"
 " A - load table\tB - save table"
@@ -680,12 +680,12 @@ msgstr ""
 "\n"
 " A - nạp bảng\tB - lưu bảng"
 
-#: src/config.c:1932
+#: src/config.c:1959
 #, c-format
 msgid "\tfile:%s"
 msgstr "\ttập tin:%s"
 
-#: src/config.c:1933
+#: src/config.c:1960
 msgid ""
 "\n"
 " C - edit char\tD - next screen\tE - prev screen\n"
@@ -693,50 +693,50 @@ msgstr ""
 "\n"
 " C - sửa ký tự\tD - màn hình kế\tE - màn hình lùi\n"
 
-#: src/config.c:1934
+#: src/config.c:1961
 #, c-format
 msgid " F - convert capture: %s\n"
 msgstr " F - chuyển đổi đồ bắt: %s\n"
 
-#: src/config.c:1949
+#: src/config.c:1976
 #, c-format
 msgid "Load file: %s"
 msgstr "Nạp tập tin: %s"
 
-#: src/config.c:1961
+#: src/config.c:1988
 #, c-format
 msgid "Save as file: %s"
 msgstr "Lưu dạng tập tin: %s"
 
-#: src/config.c:1972
+#: src/config.c:1999
 msgid "Character to be edited: "
 msgstr "Ký tự cần sửa: "
 
-#: src/config.c:1980 src/config.c:1992 src/config.c:2004
+#: src/config.c:2007 src/config.c:2019 src/config.c:2031
 msgid "Input character ascii value 0-255"
 msgstr "Giá trị ASCII ký tự nhập 0-255"
 
-#: src/config.c:1986
+#: src/config.c:2013
 #, c-format
 msgid "Change input to: %s"
 msgstr "Thay đổi dữ liệu nhập thành: %s"
 
-#: src/config.c:1998
+#: src/config.c:2025
 #, c-format
 msgid "Change output to: %s"
 msgstr "Thay đổi kết xuất thành: %s"
 
-#: src/config.c:2037
+#: src/config.c:2064
 #, c-format
 msgid "Cannot open conversion table %s"
 msgstr "Không thể mở bảng chuyển đổi %s"
 
-#: src/config.c:2043
+#: src/config.c:2070
 #, c-format
 msgid "Cannot read conversion table %s"
 msgstr "Không thể đọc bảng chuyển đổi %s"
 
-#: src/config.c:2056
+#: src/config.c:2083
 #, c-format
 msgid "Cannot write conversion table %s"
 msgstr "Không thể ghi bảng chuyển đổi %s"
@@ -1523,17 +1523,17 @@ msgstr "Dấu vết thời gian mỗi giây"
 msgid "Timestamp delta between lines"
 msgstr "Dấu vết thời gian mỗi dòng (đơn giản)"
 
-#: src/minicom.c:1372
+#: src/minicom.c:1373
 #, c-format
 msgid "%s version %s"
 msgstr "%s phiên bản %s"
 
-#: src/minicom.c:1374
+#: src/minicom.c:1375
 #, c-format
 msgid " (compiled %s)"
 msgstr " (đã biên dịch %s)"
 
-#: src/minicom.c:1377
+#: src/minicom.c:1378
 #, c-format
 msgid ""
 "Copyright (C) Miquel van Smoorenburg.\n"
@@ -1542,7 +1542,7 @@ msgstr ""
 "Tác quyền © của Miquel van Smoorenburg.\n"
 "\n"
 
-#: src/minicom.c:1378
+#: src/minicom.c:1379
 #, c-format
 msgid ""
 "This program is free software; you can redistribute it and/or\n"
@@ -1552,55 +1552,55 @@ msgid ""
 "\n"
 msgstr ""
 
-#: src/minicom.c:1400
+#: src/minicom.c:1401
 #, c-format
 msgid "minicom: argument to -p must be a pty\n"
 msgstr "minicom: đối số đối với “-p” phải là một thuộc tính\n"
 
-#: src/minicom.c:1465
+#: src/minicom.c:1466
 #, fuzzy, c-format
 msgid "Cannot open capture file\n"
 msgstr "Không thể mở tập tin bắt"
 
-#: src/minicom.c:1483
+#: src/minicom.c:1484
 #, c-format
 msgid "Invalid buffering mode '%s'\n"
 msgstr ""
 
-#: src/minicom.c:1548
+#: src/minicom.c:1549
 msgid "You don't exist. Go away.\n"
 msgstr "Người lạ. Cút đi!\n"
 
-#: src/minicom.c:1629
+#: src/minicom.c:1630
 msgid "Sorry. Your screen is too small.\n"
 msgstr "Rất tiếc. Màn hình của bạn quá nhỏ.\n"
 
-#: src/minicom.c:1704
+#: src/minicom.c:1705
 msgid "Welcome to minicom"
 msgstr "Chào mừng bạn dùng minicom"
 
-#: src/minicom.c:1705
+#: src/minicom.c:1706
 msgid "OPTIONS"
 msgstr "TÙY CHỌN"
 
-#: src/minicom.c:1707
+#: src/minicom.c:1708
 msgid "Compiled on"
 msgstr "Biên dịch vào"
 
-#: src/minicom.c:1724
+#: src/minicom.c:1725
 msgid "Port"
 msgstr "Cổng"
 
-#: src/minicom.c:1729
+#: src/minicom.c:1730
 msgid "Using character set conversion"
 msgstr "Dùng bộ ký tự chuyển đổi"
 
-#: src/minicom.c:1730
+#: src/minicom.c:1731
 #, fuzzy
 msgid " (failed test)"
 msgstr " (đã biên dịch %s)"
 
-#: src/minicom.c:1731
+#: src/minicom.c:1732
 #, c-format
 msgid ""
 "\n"
@@ -1611,67 +1611,67 @@ msgstr ""
 "Bấm %sZ để xem trợ giúp về các phím đặc biệt%c\n"
 "\n"
 
-#: src/minicom.c:1752
+#: src/minicom.c:1753
 msgid "Add linefeed ON"
 msgstr "Thêm ký tự xuống dòng đã BẬT"
 
-#: src/minicom.c:1752
+#: src/minicom.c:1753
 msgid "Add linefeed OFF"
 msgstr "Thêm ký tự xuống dòng bị TẮT"
 
-#: src/minicom.c:1757
+#: src/minicom.c:1758
 msgid "Add carriage return ON"
 msgstr "Thêm dấu về đầu dòng BẬT"
 
-#: src/minicom.c:1757
+#: src/minicom.c:1758
 msgid "Add carriage return OFF"
 msgstr "Thêm dấu về đầu dòng TẮT"
 
-#: src/minicom.c:1762
+#: src/minicom.c:1763
 msgid "Local echo ON"
 msgstr "Phản chiếu cục bộ đã BẬT"
 
-#: src/minicom.c:1762
+#: src/minicom.c:1763
 msgid "Local echo OFF"
 msgstr "Phản chiếu cục bộ bị TẮT"
 
-#: src/minicom.c:1781
+#: src/minicom.c:1782
 msgid "You are online. Really initialize?"
 msgstr "Bạn đã kết nối. Thực sự khởi tạo không?"
 
-#: src/minicom.c:1788
+#: src/minicom.c:1789
 msgid "Leave without reset?"
 msgstr "Thoát mà không đặt lại không?"
 
-#: src/minicom.c:1792 src/minicom.c:1810
+#: src/minicom.c:1793 src/minicom.c:1811
 msgid "Save macros?"
 msgstr "Lưu các vĩ lệnh không?"
 
-#: src/minicom.c:1802
+#: src/minicom.c:1803
 msgid "Leave Minicom?"
 msgstr "Thoát khỏi Minicom không?"
 
-#: src/minicom.c:1821
+#: src/minicom.c:1822
 msgid "Capture to which file? "
 msgstr "Bắt vào tập tin nào? "
 
-#: src/minicom.c:1825
+#: src/minicom.c:1826
 msgid "Cannot open capture file"
 msgstr "Không thể mở tập tin bắt"
 
-#: src/minicom.c:1831 src/minicom.c:1840
+#: src/minicom.c:1832 src/minicom.c:1841
 msgid "Capture file"
 msgstr "Tập tin bắt"
 
-#: src/minicom.c:1874
+#: src/minicom.c:1875
 msgid "Linewrap ON"
 msgstr "Ngắt dòng đã BẬT"
 
-#: src/minicom.c:1874
+#: src/minicom.c:1875
 msgid "Linewrap OFF"
 msgstr "Ngắt dòng bị TẮT"
 
-#: src/minicom.c:1917
+#: src/minicom.c:1918
 msgid "Quit without reset while online."
 msgstr "Thoát mà không đặt lại trong khi trực tuyến."
 
