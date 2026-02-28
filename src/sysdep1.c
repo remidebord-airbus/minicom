@@ -548,9 +548,11 @@ bool m_setparms(int fd, int newbaud, char *par, char *bits, char *stopb,
     case 4000000: spd = B4000000; break;
 #endif
     default:
-		if (newbaud != -1) {
+		if (newbaud != -1 && arbitrary_baud_rates_available()) {
 		  spd = newbaud;
+#ifdef BOTHER
 		  c_cflag_cbaud = BOTHER;
+#endif
 		}
   }
 
@@ -589,7 +591,10 @@ bool m_setparms(int fd, int newbaud, char *par, char *bits, char *stopb,
 
 #ifdef POSIX_TERMIOS
 
-  tty.c_cflag = (tty.c_cflag & ~CBAUD) | c_cflag_cbaud;
+#ifdef CBAUD
+  if (arbitrary_baud_rates_available())
+    tty.c_cflag = (tty.c_cflag & ~CBAUD) | c_cflag_cbaud;
+#endif
 
   if (spd != -1) {
     cfsetospeed(&tty, (speed_t)spd);
@@ -740,5 +745,20 @@ int m_wait(int *stt)
   pid = wait(&st1);
   *stt = (unsigned)WEXITSTATUS(st1) + 256 * (unsigned)WTERMSIG(st1);
   return pid;
+#endif
+}
+
+
+/*
+ * Check if the system supports setting arbitrary baud rates
+ * (i.e. rates not in the standard Bxxxx set) via the BOTHER flag
+ * as it might not be available everywhere.
+ */
+bool have_arbitrary_baud_rates;
+
+void init_baud_rates(void)
+{
+#if defined(BOTHER) && defined(CBAUD)
+  have_arbitrary_baud_rates = true;
 #endif
 }
