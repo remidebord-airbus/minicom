@@ -4,6 +4,9 @@ the previous released version. For a full list of changes
 please refer to the ChangeLog file.
 
 New for version 2.12-dev:
+ - Availability of BOTHER flag is optional, make it optional
+
+New for version 2.11:
  - fix baudrate setting on Linux when compiled against glibc >= 2.42
  - Support multi-column character for window drawing
  - Add 1843200 to the baud rate list
